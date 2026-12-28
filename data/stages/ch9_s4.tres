@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_38dkv"]
+
+[resource]
+script = ExtResource("1_38dkv")
+id = "ch9_s4"
+chapter = 9
+stage_number = 4
+code = "9-4"
+display_name = "Fathomless Maelstrom"
+synopsis = "BOSS: Slay Leviathor, Abyssal Rift Serpent, for +35 Seraphina Shards & Meridian Core!"
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+bgm_id = "battle_boss"
+stamina_cost = 15
+recommended_power = 15950
+enemy_level = 28
+difficulty_multiplier = 2.12
+turn_limit_3star = 23
+prerequisite_stage_id = "ch9_s3"
+pre_dialogue_id = "dlg_ch9_boss"
+waves = [["frost_sentinel", "astral_behemoth"], ["boss_leviathor", "tidebound_golem"]]
+commander_exp = 245
+hero_exp = 1320
+reward_gold = 4350
+first_clear_gems = 540
+drop_exp_tomes = 13
+drop_relic_dust = 38
+drop_skill_scrolls = 7
+drop_awakening_orbs = 4
+drop_essence_element = 4
+drop_essence_count = 6
+drop_meridian_cores = 1
+drop_rift_tokens = 125
+first_clear_tickets = 3
+first_clear_hero_id = "seraphina_lin"
+first_clear_hero_shards = 35
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

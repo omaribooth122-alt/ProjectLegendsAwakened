@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="HeroData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/hero_data.gd" id="1_jjgbn"]
+
+[resource]
+script = ExtResource("1_jjgbn")
+id = "seraphina_lin"
+display_name = "Seraphina Lin"
+title = "Tideweaver Oracle"
+faction = "Moonwell Conclave"
+lore = "Keeper of the luminous Moonwell Loom. Her water-crystal resonance mends both shattered spirits and fractured astral ley-lines."
+recruitment_quote = "The tides whispered your name, Commander. My sanctuary stands with your squad."
+element = 4
+role = 2
+portrait_path = "res://assets/art/portraits/hero_seraphina_lin.png"
+card_art_path = "res://assets/art/cards/card_seraphina_lin.png"
+accent_color = Color(0.28, 0.78, 1, 1)
+base_hp = 1340
+base_atk = 148
+base_def = 106
+base_spd = 108
+base_crit_rate = 0.1
+base_crit_dmg = 1.5
+hp_growth = 94.0
+atk_growth = 11.5
+def_growth = 8.0
+basic_skill_id = "seraphina_basic"
+active_skill_id = "seraphina_active"
+ultimate_skill_id = "seraphina_ult"
+passive_name = "Luminous Flow"
+passive_description = "Healing skills scale powerfully with ATK and cleanse debilitating Rift curses."

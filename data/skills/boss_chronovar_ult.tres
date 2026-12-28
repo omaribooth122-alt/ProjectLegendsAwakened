@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_du4yk"]
+
+[resource]
+script = ExtResource("1_du4yk")
+id = "boss_chronovar_ult"
+display_name = "Hourglass of Shattered Epochs"
+description = "Rewinds meridian momentum across all Vanguards with heavy Chill and damage."
+kind = 2
+element = 4
+target_scope = 1
+power_multiplier = 1.98
+hit_count = 4
+energy_cost = 100
+energy_gain = 0
+status_effect = 6
+status_duration = 3
+status_potency = 0.3
+vfx_color = Color(0.52, 0.78, 1, 1)
+cut_in_quote = "Your victory was undone before you even drew breath!"

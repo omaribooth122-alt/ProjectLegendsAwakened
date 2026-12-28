@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ShopItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/shop_item_data.gd" id="1_x4p6e"]
+
+[resource]
+script = ExtResource("1_x4p6e")
+id = "shop_01_tomes"
+display_name = "EXP Tome Bundle (x5)"
+description = "Five Astral Chronicles granting +800 total Hero EXP."
+icon_path = "res://assets/art/icons/currencies/cur_tome.png"
+price = 800
+stock_limit = 10
+grant_amount = 5

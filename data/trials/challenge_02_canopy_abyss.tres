@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_7tm5s"]
+
+[resource]
+script = ExtResource("1_7tm5s")
+id = "challenge_02_canopy_abyss"
+is_trial = true
+is_challenge = true
+daily_bonus_runs = 2
+chapter = 0
+stage_number = 8
+code = "C-2"
+display_name = "Canopy & Glacier Convergence"
+synopsis = "Repeatable Challenge (2x Daily Bonus): Defeat Sylvara, Borealis & Nereia for Verdant Essence & Meridian Cores."
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+bgm_id = "battle_boss"
+stamina_cost = 15
+recommended_power = 10500
+enemy_level = 20
+difficulty_multiplier = 1.65
+turn_limit_3star = 22
+waves = [["boss_sylvara", "storm_harpy"], ["boss_borealis", "boss_nereia"]]
+commander_exp = 145
+hero_exp = 740
+reward_gold = 3200
+first_clear_gems = 300
+drop_exp_tomes = 8
+drop_relic_dust = 26
+drop_skill_scrolls = 7
+drop_awakening_orbs = 4
+drop_essence_element = 3
+drop_essence_count = 7
+drop_meridian_cores = 1
+drop_rift_tokens = 115
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")
+bonus_relic_chance = 0.85

@@ -1,0 +1,22 @@
+# Godot 4 generated cache & credentials
+.godot/
+.godot/export_credentials.cfg
+*.translation
+
+# Build outputs & signing secrets
+build/output/
+*.apk
+*.aab
+*.ipa
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+*.cer
+
+# Raw temporary files & OS clutter
+assets/raw/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

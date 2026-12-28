@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_32t3h"]
+
+[resource]
+script = ExtResource("1_32t3h")
+id = "boss_valkor"
+display_name = "Valkor"
+title = "Warden of the Cracked Spire"
+element = 0
+is_boss = true
+portrait_path = "res://assets/art/enemies/boss_valkor.png"
+tint_color = Color(1, 0.76, 0.24, 1)
+ai_profile = "boss_enrage"
+base_hp = 2450
+base_atk = 156
+base_def = 92
+base_spd = 104
+basic_skill_id = "enemy_strike"
+active_skill_id = "boss_valkor_cleave"
+ultimate_skill_id = "boss_valkor_ult"
+enrage_atk_bonus = 0.22

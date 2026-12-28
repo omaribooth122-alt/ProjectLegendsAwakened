@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_iiv1o"]
+
+[resource]
+script = ExtResource("1_iiv1o")
+id = "ch14_s3"
+chapter = 14
+stage_number = 3
+code = "14-3"
+display_name = "Hall of Drowned Reflections"
+synopsis = "Overcome mirrored Abyssal Wardens before Thalassia's sanctum."
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+bgm_id = "battle_boss"
+stamina_cost = 17
+recommended_power = 23500
+enemy_level = 34
+difficulty_multiplier = 2.88
+turn_limit_3star = 24
+prerequisite_stage_id = "ch14_s2"
+waves = [["frost_sentinel", "void_reaper", "astral_behemoth"], ["boss_leviathor", "frost_sentinel"]]
+commander_exp = 420
+hero_exp = 2340
+reward_gold = 7250
+first_clear_gems = 460
+drop_exp_tomes = 20
+drop_relic_dust = 62
+drop_skill_scrolls = 12
+drop_awakening_orbs = 3
+drop_essence_element = 4
+drop_essence_count = 10
+drop_mythic_fragments = 3
+drop_rift_tokens = 220
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

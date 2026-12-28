@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_oo0lh"]
+
+[resource]
+script = ExtResource("1_oo0lh")
+id = "boss_aethelon"
+display_name = "Aethelon"
+title = "Architect of the Eternal Meridian"
+is_boss = true
+portrait_path = "res://assets/art/enemies/boss_aethelon.png"
+tint_color = Color(1, 0.38, 0.66, 1)
+ai_profile = "boss_enrage"
+base_hp = 8600
+base_atk = 292
+base_def = 166
+base_spd = 138
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_astral_quake"
+ultimate_skill_id = "boss_aethelon_ult"
+enrage_hp_threshold = 0.6
+enrage_atk_bonus = 0.4

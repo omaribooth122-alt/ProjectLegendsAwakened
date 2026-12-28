@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_ightg"]
+
+[resource]
+script = ExtResource("1_ightg")
+id = "tower_f13"
+is_tower = true
+tower_floor = 13
+mutator_id = "fast_cd"
+chapter = 0
+stage_number = 13
+code = "F13"
+display_name = "Astral Spire Tier 13"
+synopsis = "Astral Tower Floor 13 (Chrono Surge Mutator) — Ascend for Astral Crowns & Mythic Relic Fragments!"
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+stamina_cost = 10
+recommended_power = 14640
+enemy_level = 23
+difficulty_multiplier = 1.964
+turn_limit_3star = 18
+prerequisite_stage_id = "tower_f12"
+waves = [["pyro_drake", "solar_zealot"], ["astral_behemoth", "void_reaper"]]
+commander_exp = 210
+hero_exp = 1135
+reward_gold = 4660
+first_clear_gems = 119
+drop_exp_tomes = 6
+drop_relic_dust = 25
+drop_skill_scrolls = 5
+drop_awakening_orbs = 1
+drop_essence_element = 2
+drop_essence_count = 6
+drop_astral_crowns = 1
+drop_mythic_fragments = 3
+drop_rift_tokens = 125
+bonus_relic_pool = PackedStringArray()

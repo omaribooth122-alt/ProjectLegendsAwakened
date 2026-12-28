@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_rmx75"]
+
+[resource]
+script = ExtResource("1_rmx75")
+id = "tower_f30"
+is_tower = true
+tower_floor = 30
+mutator_id = "chain_overload"
+chapter = 0
+stage_number = 30
+code = "F30"
+display_name = "Shattered Meridian Apex: Malakor Ascended"
+synopsis = "Astral Tower Floor 30 (Meridian Convergence Mutator) — Ascend for Astral Crowns & Mythic Relic Fragments!"
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+bgm_id = "battle_boss"
+stamina_cost = 12
+recommended_power = 28580
+enemy_level = 40
+difficulty_multiplier = 3.018
+turn_limit_3star = 22
+prerequisite_stage_id = "tower_f29"
+waves = [["boss_aurelion", "boss_nyxaria"], ["boss_malakor_ascended", "astral_behemoth"]]
+commander_exp = 380
+hero_exp = 2070
+reward_gold = 8400
+first_clear_gems = 540
+drop_exp_tomes = 10
+drop_relic_dust = 42
+drop_skill_scrolls = 8
+drop_awakening_orbs = 2
+drop_essence_element = 1
+drop_essence_count = 9
+drop_meridian_cores = 2
+drop_astral_crowns = 4
+drop_mythic_fragments = 10
+drop_rift_tokens = 210
+bonus_relic_pool = PackedStringArray()

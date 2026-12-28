@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_68voa"]
+
+[resource]
+script = ExtResource("1_68voa")
+id = "ach_03_sovereign_bane"
+category = "achievement"
+title = "Sovereign Vanquisher"
+description = "Complete all 12 Chapters and vanquish Malakor."
+trigger_type = 8
+target_count = 12
+achievement_tier = "legend"
+achievement_points = 100
+reward_gems = 1000
+reward_gold = 10000
+reward_meridian_cores = 2
+reward_tickets = 5

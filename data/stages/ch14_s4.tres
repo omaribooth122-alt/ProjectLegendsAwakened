@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_x3fu4"]
+
+[resource]
+script = ExtResource("1_x3fu4")
+id = "ch14_s4"
+chapter = 14
+stage_number = 4
+code = "14-4"
+display_name = "Reflective Sanctum"
+synopsis = "BOSS: Defeat Thalassia, Empress of the Astral Tides, for Astral Crowns & +35 Talen Shards!"
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+bgm_id = "battle_boss"
+stamina_cost = 18
+recommended_power = 24100
+enemy_level = 34
+difficulty_multiplier = 2.94
+turn_limit_3star = 25
+prerequisite_stage_id = "ch14_s3"
+pre_dialogue_id = "dlg_ch14_boss"
+post_dialogue_id = "dlg_ch14_outro"
+waves = [["frost_sentinel", "astral_behemoth", "umbral_acolyte"], ["boss_thalassia", "frost_sentinel"]]
+commander_exp = 460
+hero_exp = 2550
+reward_gold = 8000
+first_clear_gems = 700
+drop_exp_tomes = 22
+drop_relic_dust = 70
+drop_skill_scrolls = 13
+drop_awakening_orbs = 5
+drop_essence_element = 4
+drop_essence_count = 10
+drop_meridian_cores = 2
+drop_astral_crowns = 2
+drop_mythic_fragments = 6
+drop_rift_tokens = 240
+first_clear_tickets = 4
+first_clear_hero_id = "talen_frostveil"
+first_clear_hero_shards = 35
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

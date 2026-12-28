@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_ox0b2"]
+
+[resource]
+script = ExtResource("1_ox0b2")
+id = "ch9_s2"
+chapter = 9
+stage_number = 2
+code = "9-2"
+display_name = "Bioluminescent Chasm"
+synopsis = "Clear corrupted deep-vault constructs draining the Moonwell."
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+stamina_cost = 14
+recommended_power = 15300
+enemy_level = 27
+difficulty_multiplier = 2.04
+turn_limit_3star = 20
+prerequisite_stage_id = "ch9_s1"
+waves = [["frost_sentinel", "bramble_shade", "tidebound_golem"], ["astral_behemoth", "frost_sentinel"]]
+commander_exp = 208
+hero_exp = 1160
+reward_gold = 3720
+first_clear_gems = 300
+drop_exp_tomes = 11
+drop_relic_dust = 32
+drop_skill_scrolls = 6
+drop_essence_element = 4
+drop_essence_count = 5
+drop_rift_tokens = 106
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

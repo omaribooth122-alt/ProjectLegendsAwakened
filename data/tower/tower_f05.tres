@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_01mja"]
+
+[resource]
+script = ExtResource("1_01mja")
+id = "tower_f05"
+is_tower = true
+tower_floor = 5
+mutator_id = "chain_overload"
+chapter = 0
+stage_number = 5
+code = "F05"
+display_name = "Apex Bastion: Valkor & Ignivar"
+synopsis = "Astral Tower Floor 5 (Meridian Convergence Mutator) — Ascend for Astral Crowns & Mythic Relic Fragments!"
+bgm_id = "battle_boss"
+stamina_cost = 12
+recommended_power = 8080
+enemy_level = 15
+difficulty_multiplier = 1.468
+turn_limit_3star = 22
+prerequisite_stage_id = "tower_f04"
+waves = [["solar_zealot", "pyro_drake"], ["boss_valkor", "boss_ignivar"]]
+commander_exp = 130
+hero_exp = 695
+reward_gold = 2900
+first_clear_gems = 290
+drop_exp_tomes = 5
+drop_relic_dust = 17
+drop_skill_scrolls = 3
+drop_awakening_orbs = 2
+drop_essence_element = 1
+drop_essence_count = 4
+drop_meridian_cores = 1
+drop_astral_crowns = 2
+drop_mythic_fragments = 5
+drop_rift_tokens = 85
+bonus_relic_pool = PackedStringArray()

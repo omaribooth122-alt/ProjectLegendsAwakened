@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_2kd3r"]
+
+[resource]
+script = ExtResource("1_2kd3r")
+id = "cinder_automaton"
+display_name = "Cinder Automaton"
+title = "Rogue Construct"
+element = 2
+portrait_path = "res://assets/art/enemies/enemy_cinder_automaton.png"
+tint_color = Color(0.98, 0.44, 0.24, 1)
+base_hp = 940
+base_atk = 134
+base_def = 76
+base_spd = 92
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_flame_bolt"

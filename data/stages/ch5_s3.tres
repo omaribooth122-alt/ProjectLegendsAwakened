@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_5sqs5"]
+
+[resource]
+script = ExtResource("1_5sqs5")
+id = "ch5_s3"
+chapter = 5
+stage_number = 3
+code = "5-3"
+display_name = "Hall of Frozen Spears"
+synopsis = "Shatter the glacial vanguard protecting the Aurora Summit."
+backdrop_path = "res://assets/art/backgrounds/bg_frost_bastion.png"
+stamina_cost = 12
+recommended_power = 9100
+enemy_level = 18
+difficulty_multiplier = 1.52
+turn_limit_3star = 18
+prerequisite_stage_id = "ch5_s2"
+waves = [["frost_sentinel", "storm_harpy", "void_reaper"], ["astral_behemoth", "frost_sentinel"]]
+commander_exp = 128
+hero_exp = 690
+reward_gold = 2250
+first_clear_gems = 240
+drop_exp_tomes = 8
+drop_relic_dust = 20
+drop_skill_scrolls = 4
+drop_essence_element = 4
+drop_essence_count = 4
+drop_rift_tokens = 66
+bonus_relic_pool = PackedStringArray("relic_cinder_katana", "relic_sunken_vestment", "relic_gale_compass", "relic_helios_relic", "relic_aegis_radiant")

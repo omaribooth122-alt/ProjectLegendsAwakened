@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_1tl8l"]
+
+[resource]
+script = ExtResource("1_1tl8l")
+id = "ach_09_team_overdrive"
+category = "achievement"
+title = "Synchronized Hearts"
+description = "Unleash Team Link: Meridian Overdrive 5 times."
+trigger_type = 14
+target_count = 5
+achievement_tier = "silver"
+achievement_points = 25
+reward_gems = 240
+reward_gold = 2000
+reward_tickets = 2

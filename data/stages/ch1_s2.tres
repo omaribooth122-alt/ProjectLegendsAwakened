@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_s4b8n"]
+
+[resource]
+script = ExtResource("1_s4b8n")
+id = "ch1_s2"
+stage_number = 2
+code = "1-2"
+display_name = "Sunstone Colonnade"
+synopsis = "Clear rogue Cinder Automatons guarding the eastern resonator arches."
+stamina_cost = 7
+recommended_power = 2100
+enemy_level = 2
+difficulty_multiplier = 0.92
+turn_limit_3star = 14
+prerequisite_stage_id = "ch1_s1"
+waves = [["cinder_automaton", "hollow_wisp"], ["cinder_automaton", "rift_stalker"]]
+commander_exp = 30
+hero_exp = 135
+reward_gold = 560
+first_clear_gems = 160
+drop_relic_dust = 5
+drop_essence_element = 0
+drop_essence_count = 1
+drop_rift_tokens = 18
+bonus_relic_pool = PackedStringArray("relic_frost_spear", "relic_scout_cloak", "relic_dawnbreaker_blade", "relic_citadel_plate")

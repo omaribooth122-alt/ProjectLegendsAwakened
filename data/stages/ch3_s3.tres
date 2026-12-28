@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_3vii0"]
+
+[resource]
+script = ExtResource("1_3vii0")
+id = "ch3_s3"
+chapter = 3
+stage_number = 3
+code = "3-3"
+display_name = "Anvil Bastion"
+synopsis = "Break the foundry guard barricading Mira's alchemical workshop."
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+stamina_cost = 10
+recommended_power = 5600
+enemy_level = 11
+difficulty_multiplier = 1.28
+turn_limit_3star = 17
+prerequisite_stage_id = "ch3_s2"
+waves = [["obsidian_knight", "pyro_drake", "umbral_acolyte"], ["cinder_automaton", "solar_zealot", "pyro_drake"]]
+commander_exp = 86
+hero_exp = 460
+reward_gold = 1560
+first_clear_gems = 220
+drop_exp_tomes = 6
+drop_relic_dust = 15
+drop_skill_scrolls = 3
+drop_essence_element = 2
+drop_essence_count = 3
+drop_rift_tokens = 46
+bonus_relic_pool = PackedStringArray("relic_cinder_katana", "relic_sunken_vestment", "relic_gale_compass", "relic_helios_relic", "relic_aegis_radiant")

@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_e8y2t"]
+
+[resource]
+script = ExtResource("1_e8y2t")
+id = "ch10_s1"
+chapter = 10
+code = "10-1"
+display_name = "Obsidian Caldera"
+synopsis = "Cross the volcanic perimeter guarding the bridge to the Umbral Rift."
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+stamina_cost = 14
+recommended_power = 16200
+enemy_level = 28
+difficulty_multiplier = 2.15
+turn_limit_3star = 20
+prerequisite_stage_id = "ch9_s4"
+pre_dialogue_id = "dlg_ch10_intro"
+waves = [["pyro_drake", "cinder_automaton", "void_reaper"], ["pyro_drake", "solar_zealot"]]
+commander_exp = 224
+hero_exp = 1260
+reward_gold = 4020
+first_clear_gems = 320
+drop_exp_tomes = 12
+drop_relic_dust = 35
+drop_skill_scrolls = 7
+drop_essence_element = 2
+drop_essence_count = 6
+drop_rift_tokens = 116
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

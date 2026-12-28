@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_frag4"]
+
+[resource]
+script = ExtResource("1_frag4")
+id = "ch15_s4"
+chapter = 15
+stage_number = 4
+code = "15-4"
+display_name = "Elder Root Throne"
+synopsis = "BOSS: Defeat Vyridian, World-Root Colossus, for Astral Crowns & +35 Soraia Shards!"
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+bgm_id = "battle_boss"
+stamina_cost = 19
+recommended_power = 26100
+enemy_level = 36
+difficulty_multiplier = 3.14
+turn_limit_3star = 26
+prerequisite_stage_id = "ch15_s3"
+pre_dialogue_id = "dlg_ch15_boss"
+post_dialogue_id = "dlg_ch15_outro"
+waves = [["storm_harpy", "astral_behemoth", "bramble_shade"], ["boss_vyridian", "storm_harpy"]]
+commander_exp = 510
+hero_exp = 2850
+reward_gold = 8800
+first_clear_gems = 740
+drop_exp_tomes = 24
+drop_relic_dust = 76
+drop_skill_scrolls = 14
+drop_awakening_orbs = 6
+drop_essence_element = 3
+drop_essence_count = 11
+drop_meridian_cores = 2
+drop_astral_crowns = 2
+drop_mythic_fragments = 7
+drop_rift_tokens = 265
+first_clear_tickets = 5
+first_clear_hero_id = "soraia_windcrest"
+first_clear_hero_shards = 35
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

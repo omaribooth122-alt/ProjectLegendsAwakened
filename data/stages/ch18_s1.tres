@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_y1idp"]
+
+[resource]
+script = ExtResource("1_y1idp")
+id = "ch18_s1"
+chapter = 18
+code = "18-1"
+display_name = "Hall of Dark Reflections"
+synopsis = "Infiltrate the Eclipse mirror-labyrinth where the First Shadow was sealed."
+backdrop_path = "res://assets/art/backgrounds/bg_celestial_horizon.png"
+stamina_cost = 19
+recommended_power = 30800
+enemy_level = 40
+difficulty_multiplier = 3.66
+turn_limit_3star = 24
+prerequisite_stage_id = "ch17_s4"
+pre_dialogue_id = "dlg_ch18_intro"
+waves = [["void_reaper", "void_reaper", "astral_behemoth"], ["void_reaper", "umbral_acolyte", "solar_zealot"]]
+commander_exp = 600
+hero_exp = 3400
+reward_gold = 10200
+first_clear_gems = 520
+drop_exp_tomes = 28
+drop_relic_dust = 90
+drop_skill_scrolls = 16
+drop_essence_element = 1
+drop_essence_count = 12
+drop_mythic_fragments = 4
+drop_rift_tokens = 315
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

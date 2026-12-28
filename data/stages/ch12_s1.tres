@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_iivaa"]
+
+[resource]
+script = ExtResource("1_iivaa")
+id = "ch12_s1"
+chapter = 12
+code = "12-1"
+display_name = "Hall of Shattered Crowns"
+synopsis = "Enter the Sovereign's celestial cathedral where all twelve ley-lines converge."
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+stamina_cost = 15
+recommended_power = 18700
+enemy_level = 30
+difficulty_multiplier = 2.42
+turn_limit_3star = 22
+prerequisite_stage_id = "ch11_s4"
+pre_dialogue_id = "dlg_ch12_intro"
+waves = [["void_reaper", "astral_behemoth", "umbral_acolyte"], ["solar_zealot", "void_reaper", "frost_sentinel"]]
+commander_exp = 285
+hero_exp = 1620
+reward_gold = 5100
+first_clear_gems = 380
+drop_exp_tomes = 15
+drop_relic_dust = 46
+drop_skill_scrolls = 9
+drop_essence_element = 1
+drop_essence_count = 7
+drop_rift_tokens = 150
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

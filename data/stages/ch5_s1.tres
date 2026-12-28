@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_2e7m8"]
+
+[resource]
+script = ExtResource("1_2e7m8")
+id = "ch5_s1"
+chapter = 5
+code = "5-1"
+display_name = "Rimegate Approach"
+synopsis = "March across freezing suspension bridges besieged by rogue Frostguards."
+backdrop_path = "res://assets/art/backgrounds/bg_frost_bastion.png"
+stamina_cost = 11
+recommended_power = 8250
+enemy_level = 16
+difficulty_multiplier = 1.46
+turn_limit_3star = 17
+prerequisite_stage_id = "ch4_s4"
+pre_dialogue_id = "dlg_ch5_intro"
+waves = [["frost_sentinel", "tidebound_golem"], ["frost_sentinel", "rift_stalker", "umbral_acolyte"]]
+commander_exp = 112
+hero_exp = 600
+reward_gold = 1960
+first_clear_gems = 220
+drop_exp_tomes = 7
+drop_relic_dust = 18
+drop_skill_scrolls = 4
+drop_essence_element = 4
+drop_essence_count = 3
+drop_rift_tokens = 58
+bonus_relic_pool = PackedStringArray("relic_cinder_katana", "relic_sunken_vestment", "relic_gale_compass", "relic_helios_relic", "relic_aegis_radiant")

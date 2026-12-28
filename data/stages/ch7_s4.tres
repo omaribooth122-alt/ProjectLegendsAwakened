@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_6w4cf"]
+
+[resource]
+script = ExtResource("1_6w4cf")
+id = "ch7_s4"
+chapter = 7
+stage_number = 4
+code = "7-4"
+display_name = "Belfry of the Sunforge"
+synopsis = "BOSS: Topple Aurelion, Sunforge Archon, and unlock Soraia Windcrest (SR)!"
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+bgm_id = "battle_boss"
+stamina_cost = 14
+recommended_power = 13200
+enemy_level = 24
+difficulty_multiplier = 1.84
+turn_limit_3star = 22
+prerequisite_stage_id = "ch7_s3"
+pre_dialogue_id = "dlg_ch7_boss"
+post_dialogue_id = "dlg_ch7_outro"
+waves = [["solar_zealot", "astral_behemoth"], ["boss_aurelion", "solar_zealot"]]
+commander_exp = 195
+hero_exp = 1040
+reward_gold = 3450
+first_clear_gems = 480
+drop_exp_tomes = 11
+drop_relic_dust = 30
+drop_skill_scrolls = 6
+drop_awakening_orbs = 3
+drop_essence_element = 0
+drop_essence_count = 6
+drop_rift_tokens = 96
+first_clear_tickets = 3
+first_clear_hero_id = "soraia_windcrest"
+guaranteed_first_relic_id = "relic_helios_relic"
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

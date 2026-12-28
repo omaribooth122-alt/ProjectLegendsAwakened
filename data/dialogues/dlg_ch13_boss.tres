@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_jsudm"]
+
+[resource]
+script = ExtResource("1_jsudm")
+id = "dlg_ch13_boss"
+chapter_label = "CHAPTER XIII CLIMAX — ASTRAL PIER"
+backdrop_path = "res://assets/art/backgrounds/bg_celestial_horizon.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_solon.png",
+"side": "right",
+"speaker": "Heliarch Solon",
+"text": "Mortals bearing shattered Meridian blades dare ascend the Star-Sea? By Aethelon's Decree, your sky-continents are scheduled for renewal!",
+"title": "Sentinel of the Astral Pier"
+}, {
+"portrait": "res://assets/art/portraits/hero_lyra_sylphwind.png",
+"side": "left",
+"speaker": "Lyra Sylphwind",
+"text": "Renewal means erasing every home below the clouds! Our Tempest arrows say Aethelgard chooses its own future!",
+"title": "Tempest Archer"
+}]

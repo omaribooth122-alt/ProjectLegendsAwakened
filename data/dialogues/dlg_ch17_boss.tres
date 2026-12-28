@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_au5st"]
+
+[resource]
+script = ExtResource("1_au5st")
+id = "dlg_ch17_boss"
+chapter_label = "CHAPTER XVII CLIMAX — EPOCH DIAL"
+backdrop_path = "res://assets/art/backgrounds/bg_frost_bastion.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_chronovar.png",
+"side": "right",
+"speaker": "Chronovar",
+"text": "Every step you climbed is already erased. Bow before the Hourglass of Shattered Epochs!",
+"title": "Warden of Stolen Hours"
+}, {
+"portrait": "res://assets/art/portraits/hero_bram_ironbastion.png",
+"side": "left",
+"speaker": "Bram Ironbastion",
+"text": "You can rewind iron, Chronovar, but you can't erase the bonds forged in battle! Unbroken Dawnwall—HOLD!",
+"title": "Aegis Warden"
+}]

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ShopItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/shop_item_data.gd" id="1_woa6o"]
+
+[resource]
+script = ExtResource("1_woa6o")
+id = "shop_04_stamina"
+display_name = "Aether Tonic (+40 Stamina)"
+description = "Immediately restores +40 Stamina to keep campaigning."
+icon_path = "res://assets/art/icons/currencies/cur_stamina.png"
+price = 600
+grant_type = "stamina"
+grant_id = "stamina"
+grant_amount = 40

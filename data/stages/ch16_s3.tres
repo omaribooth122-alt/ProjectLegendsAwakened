@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_ufd47"]
+
+[resource]
+script = ExtResource("1_ufd47")
+id = "ch16_s3"
+chapter = 16
+stage_number = 3
+code = "16-3"
+display_name = "Anvil Approach"
+synopsis = "Duel forged echoes of Ignivar & Kagutsuchi before the Supernova Anvil."
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+bgm_id = "battle_boss"
+stamina_cost = 19
+recommended_power = 27600
+enemy_level = 38
+difficulty_multiplier = 3.3
+turn_limit_3star = 25
+prerequisite_stage_id = "ch16_s2"
+waves = [["pyro_drake", "astral_behemoth", "solar_zealot"], ["boss_ignivar", "boss_kagutsuchi"]]
+commander_exp = 525
+hero_exp = 2960
+reward_gold = 8950
+first_clear_gems = 500
+drop_exp_tomes = 24
+drop_relic_dust = 78
+drop_skill_scrolls = 14
+drop_awakening_orbs = 4
+drop_essence_element = 2
+drop_essence_count = 11
+drop_mythic_fragments = 4
+drop_rift_tokens = 275
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

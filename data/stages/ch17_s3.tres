@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_f7dov"]
+
+[resource]
+script = ExtResource("1_f7dov")
+id = "ch17_s3"
+chapter = 17
+stage_number = 3
+code = "17-3"
+display_name = "Frozen Epoch Hall"
+synopsis = "Defeat temporal echoes of Borealis & Thalassia guarding the Epoch Dial."
+backdrop_path = "res://assets/art/backgrounds/bg_frost_bastion.png"
+bgm_id = "battle_boss"
+stamina_cost = 19
+recommended_power = 29800
+enemy_level = 39
+difficulty_multiplier = 3.54
+turn_limit_3star = 25
+prerequisite_stage_id = "ch17_s2"
+waves = [["frost_sentinel", "astral_behemoth", "void_reaper"], ["boss_borealis", "boss_thalassia"]]
+commander_exp = 585
+hero_exp = 3320
+reward_gold = 10000
+first_clear_gems = 540
+drop_exp_tomes = 27
+drop_relic_dust = 88
+drop_skill_scrolls = 15
+drop_awakening_orbs = 4
+drop_essence_element = 4
+drop_essence_count = 12
+drop_mythic_fragments = 5
+drop_rift_tokens = 308
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

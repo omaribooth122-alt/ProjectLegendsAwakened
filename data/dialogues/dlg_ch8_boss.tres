@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_70gsa"]
+
+[resource]
+script = ExtResource("1_70gsa")
+id = "dlg_ch8_boss"
+chapter_label = "CHAPTER VIII CLIMAX — ASTROLABE CHAMBER"
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_nyxaria.png",
+"side": "right",
+"speaker": "Nyxaria",
+"text": "Vespera betrayed the Observatory, yet you still chase dying stars. Gaze into my singularity and be unmade!",
+"title": "Eclipse Weaver Prime"
+}, {
+"portrait": "res://assets/art/portraits/hero_ryohei_kurogane.png",
+"side": "left",
+"speaker": "Ryohei Kurogane",
+"text": "Talk less, weave faster. Crimson Horizon cuts right through your shadow math—now, Commander!",
+"title": "Cinder Ronin"
+}]

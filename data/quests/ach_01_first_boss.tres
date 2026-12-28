@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_q18vn"]
+
+[resource]
+script = ExtResource("1_q18vn")
+id = "ach_01_first_boss"
+category = "achievement"
+title = "Spire Breaker"
+description = "Defeat your first Story Chapter Boss."
+trigger_type = 8
+achievement_tier = "bronze"
+achievement_points = 15
+reward_gems = 160
+reward_gold = 1000
+reward_awakening_orbs = 1

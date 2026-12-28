@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_dwg7p"]
+
+[resource]
+script = ExtResource("1_dwg7p")
+id = "tower_f12"
+is_tower = true
+tower_floor = 12
+mutator_id = "rift_corruption"
+chapter = 0
+stage_number = 12
+code = "F12"
+display_name = "Astral Spire Tier 12"
+synopsis = "Astral Tower Floor 12 (Abyssal Pressure Mutator) — Ascend for Astral Crowns & Mythic Relic Fragments!"
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+stamina_cost = 10
+recommended_power = 13820
+enemy_level = 22
+difficulty_multiplier = 1.902
+turn_limit_3star = 18
+prerequisite_stage_id = "tower_f11"
+waves = [["tidebound_golem", "frost_sentinel"], ["bramble_shade", "storm_harpy", "umbral_acolyte"]]
+commander_exp = 200
+hero_exp = 1080
+reward_gold = 4440
+first_clear_gems = 116
+drop_exp_tomes = 6
+drop_relic_dust = 24
+drop_skill_scrolls = 5
+drop_awakening_orbs = 1
+drop_essence_element = 4
+drop_essence_count = 6
+drop_astral_crowns = 1
+drop_mythic_fragments = 3
+drop_rift_tokens = 120
+bonus_relic_pool = PackedStringArray()

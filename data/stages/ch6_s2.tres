@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_yuekl"]
+
+[resource]
+script = ExtResource("1_yuekl")
+id = "ch6_s2"
+chapter = 6
+stage_number = 2
+code = "6-2"
+display_name = "Storm-Shoal Deck"
+synopsis = "Intercept Eclipse salvage raiders plundering sky-ship cores."
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+stamina_cost = 12
+recommended_power = 10450
+enemy_level = 20
+difficulty_multiplier = 1.62
+turn_limit_3star = 18
+prerequisite_stage_id = "ch6_s1"
+waves = [["void_reaper", "cinder_automaton", "storm_harpy"], ["solar_zealot", "storm_harpy"]]
+commander_exp = 140
+hero_exp = 760
+reward_gold = 2440
+first_clear_gems = 240
+drop_exp_tomes = 8
+drop_relic_dust = 22
+drop_skill_scrolls = 4
+drop_essence_element = 3
+drop_essence_count = 4
+drop_rift_tokens = 72
+bonus_relic_pool = PackedStringArray("relic_cinder_katana", "relic_sunken_vestment", "relic_gale_compass", "relic_helios_relic", "relic_aegis_radiant")

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_v0spg"]
+
+[resource]
+script = ExtResource("1_v0spg")
+id = "frost_sentinel"
+display_name = "Northreach Frostguard"
+title = "Glacier Halberdier"
+element = 4
+portrait_path = "res://assets/art/enemies/enemy_frost_sentinel.png"
+tint_color = Color(0.38, 0.84, 1, 1)
+ai_profile = "tactician"
+base_hp = 1240
+base_atk = 138
+base_def = 98
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_frost_aegis"

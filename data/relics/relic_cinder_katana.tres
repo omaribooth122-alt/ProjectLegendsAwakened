@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RelicData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/relic_data.gd" id="1_vvf40"]
+
+[resource]
+script = ExtResource("1_vvf40")
+id = "relic_cinder_katana"
+display_name = "Ashen Star Katana"
+description = "Volcanic folded steel humming with high-crit ember resonance."
+rarity = 3
+icon_path = "res://assets/art/icons/relics/relic_weapon_epic.png"
+bonus_atk = 64
+bonus_crit_rate = 0.06
+bonus_crit_dmg = 0.1
+atk_per_level = 12
+crit_rate_per_level = 0.008
+crit_dmg_per_level = 0.015

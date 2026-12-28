@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ShopItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/shop_item_data.gd" id="1_xbeqx"]
+
+[resource]
+script = ExtResource("1_xbeqx")
+id = "shop_02_dust"
+display_name = "Relic Dust Crate (x15)"
+description = "Refined crystal dust for enhancing Astral Relics."
+icon_path = "res://assets/art/icons/currencies/cur_dust.png"
+price = 950
+stock_limit = 10
+grant_id = "relic_dust"
+grant_amount = 15

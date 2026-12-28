@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="HeroData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/hero_data.gd" id="1_1igpy"]
+
+[resource]
+script = ExtResource("1_1igpy")
+id = "bram_ironbastion"
+display_name = "Bram Ironbastion"
+title = "Aegis Warden"
+lore = "Veteran citadel sentinel whose sun-crested tower shield held the Meridian Bridge alone for three days against the first Hollowborn wave."
+recruitment_quote = "Bram Ironbastion reporting! Place me on the frontline—nothing gets past."
+role = 1
+rarity = 2
+base_stars = 2
+portrait_path = "res://assets/art/portraits/hero_bram_ironbastion.png"
+card_art_path = "res://assets/art/cards/card_bram_ironbastion.png"
+accent_color = Color(0.95, 0.78, 0.36, 1)
+base_hp = 1540
+base_atk = 132
+base_def = 138
+base_spd = 96
+base_crit_rate = 0.08
+base_crit_dmg = 1.45
+hp_growth = 108.0
+atk_growth = 9.8
+def_growth = 10.4
+spd_growth = 0.45
+basic_skill_id = "bram_basic"
+active_skill_id = "bram_active"
+ultimate_skill_id = "bram_ult"
+passive_name = "Bulwark Vow"
+passive_description = "Draws single-target enemy strikes onto himself while fortifying squad defenses."

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="RelicData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/relic_data.gd" id="1_j7468"]
+
+[resource]
+script = ExtResource("1_j7468")
+id = "relic_helios_relic"
+display_name = "Helios Sovereign Brand"
+description = "Legendary relic blade infused with unbroken first-dawn sunlight."
+rarity = 4
+icon_path = "res://assets/art/icons/relics/relic_weapon_legendary.png"
+bonus_atk = 96
+bonus_spd = 4
+bonus_crit_rate = 0.09
+bonus_crit_dmg = 0.18
+atk_per_level = 16
+crit_rate_per_level = 0.01
+crit_dmg_per_level = 0.02

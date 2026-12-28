@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="HeroData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/hero_data.gd" id="1_syja6"]
+
+[resource]
+script = ExtResource("1_syja6")
+id = "lyra_sylphwind"
+display_name = "Lyra Sylphwind"
+title = "Tempest Archer"
+faction = "Cloudsea Striders"
+lore = "Pathfinder of the upper wind-currents who scouts drifting islands ahead of the Dawnbreaker airships."
+recruitment_quote = "Winds are clear and my quiver's full—ready to outrun the storm!"
+element = 3
+role = 3
+rarity = 2
+base_stars = 2
+portrait_path = "res://assets/art/portraits/hero_lyra_sylphwind.png"
+card_art_path = "res://assets/art/cards/card_lyra_sylphwind.png"
+accent_color = Color(0.24, 0.88, 0.54, 1)
+base_hp = 1080
+base_atk = 164
+base_def = 82
+base_spd = 124
+base_crit_rate = 0.16
+base_crit_dmg = 1.58
+hp_growth = 74.0
+atk_growth = 12.8
+def_growth = 6.2
+spd_growth = 0.85
+basic_skill_id = "lyra_basic"
+active_skill_id = "lyra_active"
+ultimate_skill_id = "lyra_ult"
+passive_name = "Jetstream Tempo"
+passive_description = "Acts first in most encounters, accelerating allies' Action Gauges."

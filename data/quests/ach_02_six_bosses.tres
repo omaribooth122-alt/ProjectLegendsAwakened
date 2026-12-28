@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_esire"]
+
+[resource]
+script = ExtResource("1_esire")
+id = "ach_02_six_bosses"
+category = "achievement"
+title = "Sky-Continent Liberator"
+description = "Vanquish 6 Chapter Bosses across Acts I & II."
+trigger_type = 8
+target_count = 6
+achievement_tier = "silver"
+achievement_points = 30
+reward_gems = 320
+reward_gold = 3000
+reward_tickets = 2

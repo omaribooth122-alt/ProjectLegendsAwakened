@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_ul6ak"]
+
+[resource]
+script = ExtResource("1_ul6ak")
+id = "ch2_s4"
+chapter = 2
+stage_number = 4
+code = "2-4"
+display_name = "Siren's Sanctum"
+synopsis = "BOSS: Defeat Nereia to sever the abyssal siphon and unlock Darius Cinderbrand!"
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+bgm_id = "battle_boss"
+stamina_cost = 11
+recommended_power = 4450
+enemy_level = 8
+difficulty_multiplier = 1.18
+turn_limit_3star = 20
+prerequisite_stage_id = "ch2_s3"
+pre_dialogue_id = "dlg_ch2_boss"
+post_dialogue_id = "dlg_ch2_outro"
+waves = [["tidebound_golem", "umbral_acolyte"], ["boss_nereia", "bramble_shade"]]
+commander_exp = 80
+hero_exp = 400
+reward_gold = 1500
+first_clear_gems = 360
+drop_exp_tomes = 5
+drop_relic_dust = 14
+drop_skill_scrolls = 3
+drop_awakening_orbs = 2
+drop_essence_element = 4
+drop_essence_count = 4
+drop_rift_tokens = 55
+first_clear_tickets = 2
+first_clear_hero_id = "darius_cinderbrand"
+guaranteed_first_relic_id = "relic_sunken_vestment"
+bonus_relic_pool = PackedStringArray("relic_cinder_katana", "relic_sunken_vestment", "relic_gale_compass", "relic_helios_relic", "relic_aegis_radiant")

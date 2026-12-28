@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_dv71n"]
+
+[resource]
+script = ExtResource("1_dv71n")
+id = "ch7_s3"
+chapter = 7
+stage_number = 3
+code = "7-3"
+display_name = "Chronometer Shaft"
+synopsis = "Ascend the rotating meridian elevator under heavy templar fire."
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+stamina_cost = 13
+recommended_power = 12700
+enemy_level = 24
+difficulty_multiplier = 1.8
+turn_limit_3star = 19
+prerequisite_stage_id = "ch7_s2"
+waves = [["obsidian_knight", "solar_zealot", "void_reaper"], ["astral_behemoth", "solar_zealot"]]
+commander_exp = 172
+hero_exp = 940
+reward_gold = 3050
+first_clear_gems = 280
+drop_exp_tomes = 10
+drop_relic_dust = 26
+drop_skill_scrolls = 5
+drop_essence_element = 0
+drop_essence_count = 5
+drop_rift_tokens = 88
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

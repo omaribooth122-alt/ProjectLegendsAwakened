@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_wj2db"]
+
+[resource]
+script = ExtResource("1_wj2db")
+id = "boss_solon_ult"
+display_name = "Celestial Pier: Dawn Decree"
+description = "Calls down starlight spears across all Vanguards, breaking defenses."
+kind = 2
+target_scope = 1
+power_multiplier = 1.88
+hit_count = 3
+energy_cost = 100
+energy_gain = 0
+status_effect = 9
+status_chance = 0.95
+status_potency = 0.28
+vfx_color = Color(1, 0.88, 0.36, 1)
+cut_in_quote = "No mortal vessel crosses the Starlight Archipelago unjudged!"

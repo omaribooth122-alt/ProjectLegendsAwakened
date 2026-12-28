@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_i66pg"]
+
+[resource]
+script = ExtResource("1_i66pg")
+id = "q_daily_03_level"
+title = "Vanguard Training"
+description = "Level up any Vanguard 2 times."
+trigger_type = 4
+target_count = 2
+daily_points = 15
+reward_exp_tomes = 3

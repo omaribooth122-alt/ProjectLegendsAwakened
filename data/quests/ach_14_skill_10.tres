@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_bfspv"]
+
+[resource]
+script = ExtResource("1_bfspv")
+id = "ach_14_skill_10"
+category = "achievement"
+title = "Tactical Savant"
+description = "Upgrade Vanguard Skills 10 times."
+trigger_type = 16
+target_count = 10
+achievement_tier = "silver"
+achievement_points = 30
+reward_gems = 280
+reward_gold = 2500
+reward_exp_tomes = 6

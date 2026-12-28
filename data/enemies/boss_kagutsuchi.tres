@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_jthgw"]
+
+[resource]
+script = ExtResource("1_jthgw")
+id = "boss_kagutsuchi"
+display_name = "Kagutsuchi-Zero"
+title = "Ashen Overlord"
+element = 2
+is_boss = true
+portrait_path = "res://assets/art/enemies/boss_kagutsuchi.png"
+tint_color = Color(1, 0.32, 0.16, 1)
+ai_profile = "boss_enrage"
+base_hp = 4600
+base_atk = 210
+base_def = 122
+base_spd = 120
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_pyro_breath"
+ultimate_skill_id = "boss_kagutsuchi_ult"
+enrage_atk_bonus = 0.28

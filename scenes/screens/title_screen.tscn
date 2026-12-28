@@ -1,0 +1,128 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/screens/title_screen.gd" id="1_title"]
+[ext_resource type="Texture2D" path="res://assets/art/backgrounds/bg_sky_citadel.png" id="2_bg"]
+[ext_resource type="Shader" path="res://assets/shaders/cosmic_aura.gdshader" id="3_shader"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_aura"]
+shader = ExtResource("3_shader")
+shader_parameter/shimmer_strength = 0.24
+
+[node name="TitleScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_title")
+
+[node name="Backdrop" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="CosmicVeil" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_aura")
+modulate = Color(1, 1, 1, 0.30)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Shade" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.03, 0.04, 0.1, 0.28)
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 120
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 96
+
+[node name="VBox" type="VBoxContainer" parent="Margin"]
+layout_mode = 2
+theme_override_constants/separation = 26
+alignment = 1
+
+[node name="SubBadge" type="Label" parent="Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 26
+text = "✦  AETHELGARD: SHATTERED MERIDIAN  ✦"
+horizontal_alignment = 1
+
+[node name="MainTitle" type="Label" parent="Margin/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.84, 0.34, 1)
+theme_override_colors/font_outline_color = Color(0.04, 0.05, 0.12, 1)
+theme_override_constants/outline_size = 12
+theme_override_font_sizes/font_size = 66
+text = "PROJECT:\nLEGENDS AWAKENED"
+horizontal_alignment = 1
+
+[node name="PortraitCard" type="PanelContainer" parent="Margin/VBox"]
+custom_minimum_size = Vector2(440, 440)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="HeroPreview" type="TextureRect" parent="Margin/VBox/PortraitCard"]
+unique_name_in_owner = true
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Spacer" type="Control" parent="Margin/VBox"]
+custom_minimum_size = Vector2(0, 12)
+layout_mode = 2
+
+[node name="ProfileStatus" type="Label" parent="Margin/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.92, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "SAVE DETECTED"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="NameInput" type="LineEdit" parent="Margin/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 86)
+layout_mode = 2
+placeholder_text = "Commander Callsign..."
+alignment = 1
+max_length = 18
+
+[node name="PlayBtn" type="Button" parent="Margin/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 108)
+layout_mode = 2
+theme_override_font_sizes/font_size = 34
+text = "AWAKEN & PLAY ▶"
+
+[node name="VersionLabel" type="Label" parent="Margin/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.68, 0.74, 0.88, 0.85)
+theme_override_font_sizes/font_size = 21
+text = "v1.0.0"
+horizontal_alignment = 1

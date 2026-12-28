@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_fkqlv"]
+
+[resource]
+script = ExtResource("1_fkqlv")
+id = "dlg_ch4_boss"
+chapter_label = "CHAPTER IV CLIMAX — HEART OF THE CANOPY"
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_sylvara.png",
+"side": "right",
+"speaker": "Sylvara",
+"text": "You harvest the sky's light and leave the roots to wither. Let the Rift's violet thorns claim your steel!",
+"title": "Blighted Dryad Matriarch"
+}, {
+"portrait": "res://assets/art/portraits/hero_lyra_sylphwind.png",
+"side": "left",
+"speaker": "Lyra Sylphwind",
+"text": "The Sovereign poisoned the World-Tree's roots, Sylvara—we're here to free it! Strike hard, Commander!",
+"title": "Tempest Archer"
+}]

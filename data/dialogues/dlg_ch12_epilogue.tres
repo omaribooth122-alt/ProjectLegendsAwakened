@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_xtx8x"]
+
+[resource]
+script = ExtResource("1_xtx8x")
+id = "dlg_ch12_epilogue"
+chapter_label = "GRAND EPILOGUE — LEGENDS AWAKENED"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_seraphina_lin.png",
+"side": "left",
+"speaker": "Seraphina Lin",
+"text": "Look up, everyone! The Umbral Rift has sealed—golden starlight is pouring back across every sky-continent of Aethelgard!",
+"title": "Tideweaver Oracle"
+}, {
+"portrait": "res://assets/art/portraits/hero_vespera_nyx.png",
+"side": "right",
+"speaker": "Vespera Nyx",
+"text": "The meridian ley-lines are stable for the first time in a century. Even the Eclipse bends to your command now, Commander.",
+"title": "Eclipse Weaver"
+}, {
+"portrait": "res://assets/art/portraits/hero_ryohei_kurogane.png",
+"side": "left",
+"speaker": "Ryohei Kurogane",
+"text": "Heh. Peace is nice, though the Sovereign's echoes still linger in the Apex Challenges. Keep your blades sharp.",
+"title": "Cinder Ronin"
+}, {
+"portrait": "res://assets/art/portraits/hero_kaelen_voss.png",
+"side": "right",
+"speaker": "Kaelen Voss",
+"text": "From the Fractured Sky Citadel to the Sovereign's Throne—thank you for leading us, Commander. Wait... what is that golden pillar rising above the Cloudsea?!",
+"title": "Dawnblade Striker"
+}]

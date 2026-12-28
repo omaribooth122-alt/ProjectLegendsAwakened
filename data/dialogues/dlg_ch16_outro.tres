@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_2h447"]
+
+[resource]
+script = ExtResource("1_2h447")
+id = "dlg_ch16_outro"
+chapter_label = "ACT V COMPLETE — GATES OF ETERNITY OPEN!"
+backdrop_path = "res://assets/art/backgrounds/bg_celestial_horizon.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_ryohei_kurogane.png",
+"side": "left",
+"speaker": "Ryohei Kurogane",
+"text": "Pyraxion's anvil cracked clean in two. Look above the horizon—the Celestial Gate to Act VI and the Eternal Meridian has opened.",
+"title": "Cinder Ronin"
+}, {
+"portrait": "res://assets/art/portraits/hero_kaelen_voss.png",
+"side": "right",
+"speaker": "Kaelen Voss",
+"text": "Four chapters stand between us and Aethelon himself. Every Vanguard, every Transcendence—Act VI begins now!",
+"title": "Dawnblade Striker"
+}]

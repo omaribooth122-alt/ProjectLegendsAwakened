@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_p7erb"]
+
+[resource]
+script = ExtResource("1_p7erb")
+id = "dlg_ch20_boss"
+chapter_label = "THE FINAL BATTLE — ARCHITECT OF THE ETERNAL MERIDIAN"
+backdrop_path = "res://assets/art/backgrounds/bg_eternal_meridian.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_aethelon.png",
+"side": "right",
+"speaker": "Aethelon",
+"text": "So the guardians of a fractured world stand at the Origin Throne. I planned to unwrite Aethelgard and forge a flawless sky—yet your unyielding resonance defies every law I authored.",
+"title": "Architect of the Eternal Meridian"
+}, {
+"portrait": "res://assets/art/portraits/hero_vespera_nyx.png",
+"side": "left",
+"speaker": "Vespera Nyx",
+"text": "Perfection without free will is a hollow cage, Aethelon. Our flaws, our struggles, our choices—that is what awakened our legends!",
+"title": "Eclipse Weaver"
+}, {
+"portrait": "res://assets/art/enemies/boss_aethelon.png",
+"side": "right",
+"speaker": "Aethelon",
+"text": "Then prove it against Eternity itself! Show me the strength of PROJECT: LEGENDS AWAKENED!",
+"title": "Architect of the Eternal Meridian"
+}, {
+"portrait": "res://assets/art/portraits/hero_kaelen_voss.png",
+"side": "left",
+"speaker": "Kaelen Voss",
+"text": "All twelve Vanguards—Meridian Ascension, Team Overdrive, EVERYTHING WE HAVE! FOR AETHELGARD!",
+"title": "Dawnblade Striker"
+}]

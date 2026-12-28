@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_4xr2y"]
+
+[resource]
+script = ExtResource("1_4xr2y")
+id = "q_mile_02_enemies"
+category = "milestone"
+title = "Rift Purger"
+description = "Defeat 12 Hollowborn or corrupted foes in battle."
+trigger_type = 2
+target_count = 12
+reward_gems = 200
+reward_gold = 1200
+reward_exp_tomes = 5

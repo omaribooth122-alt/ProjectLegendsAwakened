@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ShopItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/shop_item_data.gd" id="1_667bg"]
+
+[resource]
+script = ExtResource("1_667bg")
+id = "shop_05_orbs"
+display_name = "Awakening Orbs (x2)"
+description = "Condensed astral spheres required to ascend Vanguards."
+icon_path = "res://assets/art/icons/currencies/cur_orb.png"
+currency = "rift_tokens"
+price = 60
+stock_limit = 8
+grant_id = "awakening_orb"
+grant_amount = 2

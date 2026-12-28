@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="RelicData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/relic_data.gd" id="1_rri8r"]
+
+[resource]
+script = ExtResource("1_rri8r")
+id = "relic_citadel_plate"
+display_name = "Citadel Mail"
+description = "Reinforced sky-citadel brigandine woven with resonance fibers."
+slot = 1
+icon_path = "res://assets/art/icons/relics/relic_armor_rare.png"
+bonus_hp = 240
+bonus_def = 28
+hp_per_level = 55
+def_per_level = 6

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_su5vq"]
+
+[resource]
+script = ExtResource("1_su5vq")
+id = "solar_zealot"
+display_name = "Sunforge Templar"
+title = "Clockwork Zealot"
+element = 0
+portrait_path = "res://assets/art/enemies/enemy_solar_zealot.png"
+tint_color = Color(1, 0.82, 0.28, 1)
+ai_profile = "tactician"
+base_hp = 1220
+base_atk = 150
+base_def = 92
+base_spd = 106
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_solar_smite"

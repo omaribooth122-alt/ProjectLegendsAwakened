@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_ynyge"]
+
+[resource]
+script = ExtResource("1_ynyge")
+id = "dlg_ch19_boss"
+chapter_label = "CHAPTER XIX CLIMAX — CONSTELLATION SUMMIT"
+backdrop_path = "res://assets/art/backgrounds/bg_eternal_meridian.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_seraphiel.png",
+"side": "right",
+"speaker": "Seraphiel",
+"text": "Impressive, Dawnbreakers. You healed a broken sky and conquered Time and Shadow. Now endure the Judgement of Twelve Constellations!",
+"title": "Herald of the Primordial Meridian"
+}, {
+"portrait": "res://assets/art/portraits/hero_kaelen_voss.png",
+"side": "left",
+"speaker": "Kaelen Voss",
+"text": "Twelve Vanguards standing as one! Answer the Herald with everything we've earned, Commander!",
+"title": "Dawnblade Striker"
+}]

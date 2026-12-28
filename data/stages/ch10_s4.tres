@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_mcmr2"]
+
+[resource]
+script = ExtResource("1_mcmr2")
+id = "ch10_s4"
+chapter = 10
+stage_number = 4
+code = "10-4"
+display_name = "Crucible of Zero-Point Flame"
+synopsis = "BOSS: Defeat Kagutsuchi-Zero, Ashen Overlord, and unlock Vespera Nyx (SSR)!"
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+bgm_id = "battle_boss"
+stamina_cost = 15
+recommended_power = 17100
+enemy_level = 29
+difficulty_multiplier = 2.26
+turn_limit_3star = 23
+prerequisite_stage_id = "ch10_s3"
+pre_dialogue_id = "dlg_ch10_boss"
+post_dialogue_id = "dlg_ch10_outro"
+waves = [["pyro_drake", "astral_behemoth"], ["boss_kagutsuchi", "solar_zealot"]]
+commander_exp = 270
+hero_exp = 1480
+reward_gold = 4850
+first_clear_gems = 580
+drop_exp_tomes = 14
+drop_relic_dust = 42
+drop_skill_scrolls = 8
+drop_awakening_orbs = 4
+drop_essence_element = 2
+drop_essence_count = 7
+drop_meridian_cores = 1
+drop_rift_tokens = 140
+first_clear_tickets = 4
+first_clear_hero_id = "vespera_nyx"
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

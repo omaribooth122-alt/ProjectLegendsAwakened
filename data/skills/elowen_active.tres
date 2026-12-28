@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_gq5gu"]
+
+[resource]
+script = ExtResource("1_gq5gu")
+id = "elowen_active"
+display_name = "Dewdrop Poultice"
+description = "Strongly heals the most injured ally, cleanses debuffs, and grants DEF+."
+kind = 1
+element = 3
+target_scope = 2
+power_multiplier = 0.0
+cooldown_turns = 2
+energy_gain = 30
+heal_multiplier = 1.95
+cleanse_debuffs = true
+status_effect = 2
+vfx_color = Color(0.38, 0.96, 0.56, 1)

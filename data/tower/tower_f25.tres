@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_oo7hf"]
+
+[resource]
+script = ExtResource("1_oo7hf")
+id = "tower_f25"
+is_tower = true
+tower_floor = 25
+mutator_id = "chain_overload"
+chapter = 0
+stage_number = 25
+code = "F25"
+display_name = "Apex Crucible: Kagutsuchi & Malakor"
+synopsis = "Astral Tower Floor 25 (Meridian Convergence Mutator) — Ascend for Astral Crowns & Mythic Relic Fragments!"
+backdrop_path = "res://assets/art/backgrounds/bg_frost_bastion.png"
+bgm_id = "battle_boss"
+stamina_cost = 12
+recommended_power = 24480
+enemy_level = 35
+difficulty_multiplier = 2.708
+turn_limit_3star = 22
+prerequisite_stage_id = "tower_f24"
+waves = [["astral_behemoth", "void_reaper"], ["boss_kagutsuchi", "boss_malakor"]]
+commander_exp = 330
+hero_exp = 1795
+reward_gold = 7300
+first_clear_gems = 490
+drop_exp_tomes = 9
+drop_relic_dust = 37
+drop_skill_scrolls = 7
+drop_awakening_orbs = 2
+drop_essence_element = 1
+drop_essence_count = 8
+drop_meridian_cores = 1
+drop_astral_crowns = 2
+drop_mythic_fragments = 5
+drop_rift_tokens = 185
+bonus_relic_pool = PackedStringArray()

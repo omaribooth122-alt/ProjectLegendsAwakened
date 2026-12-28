@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_ptwy3"]
+
+[resource]
+script = ExtResource("1_ptwy3")
+id = "ch3_s4"
+chapter = 3
+stage_number = 4
+code = "3-4"
+display_name = "Heart of the Furnace"
+synopsis = "BOSS: Shut down Ignivar, Furnace Colossus, to save the Stronghold and unlock Mira Emberheart (SR)!"
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+bgm_id = "battle_boss"
+stamina_cost = 12
+recommended_power = 6100
+enemy_level = 12
+difficulty_multiplier = 1.32
+turn_limit_3star = 20
+prerequisite_stage_id = "ch3_s3"
+pre_dialogue_id = "dlg_ch3_boss"
+post_dialogue_id = "dlg_ch3_outro"
+waves = [["cinder_automaton", "pyro_drake"], ["boss_ignivar", "cinder_automaton"]]
+commander_exp = 105
+hero_exp = 540
+reward_gold = 1950
+first_clear_gems = 400
+drop_exp_tomes = 7
+drop_relic_dust = 18
+drop_skill_scrolls = 4
+drop_awakening_orbs = 2
+drop_essence_element = 2
+drop_essence_count = 4
+drop_rift_tokens = 65
+first_clear_tickets = 2
+first_clear_hero_id = "mira_emberheart"
+guaranteed_first_relic_id = "relic_gale_compass"
+bonus_relic_pool = PackedStringArray("relic_cinder_katana", "relic_sunken_vestment", "relic_gale_compass", "relic_helios_relic", "relic_aegis_radiant")

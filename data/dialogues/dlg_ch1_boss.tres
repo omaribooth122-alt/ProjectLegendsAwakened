@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_rato2"]
+
+[resource]
+script = ExtResource("1_rato2")
+id = "dlg_ch1_boss"
+chapter_label = "CHAPTER I CLIMAX — CRACKED SPIRE"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_valkor.png",
+"side": "right",
+"speaker": "Valkor",
+"text": "You dare ascend the Dawn Spire bearing mortal blades? The Meridian belongs to the Sovereign Eclipse now!",
+"title": "Warden of the Cracked Spire"
+}, {
+"portrait": "res://assets/art/portraits/hero_kaelen_voss.png",
+"side": "left",
+"speaker": "Kaelen Voss",
+"text": "Valkor was once the Citadel's grand sentinel... the Rift shattered his core. Ready your Awakening Gauges—we break his guard together!",
+"title": "Dawnblade Striker"
+}]

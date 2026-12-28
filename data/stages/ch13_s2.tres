@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_iggpf"]
+
+[resource]
+script = ExtResource("1_iggpf")
+id = "ch13_s2"
+chapter = 13
+stage_number = 2
+code = "13-2"
+display_name = "Luminous Moorings"
+synopsis = "Clear celestial dock guardians trying to sever the Dawnbreaker sky-fleet."
+backdrop_path = "res://assets/art/backgrounds/bg_celestial_horizon.png"
+stamina_cost = 16
+recommended_power = 21200
+enemy_level = 31
+difficulty_multiplier = 2.66
+turn_limit_3star = 22
+prerequisite_stage_id = "ch13_s1"
+waves = [["solar_zealot", "obsidian_knight", "pyro_drake"], ["astral_behemoth", "solar_zealot", "umbral_acolyte"]]
+commander_exp = 355
+hero_exp = 1980
+reward_gold = 6250
+first_clear_gems = 400
+drop_exp_tomes = 17
+drop_relic_dust = 54
+drop_skill_scrolls = 10
+drop_essence_element = 0
+drop_essence_count = 8
+drop_mythic_fragments = 2
+drop_rift_tokens = 188
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

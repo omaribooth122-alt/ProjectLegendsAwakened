@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_dth1g"]
+
+[resource]
+script = ExtResource("1_dth1g")
+id = "ch20_s2"
+chapter = 20
+stage_number = 2
+code = "20-2"
+display_name = "Echoes of the Archons"
+synopsis = "Conquer the united celestial echoes of Vyridian, Pyraxion, Chronovar & Umbrathos."
+backdrop_path = "res://assets/art/backgrounds/bg_eternal_meridian.png"
+bgm_id = "battle_boss"
+stamina_cost = 20
+recommended_power = 33800
+enemy_level = 42
+difficulty_multiplier = 4.1
+turn_limit_3star = 26
+prerequisite_stage_id = "ch20_s1"
+waves = [["boss_vyridian", "boss_pyraxion"], ["boss_chronovar", "boss_umbrathos"]]
+commander_exp = 780
+hero_exp = 4450
+reward_gold = 13500
+first_clear_gems = 700
+drop_exp_tomes = 37
+drop_relic_dust = 124
+drop_skill_scrolls = 21
+drop_awakening_orbs = 6
+drop_essence_element = 1
+drop_essence_count = 15
+drop_astral_crowns = 2
+drop_mythic_fragments = 8
+drop_rift_tokens = 410
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

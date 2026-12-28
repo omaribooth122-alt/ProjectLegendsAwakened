@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_7wqnb"]
+
+[resource]
+script = ExtResource("1_7wqnb")
+id = "ch18_s2"
+chapter = 18
+stage_number = 2
+code = "18-2"
+display_name = "Obsidian Prism Gallery"
+synopsis = "Shatter void lenses amplifying Umbrathos's shadow projections."
+backdrop_path = "res://assets/art/backgrounds/bg_celestial_horizon.png"
+stamina_cost = 19
+recommended_power = 31200
+enemy_level = 40
+difficulty_multiplier = 3.72
+turn_limit_3star = 25
+prerequisite_stage_id = "ch18_s1"
+waves = [["void_reaper", "astral_behemoth", "pyro_drake"], ["astral_behemoth", "void_reaper", "umbral_acolyte"]]
+commander_exp = 620
+hero_exp = 3520
+reward_gold = 10600
+first_clear_gems = 520
+drop_exp_tomes = 29
+drop_relic_dust = 94
+drop_skill_scrolls = 16
+drop_essence_element = 1
+drop_essence_count = 12
+drop_mythic_fragments = 5
+drop_rift_tokens = 325
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

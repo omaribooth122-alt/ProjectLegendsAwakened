@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_p7dws"]
+
+[resource]
+script = ExtResource("1_p7dws")
+id = "raid_03_pyro"
+is_raid = true
+mutator_id = "chain_overload"
+chapter = 0
+stage_number = 3
+code = "RAID-III"
+display_name = "Ashen Overlord Raid: Kagutsuchi-Zero"
+synopsis = "10-Turn Score-Attack Raid: Meridian Convergence doubles Cascade Chain bonuses against Kagutsuchi-Zero!"
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+bgm_id = "battle_boss"
+stamina_cost = 15
+recommended_power = 16500
+enemy_level = 32
+difficulty_multiplier = 14.5
+waves = [["boss_kagutsuchi"]]
+commander_exp = 200
+hero_exp = 1100
+reward_gold = 4000
+drop_relic_dust = 32
+drop_essence_element = 2
+drop_essence_count = 7
+drop_astral_crowns = 2
+drop_mythic_fragments = 5
+drop_rift_tokens = 120
+bonus_relic_pool = PackedStringArray()

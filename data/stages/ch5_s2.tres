@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_gccya"]
+
+[resource]
+script = ExtResource("1_gccya")
+id = "ch5_s2"
+chapter = 5
+stage_number = 2
+code = "5-2"
+display_name = "Crystalline Ramparts"
+synopsis = "Relieve the Northern Watch garrison trapped behind glacier walls."
+backdrop_path = "res://assets/art/backgrounds/bg_frost_bastion.png"
+stamina_cost = 11
+recommended_power = 8650
+enemy_level = 17
+difficulty_multiplier = 1.48
+turn_limit_3star = 18
+prerequisite_stage_id = "ch5_s1"
+waves = [["frost_sentinel", "frost_sentinel"], ["obsidian_knight", "tidebound_golem", "umbral_acolyte"]]
+commander_exp = 120
+hero_exp = 640
+reward_gold = 2100
+first_clear_gems = 240
+drop_exp_tomes = 7
+drop_relic_dust = 19
+drop_skill_scrolls = 4
+drop_essence_element = 4
+drop_essence_count = 3
+drop_rift_tokens = 62
+bonus_relic_pool = PackedStringArray("relic_cinder_katana", "relic_sunken_vestment", "relic_gale_compass", "relic_helios_relic", "relic_aegis_radiant")

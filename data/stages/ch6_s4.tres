@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_j6em6"]
+
+[resource]
+script = ExtResource("1_j6em6")
+id = "ch6_s4"
+chapter = 6
+stage_number = 4
+code = "6-4"
+display_name = "Bridge of the Zephyrus"
+synopsis = "BOSS: Reclaim Zephyrus, Tempest Dreadnought, and unlock Noxian Drift!"
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+bgm_id = "battle_boss"
+stamina_cost = 13
+recommended_power = 11450
+enemy_level = 22
+difficulty_multiplier = 1.7
+turn_limit_3star = 21
+prerequisite_stage_id = "ch6_s3"
+pre_dialogue_id = "dlg_ch6_boss"
+post_dialogue_id = "dlg_ch6_outro"
+waves = [["storm_harpy", "void_reaper"], ["boss_zephyrus", "storm_harpy"]]
+commander_exp = 170
+hero_exp = 900
+reward_gold = 3000
+first_clear_gems = 460
+drop_exp_tomes = 10
+drop_relic_dust = 26
+drop_skill_scrolls = 5
+drop_awakening_orbs = 3
+drop_essence_element = 3
+drop_essence_count = 5
+drop_rift_tokens = 88
+first_clear_tickets = 3
+first_clear_hero_id = "noxian_drift"
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

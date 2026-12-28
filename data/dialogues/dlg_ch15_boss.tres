@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_dtc6c"]
+
+[resource]
+script = ExtResource("1_dtc6c")
+id = "dlg_ch15_boss"
+chapter_label = "CHAPTER XV CLIMAX — ELDER ROOT THRONE"
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_vyridian.png",
+"side": "right",
+"speaker": "Vyridian",
+"text": "THE BRANCHES GREW WILD AND CRACKED THE SKY. RETURN TO SEED AND SOIL!",
+"title": "Elder World-Root Colossus"
+}, {
+"portrait": "res://assets/art/portraits/hero_soraia_windcrest.png",
+"side": "left",
+"speaker": "Soraia Windcrest",
+"text": "Our sky-continents healed themselves through unity, Vyridian! Let our harmonic winds prove we're worth preserving!",
+"title": "Cloudsea Tactician"
+}]

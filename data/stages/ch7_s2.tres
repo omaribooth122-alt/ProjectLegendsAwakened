@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_ahinj"]
+
+[resource]
+script = ExtResource("1_ahinj")
+id = "ch7_s2"
+chapter = 7
+stage_number = 2
+code = "7-2"
+display_name = "Heliostat Gallery"
+synopsis = "Shatter the mirror arrays focusing Eclipse beams onto Aethelgard."
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+stamina_cost = 12
+recommended_power = 12250
+enemy_level = 23
+difficulty_multiplier = 1.76
+turn_limit_3star = 19
+prerequisite_stage_id = "ch7_s1"
+waves = [["solar_zealot", "pyro_drake", "solar_zealot"], ["astral_behemoth", "umbral_acolyte"]]
+commander_exp = 164
+hero_exp = 890
+reward_gold = 2880
+first_clear_gems = 260
+drop_exp_tomes = 9
+drop_relic_dust = 25
+drop_skill_scrolls = 5
+drop_essence_element = 0
+drop_essence_count = 4
+drop_rift_tokens = 84
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

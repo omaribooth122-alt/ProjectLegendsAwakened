@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_u6fct"]
+
+[resource]
+script = ExtResource("1_u6fct")
+id = "ch12_s2"
+chapter = 12
+stage_number = 2
+code = "12-2"
+display_name = "Vortex of Twelve Stars"
+synopsis = "Fight past the Sovereign's elemental echoes defending the Eclipse Heart."
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+bgm_id = "battle_boss"
+stamina_cost = 15
+recommended_power = 19100
+enemy_level = 30
+difficulty_multiplier = 2.46
+turn_limit_3star = 23
+prerequisite_stage_id = "ch12_s1"
+waves = [["boss_ignivar", "void_reaper"], ["boss_borealis", "umbral_acolyte"]]
+commander_exp = 305
+hero_exp = 1720
+reward_gold = 5450
+first_clear_gems = 400
+drop_exp_tomes = 16
+drop_relic_dust = 50
+drop_skill_scrolls = 9
+drop_awakening_orbs = 2
+drop_essence_element = 1
+drop_essence_count = 8
+drop_rift_tokens = 160
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_k4w1c"]
+
+[resource]
+script = ExtResource("1_k4w1c")
+id = "darius_basic"
+display_name = "Anvil Cleave"
+description = "Heavy furnace-axe chop slamming a single enemy."
+element = 2
+power_multiplier = 1.02
+energy_gain = 24
+vfx_color = Color(0.98, 0.48, 0.22, 1)

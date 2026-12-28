@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_6io5r"]
+
+[resource]
+script = ExtResource("1_6io5r")
+id = "dlg_ch12_boss"
+chapter_label = "FINAL CLIMAX — SOVEREIGN OF THE UMBRAL RIFT"
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_malakor.png",
+"side": "right",
+"speaker": "Malakor",
+"text": "Twelve chapters of defiance... remarkable. Yet dawn always fades into night. Come, Resonance Commander—witness the collapse of Aethelgard!",
+"title": "Sovereign of the Umbral Rift"
+}, {
+"portrait": "res://assets/art/portraits/hero_kaelen_voss.png",
+"side": "left",
+"speaker": "Kaelen Voss",
+"text": "Not while the Dawnbreaker Order stands! Awaken your Meridian Forms, purify his Rift Hazards, and unleash everything we have!",
+"title": "Dawnblade Striker"
+}]

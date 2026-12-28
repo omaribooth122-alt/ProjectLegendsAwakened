@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_fvxpw"]
+
+[resource]
+script = ExtResource("1_fvxpw")
+id = "q_daily_01_stage"
+title = "First Sortie"
+description = "Clear any 1 Story Campaign mission."
+reward_gems = 80
+reward_gold = 600
+reward_stamina = 15

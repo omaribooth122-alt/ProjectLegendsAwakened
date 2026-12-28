@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_66fef"]
+
+[resource]
+script = ExtResource("1_66fef")
+id = "hollow_wisp"
+display_name = "Hollow Wisp"
+title = "Rift Echo"
+portrait_path = "res://assets/art/enemies/enemy_hollow_wisp.png"
+tint_color = Color(0.75, 0.42, 0.96, 1)
+base_hp = 620
+base_atk = 104
+base_def = 48
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_dark_mend"

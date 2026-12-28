@@ -1,0 +1,242 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/screens/home_screen.gd" id="1_home"]
+[ext_resource type="Texture2D" path="res://assets/art/backgrounds/bg_sky_citadel.png" id="2_bg"]
+
+[node name="HomeScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_home")
+
+[node name="Backdrop" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Shade" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.03, 0.04, 0.1, 0.72)
+
+[node name="Scroll" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+
+[node name="Pad" type="MarginContainer" parent="Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="VBox" type="VBoxContainer" parent="Scroll/Pad"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="ShowcaseCard" type="PanelContainer" parent="Scroll/Pad/VBox"]
+layout_mode = 2
+
+[node name="HBox" type="HBoxContainer" parent="Scroll/Pad/VBox/ShowcaseCard"]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="ShowcasePortrait" type="TextureRect" parent="Scroll/Pad/VBox/ShowcaseCard/HBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(240, 240)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="InfoVBox" type="VBoxContainer" parent="Scroll/Pad/VBox/ShowcaseCard/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="ShowcaseName" type="Label" parent="Scroll/Pad/VBox/ShowcaseCard/HBox/InfoVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.84, 0.34, 1)
+theme_override_font_sizes/font_size = 28
+text = "Kaelen Voss"
+autowrap_mode = 3
+
+[node name="ShowcaseTitle" type="Label" parent="Scroll/Pad/VBox/ShowcaseCard/HBox/InfoVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.45, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "Dawnblade Striker"
+autowrap_mode = 3
+
+[node name="ShowcaseQuote" type="Label" parent="Scroll/Pad/VBox/ShowcaseCard/HBox/InfoVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.86, 0.9, 0.98, 1)
+theme_override_font_sizes/font_size = 21
+text = "\"Dawn breaks across the shattered sky!\""
+autowrap_mode = 3
+
+[node name="BtnRow" type="HBoxContainer" parent="Scroll/Pad/VBox/ShowcaseCard/HBox/InfoVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="CycleHeroBtn" type="Button" parent="Scroll/Pad/VBox/ShowcaseCard/HBox/InfoVBox/BtnRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 22
+text = "SWITCH ↻"
+
+[node name="InspectHeroBtn" type="Button" parent="Scroll/Pad/VBox/ShowcaseCard/HBox/InfoVBox/BtnRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 22
+text = "UPGRADE ✦"
+
+[node name="ExpPanel" type="PanelContainer" parent="Scroll/Pad/VBox"]
+layout_mode = 2
+
+[node name="ExpVBox" type="VBoxContainer" parent="Scroll/Pad/VBox/ExpPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ExpLabel" type="Label" parent="Scroll/Pad/VBox/ExpPanel/ExpVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "COMMANDER RANK 1"
+horizontal_alignment = 1
+
+[node name="ExpBar" type="ProgressBar" parent="Scroll/Pad/VBox/ExpPanel/ExpVBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 22)
+layout_mode = 2
+show_percentage = false
+
+[node name="NextMissionCard" type="PanelContainer" parent="Scroll/Pad/VBox"]
+layout_mode = 2
+
+[node name="MissionVBox" type="VBoxContainer" parent="Scroll/Pad/VBox/NextMissionCard"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="NextStageTitle" type="Label" parent="Scroll/Pad/VBox/NextMissionCard/MissionVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.82, 0.3, 1)
+theme_override_font_sizes/font_size = 28
+text = "NEXT SORTIE: 1-1"
+autowrap_mode = 3
+
+[node name="NextStageDesc" type="Label" parent="Scroll/Pad/VBox/NextMissionCard/MissionVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.84, 0.88, 0.96, 1)
+theme_override_font_sizes/font_size = 22
+text = "Purge the first wave..."
+autowrap_mode = 3
+
+[node name="DeployNextBtn" type="Button" parent="Scroll/Pad/VBox/NextMissionCard/MissionVBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 88)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "DEPLOY TO 1-1 ▶"
+
+[node name="SquadPanel" type="PanelContainer" parent="Scroll/Pad/VBox"]
+layout_mode = 2
+
+[node name="SquadVBox" type="VBoxContainer" parent="Scroll/Pad/VBox/SquadPanel"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="SquadPowerLabel" type="Label" parent="Scroll/Pad/VBox/SquadPanel/SquadVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.45, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 25
+text = "ACTIVE SQUAD"
+horizontal_alignment = 1
+
+[node name="SquadSynergyLabel" type="Label" parent="Scroll/Pad/VBox/SquadPanel/SquadVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.84, 0.38, 1)
+theme_override_font_sizes/font_size = 18
+text = "LEADER AURA & SQUAD SYNERGY"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="SquadRow" type="HBoxContainer" parent="Scroll/Pad/VBox/SquadPanel/SquadVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="EndgameBtn" type="Button" parent="Scroll/Pad/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 88)
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "✦ ENDGAME CITADEL — ASTRAL TOWER & RAIDS ▶"
+
+[node name="QuickGrid" type="GridContainer" parent="Scroll/Pad/VBox"]
+layout_mode = 2
+theme_override_constants/h_separation = 14
+theme_override_constants/v_separation = 14
+columns = 2
+
+[node name="TrialsBtn" type="Button" parent="Scroll/Pad/VBox/QuickGrid"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 26
+text = "ASTRAL TRIALS"
+
+[node name="QuestsBtn" type="Button" parent="Scroll/Pad/VBox/QuickGrid"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 26
+text = "QUESTS & ORDERS"
+
+[node name="SummonBtn" type="Button" parent="Scroll/Pad/VBox/QuickGrid"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 26
+text = "RESONANCE ALTAR"
+
+[node name="RosterBtn" type="Button" parent="Scroll/Pad/VBox/QuickGrid"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 26
+text = "SQUAD & RELICS"

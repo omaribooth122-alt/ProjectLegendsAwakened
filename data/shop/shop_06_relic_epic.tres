@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ShopItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/shop_item_data.gd" id="1_0827u"]
+
+[resource]
+script = ExtResource("1_0827u")
+id = "shop_06_relic_epic"
+display_name = "Cloudsea Astrolabe (Epic)"
+description = "High-speed Epic Charm granting +10 SPD and +6% Crit Rate."
+icon_path = "res://assets/art/icons/relics/relic_charm_epic.png"
+currency = "rift_tokens"
+price = 120
+stock_limit = 2
+grant_type = "relic"
+grant_id = "relic_gale_compass"
+grant_amount = 1

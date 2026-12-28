@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_67iub"]
+
+[resource]
+script = ExtResource("1_67iub")
+id = "dlg_ch6_intro"
+chapter_label = "CHAPTER VI — CLOUDSEA ARMADA GRAVEYARD"
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_noxian_drift.png",
+"side": "right",
+"speaker": "Noxian Drift",
+"text": "Keep your voices down. The Eclipse hijacked the Dawnbreaker flagship Zephyrus inside this storm-shoal. One false step and its gale cannons shred us.",
+"title": "Rift Scout"
+}, {
+"portrait": "res://assets/art/portraits/hero_kaelen_voss.png",
+"side": "left",
+"speaker": "Kaelen Voss",
+"text": "Noxian from the Astral Observatory? If you've got eyes on the dreadnought's weak points, lead the strike.",
+"title": "Dawnblade Striker"
+}]

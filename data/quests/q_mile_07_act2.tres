@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_7xwt6"]
+
+[resource]
+script = ExtResource("1_7xwt6")
+id = "q_mile_07_act2"
+category = "milestone"
+title = "Act II Conqueror"
+description = "Defeat 6 Chapter Bosses (Chapters I–VI)."
+trigger_type = 8
+target_count = 6
+reward_gems = 480
+reward_gold = 4000
+reward_awakening_orbs = 3
+reward_tickets = 3
+reward_essence_element = 3
+reward_essence_count = 6

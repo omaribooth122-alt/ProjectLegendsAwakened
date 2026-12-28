@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_l7uuu"]
+
+[resource]
+script = ExtResource("1_l7uuu")
+id = "challenge_01_spire_rematch"
+is_trial = true
+is_challenge = true
+daily_bonus_runs = 2
+chapter = 0
+stage_number = 7
+code = "C-1"
+display_name = "Spire & Forge Boss Rush"
+synopsis = "Repeatable Challenge (2x Daily Bonus): Back-to-back showdown against Valkor & Ignivar for Pyro Essence & Orbs."
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+bgm_id = "battle_boss"
+stamina_cost = 14
+recommended_power = 7200
+enemy_level = 14
+difficulty_multiplier = 1.42
+turn_limit_3star = 20
+waves = [["boss_valkor", "cinder_automaton"], ["boss_ignivar", "pyro_drake"]]
+commander_exp = 110
+hero_exp = 560
+reward_gold = 2400
+first_clear_gems = 260
+drop_exp_tomes = 6
+drop_relic_dust = 20
+drop_skill_scrolls = 5
+drop_awakening_orbs = 4
+drop_essence_element = 2
+drop_essence_count = 6
+drop_rift_tokens = 90
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")
+bonus_relic_chance = 0.65

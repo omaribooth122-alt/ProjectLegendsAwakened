@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_mkjhu"]
+
+[resource]
+script = ExtResource("1_mkjhu")
+id = "dlg_ch4_intro"
+chapter_label = "CHAPTER IV — EMERALD CANOPY ISLES"
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_lyra_sylphwind.png",
+"side": "right",
+"speaker": "Lyra Sylphwind",
+"text": "Commander! Over here on the upper canopy! Bramble Shades are choking the Elder World-Tree—our Cloudsea Striders can't launch!",
+"title": "Tempest Archer"
+}, {
+"portrait": "res://assets/art/portraits/hero_mira_emberheart.png",
+"side": "left",
+"speaker": "Mira Emberheart",
+"text": "Verdant blight hates Pyro spark! Good thing Darius and I brought plenty of fireworks.",
+"title": "Spark Alchemist"
+}]

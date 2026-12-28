@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="BannerData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/banner_data.gd" id="1_4uvoe"]
+
+[resource]
+script = ExtResource("1_4uvoe")
+id = "banner_standard_chronicle"
+display_name = "Meridian Chronicle"
+subtitle = "EQUAL-ODDS STANDARD POOL (ALL 12 VANGUARDS)"
+description = "Permanent fair-play archive recruiting all 12 Vanguards with equal weights per rarity tier, Soft Pity at Pull 7+, Hard Pity at Pull 10, and SR+ guarantee every 5 pulls."
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+accent_color = Color(0.32, 0.82, 1, 1)
+ssr_rate = 0.08
+sr_rate = 0.3
+r_rate = 0.62
+featured_ssr_share = 0.0
+featured_sr_share = 0.0
+soft_pity_step = 0.15
+enable_featured_guarantee = false
+featured_ssr_ids = PackedStringArray()
+featured_sr_ids = PackedStringArray()
+pool_ssr_ids = PackedStringArray("kaelen_voss", "seraphina_lin", "ryohei_kurogane", "vespera_nyx")
+pool_sr_ids = PackedStringArray("lyra_sylphwind", "bram_ironbastion", "mira_emberheart", "soraia_windcrest")
+pool_r_ids = PackedStringArray("talen_frostveil", "darius_cinderbrand", "elowen_mossveil", "noxian_drift")

@@ -1,0 +1,113 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/modals/rates_modal.gd" id="1_rates"]
+
+[node name="RatesModal" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rates")
+
+[node name="DimBg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.03, 0.08, 0.9)
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 26
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 26
+theme_override_constants/margin_bottom = 64
+
+[node name="Frame" type="PanelContainer" parent="Margin"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Margin/Frame"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TopRow" type="HBoxContainer" parent="Margin/Frame/VBox"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="Margin/Frame/VBox/TopRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 0.84, 0.34, 1)
+theme_override_font_sizes/font_size = 26
+text = "TRANSPARENT RECRUITMENT ODDS"
+autowrap_mode = 3
+
+[node name="CloseBtn" type="Button" parent="Margin/Frame/VBox/TopRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(126, 62)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "CLOSE ✕"
+
+[node name="Scroll" type="ScrollContainer" parent="Margin/Frame/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Body" type="VBoxContainer" parent="Margin/Frame/VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 14
+
+[node name="FairPlayPanel" type="PanelContainer" parent="Margin/Frame/VBox/Scroll/Body"]
+layout_mode = 2
+
+[node name="FairPlayLabel" type="Label" parent="Margin/Frame/VBox/Scroll/Body/FairPlayPanel"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.26, 0.9, 0.62, 1)
+theme_override_font_sizes/font_size = 21
+text = "FAIR PLAY PLEDGE"
+autowrap_mode = 3
+
+[node name="PityPanel" type="PanelContainer" parent="Margin/Frame/VBox/Scroll/Body"]
+layout_mode = 2
+
+[node name="PitySummaryLabel" type="Label" parent="Margin/Frame/VBox/Scroll/Body/PityPanel"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.96, 1, 1)
+theme_override_font_sizes/font_size = 20
+text = "BASE RATES..."
+autowrap_mode = 3
+
+[node name="DupPanel" type="PanelContainer" parent="Margin/Frame/VBox/Scroll/Body"]
+layout_mode = 2
+
+[node name="DuplicateRulesLabel" type="Label" parent="Margin/Frame/VBox/Scroll/Body/DupPanel"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.78, 0.86, 0.98, 1)
+theme_override_font_sizes/font_size = 19
+text = "DUPLICATE CONVERSION..."
+autowrap_mode = 3
+
+[node name="PoolHeader" type="Label" parent="Margin/Frame/VBox/Scroll/Body"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.84, 0.34, 1)
+theme_override_font_sizes/font_size = 24
+text = "LIVE PER-CHARACTER PROBABILITY TABLE (NEXT PULL)"
+
+[node name="OddsListBox" type="VBoxContainer" parent="Margin/Frame/VBox/Scroll/Body"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8

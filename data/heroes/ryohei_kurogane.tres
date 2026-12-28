@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="HeroData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/hero_data.gd" id="1_enksr"]
+
+[resource]
+script = ExtResource("1_enksr")
+id = "ryohei_kurogane"
+display_name = "Ryohei Kurogane"
+title = "Cinder Ronin"
+faction = "Ashen Forge Clan"
+lore = "A wandering blade-master who tempered his katana in the heart of a fallen star-furnace. Strikes with relentless volcanic precision."
+recruitment_quote = "A worthy commander? Good—my blade hungers for stronger adversaries."
+element = 2
+portrait_path = "res://assets/art/portraits/hero_ryohei_kurogane.png"
+card_art_path = "res://assets/art/cards/card_ryohei_kurogane.png"
+accent_color = Color(0.98, 0.36, 0.22, 1)
+base_hp = 1120
+base_atk = 198
+base_def = 84
+base_spd = 118
+base_crit_rate = 0.22
+base_crit_dmg = 1.72
+atk_growth = 15.4
+def_growth = 6.4
+spd_growth = 0.8
+basic_skill_id = "ryohei_basic"
+active_skill_id = "ryohei_active"
+ultimate_skill_id = "ryohei_ult"
+passive_name = "Ember Stance"
+passive_description = "High natural Crit Rate & Crit DMG maximize single-target boss execution."

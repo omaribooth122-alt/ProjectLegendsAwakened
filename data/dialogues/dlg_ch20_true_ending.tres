@@ -1,0 +1,51 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_rg1j8"]
+
+[resource]
+script = ExtResource("1_rg1j8")
+id = "dlg_ch20_true_ending"
+chapter_label = "THE END — LEGENDS ETERNAL (TRUE FINALE)"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_aethelon.png",
+"side": "right",
+"speaker": "Aethelon",
+"text": "...Remarkable. Your light did not destroy the Meridian—it mended it beyond my own blueprint. The Reset Protocol is terminated forever. The sky belongs to you, Commander.",
+"title": "Architect of the Eternal Meridian"
+}, {
+"portrait": "res://assets/art/portraits/hero_seraphina_lin.png",
+"side": "left",
+"speaker": "Seraphina Lin",
+"text": "The Celestial Horizon and Aethelgard are merging into one unbroken sky-sea! Look—aurora light is blooming across every continent from Northreach to the Dawn Citadel!",
+"title": "Tideweaver Oracle"
+}, {
+"portrait": "res://assets/art/portraits/hero_bram_ironbastion.png",
+"side": "right",
+"speaker": "Bram Ironbastion",
+"text": "Ha! Hear those cheers rising from the Sky Citadel docks?! Twenty chapters of battle—and every single home is safe!",
+"title": "Aegis Warden"
+}, {
+"portrait": "res://assets/art/portraits/hero_mira_emberheart.png",
+"side": "left",
+"speaker": "Mira Emberheart",
+"text": "My resonance meters just broke off the scale—in the best way possible! Free sky-festivals for a whole month, right Commander?!",
+"title": "Spark Alchemist"
+}, {
+"portrait": "res://assets/art/portraits/hero_vespera_nyx.png",
+"side": "right",
+"speaker": "Vespera Nyx",
+"text": "Shadow and Starlight, Dawn and Eclipse—balanced at last. You led twelve strangers to become an eternal family.",
+"title": "Eclipse Weaver"
+}, {
+"portrait": "res://assets/art/portraits/hero_kaelen_voss.png",
+"side": "left",
+"speaker": "Kaelen Voss",
+"text": "From the first skirmish in the Outer Plaza to the Origin Throne at Chapter XX... thank you for standing beside us through every chain, every trial, and every battle, Commander.",
+"title": "Dawnblade Striker"
+}, {
+"portrait": "res://assets/art/portraits/hero_kaelen_voss.png",
+"side": "left",
+"speaker": "Kaelen Voss",
+"text": "Our story has reached its true horizon—and the Astral Tower & Sovereign Raids remain open whenever you wish to test your legend anew. FIN — LEGENDS AWAKENED FOREVER!",
+"title": "Dawnblade Striker"
+}]

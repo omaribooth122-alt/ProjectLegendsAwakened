@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_lvmtg"]
+
+[resource]
+script = ExtResource("1_lvmtg")
+id = "dlg_ch3_boss"
+chapter_label = "CHAPTER III CLIMAX — FURNACE CORE"
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_ignivar.png",
+"side": "right",
+"speaker": "Ignivar",
+"text": "PRESSURE CRITICAL. ALL UNAUTHORIZED RESONATORS WILL BE REDUCED TO SLAG.",
+"title": "Furnace Colossus"
+}, {
+"portrait": "res://assets/art/portraits/hero_talen_frostveil.png",
+"side": "left",
+"speaker": "Talen Frostveil",
+"text": "Azure frost beats Pyro flame. Cover my advance, Commander—we'll cool Ignivar's molten core permanently!",
+"title": "Glacier Lancer"
+}]

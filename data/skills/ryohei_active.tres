@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_fgmon"]
+
+[resource]
+script = ExtResource("1_fgmon")
+id = "ryohei_active"
+display_name = "Ashfang Flurry"
+description = "Three blazing slashes that ignite the target with Burn for 2 turns."
+kind = 1
+element = 2
+power_multiplier = 1.75
+hit_count = 3
+cooldown_turns = 3
+energy_gain = 30
+status_effect = 5
+status_chance = 0.95
+status_potency = 0.1
+vfx_color = Color(1, 0.42, 0.18, 1)

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_nm00q"]
+
+[resource]
+script = ExtResource("1_nm00q")
+id = "storm_harpy"
+display_name = "Tempest Wyvern"
+title = "Cloudsea Raider"
+element = 3
+portrait_path = "res://assets/art/enemies/enemy_storm_harpy.png"
+tint_color = Color(0.28, 0.92, 0.64, 1)
+base_hp = 980
+base_atk = 152
+base_def = 68
+base_spd = 122
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_gale_dive"

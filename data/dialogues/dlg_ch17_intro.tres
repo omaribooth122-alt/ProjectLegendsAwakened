@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_xsn1s"]
+
+[resource]
+script = ExtResource("1_xsn1s")
+id = "dlg_ch17_intro"
+chapter_label = "ACT VI • CHAPTER XVII — CITADEL OF SHATTERED TIME"
+backdrop_path = "res://assets/art/backgrounds/bg_frost_bastion.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_bram_ironbastion.png",
+"side": "left",
+"speaker": "Bram Ironbastion",
+"text": "Frozen clocks floating in mid-air... even snowflakes hang motionless here. What kind of fortress is this?",
+"title": "Aegis Warden"
+}, {
+"portrait": "res://assets/art/portraits/hero_vespera_nyx.png",
+"side": "right",
+"speaker": "Vespera Nyx",
+"text": "Chronovar's Citadel of Shattered Time. He tries to rewind our victory at the Umbral Rift—don't let his hourglass turn back!",
+"title": "Eclipse Weaver"
+}]

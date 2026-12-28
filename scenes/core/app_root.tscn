@@ -1,0 +1,118 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/core/app_root.gd" id="1_app"]
+[ext_resource type="Script" path="res://scripts/ui/safe_area_container.gd" id="2_safe"]
+[ext_resource type="PackedScene" path="res://scenes/ui/top_hud.tscn" id="3_top"]
+[ext_resource type="PackedScene" path="res://scenes/ui/bottom_nav.tscn" id="4_bot"]
+[ext_resource type="PackedScene" path="res://scenes/ui/loading_overlay.tscn" id="5_load"]
+[ext_resource type="PackedScene" path="res://scenes/ui/perf_overlay.tscn" id="6_perf"]
+
+[node name="AppRoot" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_app")
+
+[node name="BaseFill" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0431373, 0.054902, 0.113725, 1)
+
+[node name="SafeRoot" type="MarginContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_safe")
+
+[node name="MainLayout" type="VBoxContainer" parent="SafeRoot"]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="TopHud" parent="SafeRoot/MainLayout" instance=ExtResource("3_top")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ScreenHost" type="Control" parent="SafeRoot/MainLayout"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+clip_contents = true
+
+[node name="BottomNav" parent="SafeRoot/MainLayout" instance=ExtResource("4_bot")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ModalHost" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ToastAnchor" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 260.0
+grow_horizontal = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 48
+theme_override_constants/margin_top = 132
+theme_override_constants/margin_right = 48
+
+[node name="ToastBox" type="VBoxContainer" parent="ToastAnchor"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 10
+
+[node name="PerfAnchor" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -152.0
+offset_bottom = -96.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_right = 18
+
+[node name="PerfOverlay" parent="PerfAnchor" instance=ExtResource("6_perf")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+
+[node name="LoadingOverlay" parent="." instance=ExtResource("5_load")]
+unique_name_in_owner = true
+layout_mode = 1
+
+[node name="TransitionRect" type="ColorRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.03, 0.04, 0.09, 1)

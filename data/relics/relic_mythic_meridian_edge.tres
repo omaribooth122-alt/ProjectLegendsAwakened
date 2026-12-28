@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="RelicData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/relic_data.gd" id="1_ceye8"]
+
+[resource]
+script = ExtResource("1_ceye8")
+id = "relic_mythic_meridian_edge"
+display_name = "Meridian's Edge"
+description = "Mythic transcendent greatsword forged from crystallized Astral Tower cores."
+rarity = 5
+icon_path = "res://assets/art/icons/relics/relic_weapon_mythic.png"
+bonus_atk = 148
+bonus_spd = 8
+bonus_crit_rate = 0.12
+bonus_crit_dmg = 0.26
+atk_per_level = 22
+spd_per_level = 1
+crit_rate_per_level = 0.012
+crit_dmg_per_level = 0.025

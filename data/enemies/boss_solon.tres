@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_cauli"]
+
+[resource]
+script = ExtResource("1_cauli")
+id = "boss_solon"
+display_name = "Heliarch Solon"
+title = "Sentinel of the Astral Pier"
+element = 0
+is_boss = true
+portrait_path = "res://assets/art/enemies/boss_solon.png"
+tint_color = Color(1, 0.84, 0.32, 1)
+ai_profile = "boss_enrage"
+base_hp = 5550
+base_atk = 230
+base_def = 134
+base_spd = 122
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_solar_smite"
+ultimate_skill_id = "boss_solon_ult"
+enrage_hp_threshold = 0.52
+enrage_atk_bonus = 0.3

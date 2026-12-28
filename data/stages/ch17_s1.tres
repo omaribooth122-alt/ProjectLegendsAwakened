@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_mksj6"]
+
+[resource]
+script = ExtResource("1_mksj6")
+id = "ch17_s1"
+chapter = 17
+code = "17-1"
+display_name = "Motionless Ramparts"
+synopsis = "Enter Act VI: push past time-locked Frostguards across suspended ice arches."
+backdrop_path = "res://assets/art/backgrounds/bg_frost_bastion.png"
+stamina_cost = 18
+recommended_power = 28800
+enemy_level = 39
+difficulty_multiplier = 3.42
+turn_limit_3star = 24
+prerequisite_stage_id = "ch16_s4"
+pre_dialogue_id = "dlg_ch17_intro"
+waves = [["frost_sentinel", "astral_behemoth", "void_reaper"], ["frost_sentinel", "solar_zealot", "umbral_acolyte"]]
+commander_exp = 540
+hero_exp = 3050
+reward_gold = 9200
+first_clear_gems = 500
+drop_exp_tomes = 25
+drop_relic_dust = 80
+drop_skill_scrolls = 14
+drop_essence_element = 4
+drop_essence_count = 11
+drop_mythic_fragments = 4
+drop_rift_tokens = 285
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

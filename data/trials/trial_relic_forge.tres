@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_5w6fy"]
+
+[resource]
+script = ExtResource("1_5w6fy")
+id = "trial_relic_forge"
+is_trial = true
+chapter = 0
+stage_number = 3
+code = "T-3"
+display_name = "Sunken Relic Forge"
+synopsis = "Resource Trial: Farm Relic Dust and Epic/Legendary Astral Relics."
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+stamina_cost = 12
+recommended_power = 3800
+enemy_level = 7
+difficulty_multiplier = 1.18
+turn_limit_3star = 16
+waves = [["tidebound_golem", "cinder_automaton"], ["obsidian_knight", "tidebound_golem"]]
+commander_exp = 45
+hero_exp = 220
+reward_gold = 950
+drop_relic_dust = 20
+drop_skill_scrolls = 2
+drop_rift_tokens = 35
+bonus_relic_pool = PackedStringArray("relic_cinder_katana", "relic_sunken_vestment", "relic_gale_compass", "relic_helios_relic")
+bonus_relic_chance = 0.85

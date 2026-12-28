@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_fwv85"]
+
+[resource]
+script = ExtResource("1_fwv85")
+id = "tower_f29"
+is_tower = true
+tower_floor = 29
+mutator_id = "shielded_foes"
+chapter = 0
+stage_number = 29
+code = "F29"
+display_name = "Astral Spire Tier 29"
+synopsis = "Astral Tower Floor 29 (Iron Bastion Mutator) — Ascend for Astral Crowns & Mythic Relic Fragments!"
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+stamina_cost = 10
+recommended_power = 27760
+enemy_level = 39
+difficulty_multiplier = 2.956
+turn_limit_3star = 18
+prerequisite_stage_id = "tower_f28"
+waves = [["frost_sentinel", "void_reaper", "storm_harpy"], ["astral_behemoth", "solar_zealot"]]
+commander_exp = 370
+hero_exp = 2015
+reward_gold = 8180
+first_clear_gems = 167
+drop_exp_tomes = 9
+drop_relic_dust = 41
+drop_skill_scrolls = 7
+drop_awakening_orbs = 1
+drop_essence_element = 3
+drop_essence_count = 8
+drop_astral_crowns = 1
+drop_mythic_fragments = 4
+drop_rift_tokens = 205
+bonus_relic_pool = PackedStringArray()

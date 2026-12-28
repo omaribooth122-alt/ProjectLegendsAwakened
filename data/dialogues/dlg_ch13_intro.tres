@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_c4a46"]
+
+[resource]
+script = ExtResource("1_c4a46")
+id = "dlg_ch13_intro"
+chapter_label = "ACT V • CHAPTER XIII — STARLIGHT ARCHIPELAGO"
+backdrop_path = "res://assets/art/backgrounds/bg_celestial_horizon.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_soraia_windcrest.png",
+"side": "left",
+"speaker": "Soraia Windcrest",
+"text": "Commander! Sealing Malakor's Rift unlocked an ancient star-bridge above Aethelgard's stratosphere—a floating archipelago older than the Sky Citadel!",
+"title": "Cloudsea Tactician"
+}, {
+"portrait": "res://assets/art/portraits/hero_vespera_nyx.png",
+"side": "right",
+"speaker": "Vespera Nyx",
+"text": "The Observatory texts warned of this: the Celestial Horizon. The Primordial Architect Aethelon has initiated a Meridian Reset protocol to erase our fractured sky!",
+"title": "Eclipse Weaver"
+}, {
+"portrait": "res://assets/art/portraits/hero_kaelen_voss.png",
+"side": "left",
+"speaker": "Kaelen Voss",
+"text": "We didn't fight through twelve chapters just to let a celestial judge wipe Aethelgard clean. Set sails for the Starlight Archipelago!",
+"title": "Dawnblade Striker"
+}]

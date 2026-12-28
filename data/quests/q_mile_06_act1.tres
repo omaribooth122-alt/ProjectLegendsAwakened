@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_cf3e4"]
+
+[resource]
+script = ExtResource("1_cf3e4")
+id = "q_mile_06_act1"
+category = "milestone"
+title = "Act I Conqueror"
+description = "Defeat 3 Chapter Bosses (Chapters I–III)."
+trigger_type = 8
+target_count = 3
+reward_gems = 360
+reward_gold = 2500
+reward_tickets = 2
+reward_essence_element = 2
+reward_essence_count = 5

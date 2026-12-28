@@ -1,0 +1,276 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/modals/recruitment_modal.gd" id="1_rec"]
+[ext_resource type="Shader" path="res://assets/shaders/cosmic_aura.gdshader" id="2_aura"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rec"]
+shader = ExtResource("2_aura")
+shader_parameter/speed = 0.65
+shader_parameter/shimmer_strength = 0.34
+
+[node name="RecruitmentModal" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rec")
+
+[node name="AuraBg" type="ColorRect" parent="."]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_rec")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="IntroStage" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PillarBeam" type="ColorRect" parent="IntroStage"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -120.0
+offset_right = 120.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 0.84, 0.34, 0.6)
+
+[node name="CoreOrb" type="PanelContainer" parent="IntroStage"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(240, 240)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -120.0
+offset_top = -120.0
+offset_right = 120.0
+offset_bottom = 120.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="IntroCaption" type="Label" parent="IntroStage"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 48.0
+offset_top = 180.0
+offset_right = -48.0
+offset_bottom = 260.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 30
+text = "✦ ASTRAL RESONANCE ACTIVATING... ✦"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="RevealStage" type="MarginContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 44
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 44
+theme_override_constants/margin_bottom = 64
+
+[node name="VBox" type="VBoxContainer" parent="RevealStage"]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="TopRow" type="HBoxContainer" parent="RevealStage/VBox"]
+layout_mode = 2
+
+[node name="RevealCounter" type="Label" parent="RevealStage/VBox/TopRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.98, 0.84, 0.34, 1)
+theme_override_font_sizes/font_size = 26
+text = "RECRUITMENT 1 / 10"
+
+[node name="SkipBtn" type="Button" parent="RevealStage/VBox/TopRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(210, 62)
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+text = "SKIP TO SUMMARY ⏭"
+
+[node name="CardFlipHolder" type="Control" parent="RevealStage/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(560, 788)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="CardBackPanel" type="PanelContainer" parent="RevealStage/VBox/CardFlipHolder"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="BackEmblem" type="Label" parent="RevealStage/VBox/CardFlipHolder/CardBackPanel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.84, 0.34, 1)
+theme_override_font_sizes/font_size = 42
+text = "✦\nASTRAL\nMERIDIAN\n✦"
+horizontal_alignment = 1
+
+[node name="CardArtFrame" type="PanelContainer" parent="RevealStage/VBox/CardFlipHolder"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CardArtRect" type="TextureRect" parent="RevealStage/VBox/CardFlipHolder/CardArtFrame"]
+unique_name_in_owner = true
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="BadgeRow" type="HBoxContainer" parent="RevealStage/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="HeroNameLabel" type="Label" parent="RevealStage/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 44
+text = "Kaelen Voss"
+horizontal_alignment = 1
+
+[node name="HeroTitleLabel" type="Label" parent="RevealStage/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.45, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 23
+text = "Dawnblade Striker • Solar Striker"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="QuoteLabel" type="Label" parent="RevealStage/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9, 0.94, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "\"Helios Arc answers your resonance!\""
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="ConversionPanel" type="PanelContainer" parent="RevealStage/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ConversionLabel" type="Label" parent="RevealStage/VBox/ConversionPanel"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "★ NEW VANGUARD RECRUITED!"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="NextRevealBtn" type="Button" parent="RevealStage/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 88)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "NEXT REVEAL ▶"
+
+[node name="SummaryStage" type="MarginContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 56
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 56
+
+[node name="SumVBox" type="VBoxContainer" parent="SummaryStage"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="SummaryTitle" type="Label" parent="SummaryStage/SumVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.84, 0.34, 1)
+theme_override_font_sizes/font_size = 38
+text = "✦ 10x RESONANCE COMPLETE ✦"
+horizontal_alignment = 1
+
+[node name="SummaryTotals" type="Label" parent="SummaryStage/SumVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.45, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "Totals..."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="SumScroll" type="ScrollContainer" parent="SummaryStage/SumVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="SummaryGrid" type="GridContainer" parent="SummaryStage/SumVBox/SumScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 12
+theme_override_constants/v_separation = 12
+columns = 2
+
+[node name="CloseSummaryBtn" type="Button" parent="SummaryStage/SumVBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 88)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "RETURN TO ALTAR ✓"
+
+[node name="FlashRect" type="ColorRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 1, 0)

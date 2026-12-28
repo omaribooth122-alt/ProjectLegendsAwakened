@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_phx1e"]
+
+[resource]
+script = ExtResource("1_phx1e")
+id = "ach_06_chain_master"
+category = "achievement"
+title = "Cascade Virtuoso"
+description = "Trigger an Orb-Matching Cascade Chain of x4 or higher."
+trigger_type = 11
+target_count = 4
+achievement_tier = "silver"
+achievement_points = 25
+reward_gems = 200
+reward_gold = 1500
+reward_exp_tomes = 5

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_36h87"]
+
+[resource]
+script = ExtResource("1_36h87")
+id = "dlg_ch16_intro"
+chapter_label = "CHAPTER XVI — STAR-FORGE CALDERA"
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_ryohei_kurogane.png",
+"side": "left",
+"speaker": "Ryohei Kurogane",
+"text": "This celestial furnace is where the First Sun-Blades—even Helios Arc—were hammered into being. Feel that heat?",
+"title": "Cinder Ronin"
+}, {
+"portrait": "res://assets/art/portraits/hero_darius_cinderbrand.png",
+"side": "right",
+"speaker": "Darius Cinderbrand",
+"text": "Makes the Ashen Forge feel like a campfire! Mira's tonics are primed—let's show the Forge Sovereign what mortal steel can endure!",
+"title": "Furnace Vanguard"
+}]

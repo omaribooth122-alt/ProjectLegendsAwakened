@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_ipw2h"]
+
+[resource]
+script = ExtResource("1_ipw2h")
+id = "enemy_void_siphon"
+display_name = "Eclipse Reap"
+description = "Drains HP and reduces target Attack."
+kind = 1
+element = 1
+power_multiplier = 1.38
+cooldown_turns = 3
+energy_gain = 32
+life_steal_ratio = 0.25
+status_effect = 10
+status_chance = 0.75
+status_potency = 0.22
+vfx_color = Color(0.78, 0.34, 1, 1)

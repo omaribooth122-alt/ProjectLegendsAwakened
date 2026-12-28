@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_lg557"]
+
+[resource]
+script = ExtResource("1_lg557")
+id = "raid_04_eclipse"
+is_raid = true
+mutator_id = "rift_corruption"
+chapter = 0
+stage_number = 4
+code = "RAID-IV"
+display_name = "Shattered Meridian Raid: Malakor Ascended"
+synopsis = "Ultimate 10-Turn Score-Attack Raid: Purify Abyssal Pressure hazards and shatter Ascended Malakor for maximum Mythic spoils!"
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+bgm_id = "battle_boss"
+stamina_cost = 16
+recommended_power = 19500
+enemy_level = 35
+difficulty_multiplier = 16.0
+waves = [["boss_malakor_ascended"]]
+commander_exp = 240
+hero_exp = 1300
+reward_gold = 4800
+drop_relic_dust = 40
+drop_essence_element = 1
+drop_essence_count = 8
+drop_astral_crowns = 2
+drop_mythic_fragments = 6
+drop_rift_tokens = 140
+bonus_relic_pool = PackedStringArray()

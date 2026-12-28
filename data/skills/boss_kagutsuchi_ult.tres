@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_vbm5p"]
+
+[resource]
+script = ExtResource("1_vbm5p")
+id = "boss_kagutsuchi_ult"
+display_name = "Zero-Point Cinder Slash"
+description = "Incandescent inferno execution burning all Vanguards."
+kind = 2
+element = 2
+target_scope = 1
+power_multiplier = 1.8
+hit_count = 3
+energy_cost = 100
+energy_gain = 0
+bonus_crit_chance = 0.2
+status_effect = 5
+status_duration = 3
+status_potency = 0.12
+vfx_color = Color(1, 0.28, 0.14, 1)
+cut_in_quote = "Ash to ash—let the Crimson Crucible consume you!"

@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_y7121"]
+
+[resource]
+script = ExtResource("1_y7121")
+id = "ch19_s4"
+chapter = 19
+stage_number = 4
+code = "19-4"
+display_name = "Constellation Summit"
+synopsis = "BOSS: Pass the test of Seraphiel, Primordial Herald, for 4 Crowns, 12 Mythic Frags & +45 Seraphina Shards!"
+backdrop_path = "res://assets/art/backgrounds/bg_eternal_meridian.png"
+bgm_id = "battle_boss"
+stamina_cost = 20
+recommended_power = 33400
+enemy_level = 42
+difficulty_multiplier = 4.02
+turn_limit_3star = 26
+prerequisite_stage_id = "ch19_s3"
+pre_dialogue_id = "dlg_ch19_boss"
+post_dialogue_id = "dlg_ch19_outro"
+waves = [["solar_zealot", "astral_behemoth", "void_reaper"], ["boss_seraphiel", "astral_behemoth"]]
+commander_exp = 760
+hero_exp = 4300
+reward_gold = 13200
+first_clear_gems = 1000
+drop_exp_tomes = 36
+drop_relic_dust = 120
+drop_skill_scrolls = 20
+drop_awakening_orbs = 8
+drop_essence_element = 0
+drop_essence_count = 15
+drop_meridian_cores = 4
+drop_astral_crowns = 4
+drop_mythic_fragments = 12
+drop_rift_tokens = 400
+first_clear_tickets = 8
+first_clear_hero_id = "seraphina_lin"
+first_clear_hero_shards = 45
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

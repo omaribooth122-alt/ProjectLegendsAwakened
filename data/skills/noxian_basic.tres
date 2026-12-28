@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_rx5fw"]
+
+[resource]
+script = ExtResource("1_rx5fw")
+id = "noxian_basic"
+display_name = "Shadow Fang"
+description = "Quick twin-dagger slash with +12% Crit Rate."
+element = 1
+power_multiplier = 1.04
+hit_count = 2
+energy_gain = 25
+bonus_crit_chance = 0.12
+vfx_color = Color(0.74, 0.42, 0.98, 1)

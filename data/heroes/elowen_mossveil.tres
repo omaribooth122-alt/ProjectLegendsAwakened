@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="HeroData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/hero_data.gd" id="1_8l81g"]
+
+[resource]
+script = ExtResource("1_8l81g")
+id = "elowen_mossveil"
+display_name = "Elowen Mossveil"
+title = "Canopy Herbalist"
+faction = "Verdant Sanctuary"
+lore = "Gentle wildland botanist who gathers luminous dew-blossoms from floating forest isles to cure Rift blight."
+recruitment_quote = "Don't worry about scratches—my lantern herbs will keep everyone standing!"
+element = 3
+role = 2
+rarity = 1
+base_stars = 2
+portrait_path = "res://assets/art/portraits/hero_elowen_mossveil.png"
+card_art_path = "res://assets/art/cards/card_elowen_mossveil.png"
+accent_color = Color(0.32, 0.88, 0.48, 1)
+base_hp = 1180
+base_atk = 136
+base_def = 98
+base_spd = 106
+base_crit_rate = 0.08
+base_crit_dmg = 1.45
+hp_growth = 84.0
+atk_growth = 10.6
+def_growth = 7.4
+basic_skill_id = "elowen_basic"
+active_skill_id = "elowen_active"
+ultimate_skill_id = "elowen_ult"
+passive_name = "Canopy Remedy"
+passive_description = "Low-cooldown single-target emergency healing with full debuff cleansing."

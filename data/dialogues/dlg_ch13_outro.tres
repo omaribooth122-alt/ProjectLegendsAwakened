@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_0mrb4"]
+
+[resource]
+script = ExtResource("1_0mrb4")
+id = "dlg_ch13_outro"
+chapter_label = "CHAPTER XIII CLEARED — HORIZON BREACHED"
+backdrop_path = "res://assets/art/backgrounds/bg_celestial_horizon.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_lyra_sylphwind.png",
+"side": "left",
+"speaker": "Lyra Sylphwind",
+"text": "The Astral Pier belongs to the Dawnbreaker Fleet! Look ahead—liquid starlight is cascading into the Mirror-Tide Conservatory.",
+"title": "Tempest Archer"
+}]

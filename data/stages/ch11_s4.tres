@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_sext1"]
+
+[resource]
+script = ExtResource("1_sext1")
+id = "ch11_s4"
+chapter = 11
+stage_number = 4
+code = "11-4"
+display_name = "Citadel Bridgehead"
+synopsis = "BOSS: Overcome the resurrected Twin Eclipse Wardens (Valkor & Nereia) for +40 Kaelen Shards!"
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+bgm_id = "battle_boss"
+stamina_cost = 16
+recommended_power = 18400
+enemy_level = 30
+difficulty_multiplier = 2.4
+turn_limit_3star = 24
+prerequisite_stage_id = "ch11_s3"
+pre_dialogue_id = "dlg_ch11_boss"
+waves = [["solar_zealot", "void_reaper", "umbral_acolyte"], ["boss_valkor", "boss_nereia"]]
+commander_exp = 300
+hero_exp = 1680
+reward_gold = 5400
+first_clear_gems = 640
+drop_exp_tomes = 16
+drop_relic_dust = 48
+drop_skill_scrolls = 9
+drop_awakening_orbs = 5
+drop_essence_element = 0
+drop_essence_count = 8
+drop_meridian_cores = 2
+drop_rift_tokens = 160
+first_clear_tickets = 5
+first_clear_hero_id = "kaelen_voss"
+first_clear_hero_shards = 40
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

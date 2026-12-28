@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_26tsj"]
+
+[resource]
+script = ExtResource("1_26tsj")
+id = "ch16_s4"
+chapter = 16
+stage_number = 4
+code = "16-4"
+display_name = "Supernova Anvil"
+synopsis = "ACT V FINALE BOSS: Defeat Pyraxion to breach Act VI & earn +40 Ryohei Shards, 3 Crowns & 8 Mythic Frags!"
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+bgm_id = "battle_boss"
+stamina_cost = 20
+recommended_power = 28300
+enemy_level = 38
+difficulty_multiplier = 3.36
+turn_limit_3star = 26
+prerequisite_stage_id = "ch16_s3"
+pre_dialogue_id = "dlg_ch16_boss"
+post_dialogue_id = "dlg_ch16_outro"
+waves = [["pyro_drake", "astral_behemoth", "solar_zealot"], ["boss_pyraxion", "pyro_drake"]]
+commander_exp = 580
+hero_exp = 3200
+reward_gold = 9800
+first_clear_gems = 850
+drop_exp_tomes = 26
+drop_relic_dust = 86
+drop_skill_scrolls = 15
+drop_awakening_orbs = 6
+drop_essence_element = 2
+drop_essence_count = 12
+drop_meridian_cores = 3
+drop_astral_crowns = 3
+drop_mythic_fragments = 8
+drop_rift_tokens = 300
+first_clear_tickets = 6
+first_clear_hero_id = "ryohei_kurogane"
+first_clear_hero_shards = 40
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

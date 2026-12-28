@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="HeroData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/hero_data.gd" id="1_ufvte"]
+
+[resource]
+script = ExtResource("1_ufvte")
+id = "kaelen_voss"
+display_name = "Kaelen Voss"
+title = "Dawnblade Striker"
+lore = "Bearer of the fractured sun-blade Helios Arc. Sworn to mend the shattered sky-citadels of Aethelgard before the Umbral Rift swallows the clouds."
+recruitment_quote = "Helios Arc answers your resonance, Commander. Point me toward the Rift!"
+portrait_path = "res://assets/art/portraits/hero_kaelen_voss.png"
+card_art_path = "res://assets/art/cards/card_kaelen_voss.png"
+accent_color = Color(1, 0.8, 0.28, 1)
+base_hp = 1220
+base_atk = 182
+base_def = 94
+base_spd = 112
+base_crit_rate = 0.16
+base_crit_dmg = 1.6
+hp_growth = 86.0
+atk_growth = 14.2
+def_growth = 7.2
+spd_growth = 0.7
+basic_skill_id = "kaelen_basic"
+active_skill_id = "kaelen_active"
+ultimate_skill_id = "kaelen_ult"
+passive_name = "Solar Meridian"
+passive_description = "Deals +10% bonus damage against enemies suffering from Armor Break."

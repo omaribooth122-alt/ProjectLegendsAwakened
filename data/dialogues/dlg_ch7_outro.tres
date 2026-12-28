@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_ln07p"]
+
+[resource]
+script = ExtResource("1_ln07p")
+id = "dlg_ch7_outro"
+chapter_label = "CHAPTER VII CLEARED — SKY-FLEET COMMAND!"
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_soraia_windcrest.png",
+"side": "right",
+"speaker": "Soraia Windcrest",
+"text": "The Clockwork relays are ours! I'm joining your front-line squad, Commander—our next heading is the Obsidian Observatory where Vespera vanished.",
+"title": "Cloudsea Tactician"
+}]

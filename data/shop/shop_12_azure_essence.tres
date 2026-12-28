@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ShopItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/shop_item_data.gd" id="1_7a40k"]
+
+[resource]
+script = ExtResource("1_7a40k")
+id = "shop_12_azure_essence"
+display_name = "Azure Awakening Essence (x6)"
+description = "Elemental Ascension catalyst for Azure Vanguards."
+icon_path = "res://assets/art/icons/currencies/cur_essence_azure.png"
+currency = "rift_tokens"
+price = 45
+stock_limit = 10
+grant_id = "essence_azure"
+grant_amount = 6

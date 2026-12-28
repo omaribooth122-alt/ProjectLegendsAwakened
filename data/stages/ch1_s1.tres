@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_cgb8x"]
+
+[resource]
+script = ExtResource("1_cgb8x")
+id = "ch1_s1"
+display_name = "Outer Plaza Skirmish"
+synopsis = "Purge the first wave of Hollowborn echoes breaching the Sky Citadel courtyard."
+stamina_cost = 6
+recommended_power = 1800
+difficulty_multiplier = 0.85
+turn_limit_3star = 14
+pre_dialogue_id = "dlg_ch1_intro"
+waves = [["hollow_wisp", "hollow_wisp"], ["rift_stalker", "hollow_wisp"]]
+hero_exp = 110
+reward_gold = 480
+first_clear_gems = 160
+drop_essence_element = 0
+drop_essence_count = 1
+guaranteed_first_relic_id = "relic_amber_signet"
+bonus_relic_pool = PackedStringArray("relic_frost_spear", "relic_scout_cloak", "relic_dawnbreaker_blade", "relic_citadel_plate")

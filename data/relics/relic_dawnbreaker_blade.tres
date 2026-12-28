@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="RelicData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/relic_data.gd" id="1_sturp"]
+
+[resource]
+script = ExtResource("1_sturp")
+id = "relic_dawnbreaker_blade"
+display_name = "Dawnbreaker Edge"
+description = "Standard-issue meridian resonance blade forged for Dawnbreaker officers."
+icon_path = "res://assets/art/icons/relics/relic_weapon_rare.png"
+bonus_atk = 36
+bonus_crit_rate = 0.03
+atk_per_level = 8
+crit_rate_per_level = 0.005

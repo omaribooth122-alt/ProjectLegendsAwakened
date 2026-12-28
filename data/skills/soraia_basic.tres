@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_a3pb7"]
+
+[resource]
+script = ExtResource("1_a3pb7")
+id = "soraia_basic"
+display_name = "Chime Pulse"
+description = "Rings a crystalline wind chime that slices one foe with resonant air."
+element = 3
+power_multiplier = 0.96
+energy_gain = 26
+vfx_color = Color(0.38, 0.94, 0.72, 1)

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_emmsw"]
+
+[resource]
+script = ExtResource("1_emmsw")
+id = "dlg_ch19_outro"
+chapter_label = "CHAPTER XIX CLEARED — THRESHOLD OF THE END"
+backdrop_path = "res://assets/art/backgrounds/bg_eternal_meridian.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_seraphiel.png",
+"side": "right",
+"speaker": "Seraphiel",
+"text": "...Well fought, Commander. The Eternal Meridian recognizes your resonance. Ascend Chapter XX—Aethelon awaits at the Origin Throne.",
+"title": "Herald of the Primordial Meridian"
+}]

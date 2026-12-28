@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_17hj5"]
+
+[resource]
+script = ExtResource("1_17hj5")
+id = "soraia_ult"
+display_name = "Symphony of the Cloudsea"
+description = "Restores squad HP, cleanses debuffs, and accelerates the whole squad with SPD+ & +20 Energy."
+kind = 2
+element = 3
+target_scope = 3
+power_multiplier = 0.0
+energy_cost = 100
+energy_gain = 0
+heal_multiplier = 1.55
+cleanse_debuffs = true
+ally_energy_grant = 20
+status_effect = 3
+status_potency = 0.3
+vfx_color = Color(0.4, 0.98, 0.78, 1)
+cut_in_quote = "Hear the sky-fleet winds turn the tide!"

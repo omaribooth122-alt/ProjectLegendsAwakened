@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_7tmtp"]
+
+[resource]
+script = ExtResource("1_7tmtp")
+id = "ch3_s1"
+chapter = 3
+code = "3-1"
+display_name = "Slag Causeway"
+synopsis = "Ascend the magma aqueducts swarming with rogue Cinder Automatons."
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+stamina_cost = 9
+recommended_power = 4800
+enemy_level = 9
+difficulty_multiplier = 1.2
+turn_limit_3star = 16
+prerequisite_stage_id = "ch2_s4"
+pre_dialogue_id = "dlg_ch3_intro"
+waves = [["cinder_automaton", "pyro_drake"], ["cinder_automaton", "rift_stalker", "hollow_wisp"]]
+commander_exp = 70
+hero_exp = 360
+reward_gold = 1260
+first_clear_gems = 200
+drop_exp_tomes = 5
+drop_relic_dust = 12
+drop_skill_scrolls = 3
+drop_essence_element = 2
+drop_essence_count = 2
+drop_rift_tokens = 38
+bonus_relic_pool = PackedStringArray("relic_moonwell_pendant", "relic_cinder_katana", "relic_sunken_vestment", "relic_gale_compass")

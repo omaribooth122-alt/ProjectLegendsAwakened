@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_fu3p7"]
+
+[resource]
+script = ExtResource("1_fu3p7")
+id = "ch19_s2"
+chapter = 19
+stage_number = 2
+code = "19-2"
+display_name = "Starlight Tribunal"
+synopsis = "Withstand the synchronized trials of the Celestial Horizon guardians."
+backdrop_path = "res://assets/art/backgrounds/bg_eternal_meridian.png"
+bgm_id = "battle_boss"
+stamina_cost = 20
+recommended_power = 32800
+enemy_level = 41
+difficulty_multiplier = 3.92
+turn_limit_3star = 25
+prerequisite_stage_id = "ch19_s1"
+waves = [["boss_solon", "solar_zealot"], ["boss_vyridian", "storm_harpy"]]
+commander_exp = 685
+hero_exp = 3900
+reward_gold = 11800
+first_clear_gems = 580
+drop_exp_tomes = 32
+drop_relic_dust = 106
+drop_skill_scrolls = 18
+drop_essence_element = 0
+drop_essence_count = 13
+drop_mythic_fragments = 6
+drop_rift_tokens = 360
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

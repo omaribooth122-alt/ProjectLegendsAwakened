@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_ccw36"]
+
+[resource]
+script = ExtResource("1_ccw36")
+id = "enemy_gale_dive"
+display_name = "Tempest Talon"
+description = "High-crit wind dive strike."
+kind = 1
+element = 3
+power_multiplier = 1.36
+cooldown_turns = 3
+energy_gain = 32
+bonus_crit_chance = 0.18
+vfx_color = Color(0.32, 0.96, 0.68, 1)

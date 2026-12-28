@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_ds0tb"]
+
+[resource]
+script = ExtResource("1_ds0tb")
+id = "ach_07_rift_purifier"
+category = "achievement"
+title = "Rift Purifier"
+description = "Purify 10 Corrupted Boss Rift Hazards on the Orb Board."
+trigger_type = 12
+target_count = 10
+achievement_tier = "silver"
+achievement_points = 25
+reward_gems = 240
+reward_gold = 2000
+reward_essence_element = 1
+reward_essence_count = 5

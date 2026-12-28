@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_y5wm2"]
+
+[resource]
+script = ExtResource("1_y5wm2")
+id = "ch15_s3"
+chapter = 15
+stage_number = 3
+code = "15-3"
+display_name = "Canopy Crown"
+synopsis = "Best the resurgent guardians of the Elder Canopy."
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+bgm_id = "battle_boss"
+stamina_cost = 18
+recommended_power = 25500
+enemy_level = 36
+difficulty_multiplier = 3.08
+turn_limit_3star = 24
+prerequisite_stage_id = "ch15_s2"
+waves = [["storm_harpy", "astral_behemoth", "solar_zealot"], ["boss_sylvara", "boss_zephyrus"]]
+commander_exp = 470
+hero_exp = 2620
+reward_gold = 8050
+first_clear_gems = 480
+drop_exp_tomes = 22
+drop_relic_dust = 68
+drop_skill_scrolls = 13
+drop_awakening_orbs = 4
+drop_essence_element = 3
+drop_essence_count = 10
+drop_mythic_fragments = 4
+drop_rift_tokens = 245
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

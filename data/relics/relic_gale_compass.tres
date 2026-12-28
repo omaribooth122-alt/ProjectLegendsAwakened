@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="RelicData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/relic_data.gd" id="1_fqch4"]
+
+[resource]
+script = ExtResource("1_fqch4")
+id = "relic_gale_compass"
+display_name = "Cloudsea Astrolabe"
+description = "Precision meridian compass enhancing tempo and critical accuracy."
+slot = 2
+rarity = 3
+icon_path = "res://assets/art/icons/relics/relic_charm_epic.png"
+bonus_atk = 34
+bonus_spd = 10
+bonus_crit_rate = 0.06
+atk_per_level = 7
+spd_per_level = 1
+crit_rate_per_level = 0.008

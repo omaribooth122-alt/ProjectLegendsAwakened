@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="HeroData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/hero_data.gd" id="1_hwa8a"]
+
+[resource]
+script = ExtResource("1_hwa8a")
+id = "talen_frostveil"
+display_name = "Talen Frostveil"
+title = "Glacier Lancer"
+faction = "Northern Watch"
+lore = "Disciplined meridian spearman trained in the ice-spires of Northreach. Halts enemy advances with freezing precision."
+recruitment_quote = "Northreach stands ready. Tell me which formation needs holding."
+element = 4
+role = 1
+rarity = 1
+base_stars = 2
+portrait_path = "res://assets/art/portraits/hero_talen_frostveil.png"
+card_art_path = "res://assets/art/cards/card_talen_frostveil.png"
+accent_color = Color(0.36, 0.78, 0.98, 1)
+base_hp = 1320
+base_atk = 144
+base_def = 114
+base_spd = 104
+base_crit_rate = 0.1
+base_crit_dmg = 1.5
+hp_growth = 92.0
+atk_growth = 11.2
+def_growth = 8.6
+basic_skill_id = "talen_basic"
+active_skill_id = "talen_active"
+ultimate_skill_id = "talen_ult"
+passive_name = "Permafrost Discipline"
+passive_description = "Disrupts dangerous bosses with Chill slowdowns and Stun strikes."

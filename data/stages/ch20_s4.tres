@@ -1,0 +1,43 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_h1qm1"]
+
+[resource]
+script = ExtResource("1_h1qm1")
+id = "ch20_s4"
+chapter = 20
+stage_number = 4
+code = "20-4"
+display_name = "Origin Throne of Aethelon"
+synopsis = "THE TRUE FINAL BOSS: Vanquish Aethelon, Architect of the Eternal Meridian, to complete PROJECT: LEGENDS AWAKENED!"
+backdrop_path = "res://assets/art/backgrounds/bg_eternal_meridian.png"
+bgm_id = "battle_boss"
+stamina_cost = 22
+recommended_power = 34500
+enemy_level = 42
+difficulty_multiplier = 4.25
+turn_limit_3star = 28
+prerequisite_stage_id = "ch20_s3"
+pre_dialogue_id = "dlg_ch20_boss"
+post_dialogue_id = "dlg_ch20_true_ending"
+waves = [["astral_behemoth", "solar_zealot", "void_reaper"], ["boss_aethelon", "boss_seraphiel"]]
+commander_exp = 1000
+hero_exp = 6000
+reward_gold = 15000
+first_clear_gems = 2000
+drop_exp_tomes = 50
+drop_relic_dust = 160
+drop_skill_scrolls = 28
+drop_awakening_orbs = 10
+drop_essence_element = 0
+drop_essence_count = 20
+drop_meridian_cores = 5
+drop_astral_crowns = 5
+drop_mythic_fragments = 20
+drop_rift_tokens = 600
+first_clear_tickets = 15
+first_clear_hero_id = "kaelen_voss"
+first_clear_hero_shards = 60
+guaranteed_first_relic_id = "relic_mythic_crown_heart"
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")
+bonus_relic_chance = 1.0

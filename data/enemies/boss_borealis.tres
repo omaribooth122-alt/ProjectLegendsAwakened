@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_uw1du"]
+
+[resource]
+script = ExtResource("1_uw1du")
+id = "boss_borealis"
+display_name = "Borealis"
+title = "Permafrost Drake"
+element = 4
+is_boss = true
+portrait_path = "res://assets/art/enemies/boss_borealis.png"
+tint_color = Color(0.36, 0.88, 1, 1)
+ai_profile = "boss_enrage"
+base_hp = 3550
+base_atk = 180
+base_def = 112
+base_spd = 108
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_frost_aegis"
+ultimate_skill_id = "boss_borealis_ult"

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_02ve5"]
+
+[resource]
+script = ExtResource("1_02ve5")
+id = "dlg_ch14_intro"
+chapter_label = "CHAPTER XIV — MIRROR-TIDE CONSERVATORY"
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_seraphina_lin.png",
+"side": "left",
+"speaker": "Seraphina Lin",
+"text": "Every drop in this conservatory reflects a forgotten timeline of Aethelgard. The Moonwell was only a sliver of this primordial sea.",
+"title": "Tideweaver Oracle"
+}, {
+"portrait": "res://assets/art/portraits/hero_talen_frostveil.png",
+"side": "right",
+"speaker": "Talen Frostveil",
+"text": "Hold steady—tidal constructs are coalescing across the glass causeways. I'll freeze their advance while we break through!",
+"title": "Glacier Lancer"
+}]

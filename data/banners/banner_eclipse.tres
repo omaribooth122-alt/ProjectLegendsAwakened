@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="BannerData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/banner_data.gd" id="1_blm1f"]
+
+[resource]
+script = ExtResource("1_blm1f")
+id = "banner_eclipse"
+display_name = "Eclipse & Ember"
+subtitle = "RATE UP: Ryohei Kurogane & Vespera Nyx"
+description = "100% Gameplay-Earned Recruitment! High-burst Cinder Ronin & Eclipse Weaver rate-up with transparent Soft Pity (Pull 7+), Hard Pity (Pull 10), SR+ Pity (5), and Featured SSR Guarantee."
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+accent_color = Color(0.8, 0.4, 1, 1)
+featured_sr_share = 0.7
+featured_ssr_ids = PackedStringArray("ryohei_kurogane", "vespera_nyx")
+featured_sr_ids = PackedStringArray("mira_emberheart", "lyra_sylphwind")
+pool_ssr_ids = PackedStringArray("kaelen_voss", "seraphina_lin", "ryohei_kurogane", "vespera_nyx")
+pool_sr_ids = PackedStringArray("lyra_sylphwind", "bram_ironbastion", "mira_emberheart", "soraia_windcrest")
+pool_r_ids = PackedStringArray("talen_frostveil", "darius_cinderbrand", "elowen_mossveil", "noxian_drift")

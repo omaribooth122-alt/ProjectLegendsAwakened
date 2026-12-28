@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_w4fso"]
+
+[resource]
+script = ExtResource("1_w4fso")
+id = "tower_f26"
+is_tower = true
+tower_floor = 26
+mutator_id = "solar_surge"
+chapter = 0
+stage_number = 26
+code = "F26"
+display_name = "Astral Spire Tier 26"
+synopsis = "Astral Tower Floor 26 (Solar Flare Mutator) — Ascend for Astral Crowns & Mythic Relic Fragments!"
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+stamina_cost = 10
+recommended_power = 25300
+enemy_level = 36
+difficulty_multiplier = 2.77
+turn_limit_3star = 18
+prerequisite_stage_id = "tower_f25"
+waves = [["cinder_automaton", "rift_stalker"], ["obsidian_knight", "umbral_acolyte"]]
+commander_exp = 340
+hero_exp = 1850
+reward_gold = 7520
+first_clear_gems = 158
+drop_exp_tomes = 9
+drop_relic_dust = 38
+drop_skill_scrolls = 7
+drop_awakening_orbs = 1
+drop_essence_element = 0
+drop_essence_count = 8
+drop_astral_crowns = 1
+drop_mythic_fragments = 4
+drop_rift_tokens = 190
+bonus_relic_pool = PackedStringArray()

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_yv30q"]
+
+[resource]
+script = ExtResource("1_yv30q")
+id = "boss_nyxaria"
+display_name = "Nyxaria"
+title = "Eclipse Weaver Prime"
+is_boss = true
+portrait_path = "res://assets/art/enemies/boss_nyxaria.png"
+tint_color = Color(0.76, 0.34, 1, 1)
+ai_profile = "boss_enrage"
+base_hp = 4100
+base_atk = 196
+base_def = 114
+base_spd = 118
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_void_siphon"
+ultimate_skill_id = "boss_nyxaria_ult"
+enrage_atk_bonus = 0.26

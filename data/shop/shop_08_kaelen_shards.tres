@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ShopItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/shop_item_data.gd" id="1_mi73f"]
+
+[resource]
+script = ExtResource("1_mi73f")
+id = "shop_08_kaelen_shards"
+display_name = "Kaelen Astral Shards (x25)"
+description = "Deterministic exchange: Shards used to Awaken Kaelen Voss."
+icon_path = "res://assets/art/portraits/hero_kaelen_voss.png"
+currency = "rift_tokens"
+price = 100
+stock_limit = 4
+grant_type = "hero_shards"
+grant_id = "kaelen_voss"
+grant_amount = 25

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_nbqyk"]
+
+[resource]
+script = ExtResource("1_nbqyk")
+id = "dlg_ch14_outro"
+chapter_label = "CHAPTER XIV CLEARED — TIDES CALMED"
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_seraphina_lin.png",
+"side": "left",
+"speaker": "Seraphina Lin",
+"text": "Thalassia's mirror crown bowed to our resonance. The path climbs straight into the towering World-Root Sanctum!",
+"title": "Tideweaver Oracle"
+}]

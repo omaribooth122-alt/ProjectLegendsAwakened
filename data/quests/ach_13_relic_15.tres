@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_bj7uy"]
+
+[resource]
+script = ExtResource("1_bj7uy")
+id = "ach_13_relic_15"
+category = "achievement"
+title = "Grand Relic Smith"
+description = "Enhance Astral Relics 15 times."
+trigger_type = 5
+target_count = 15
+achievement_tier = "gold"
+achievement_points = 50
+reward_gems = 400
+reward_gold = 4000
+reward_relic_dust = 40

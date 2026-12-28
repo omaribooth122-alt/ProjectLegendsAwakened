@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_4k4k7"]
+
+[resource]
+script = ExtResource("1_4k4k7")
+id = "ch14_s1"
+chapter = 14
+code = "14-1"
+display_name = "Glass Tidewalks"
+synopsis = "Traverse flooded starlight gardens reflecting alternate eras of Aethelgard."
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+stamina_cost = 16
+recommended_power = 22600
+enemy_level = 33
+difficulty_multiplier = 2.8
+turn_limit_3star = 22
+prerequisite_stage_id = "ch13_s4"
+pre_dialogue_id = "dlg_ch14_intro"
+waves = [["frost_sentinel", "tidebound_golem", "umbral_acolyte"], ["frost_sentinel", "astral_behemoth", "void_reaper"]]
+commander_exp = 385
+hero_exp = 2150
+reward_gold = 6700
+first_clear_gems = 420
+drop_exp_tomes = 18
+drop_relic_dust = 58
+drop_skill_scrolls = 11
+drop_essence_element = 4
+drop_essence_count = 9
+drop_mythic_fragments = 2
+drop_rift_tokens = 205
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

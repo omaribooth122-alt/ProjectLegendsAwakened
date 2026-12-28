@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_k82ks"]
+
+[resource]
+script = ExtResource("1_k82ks")
+id = "dlg_ch17_outro"
+chapter_label = "CHAPTER XVII CLEARED — TIME UNCHAINED"
+backdrop_path = "res://assets/art/backgrounds/bg_frost_bastion.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_bram_ironbastion.png",
+"side": "left",
+"speaker": "Bram Ironbastion",
+"text": "The Epoch Dial shattered! Time flows forward again—straight into the Astral Vault of Mirrors.",
+"title": "Aegis Warden"
+}]

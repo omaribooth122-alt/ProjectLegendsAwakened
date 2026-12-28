@@ -1,0 +1,104 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/screens/trials_screen.gd" id="1_trials"]
+
+[node name="TrialsScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_trials")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+
+[node name="HeadPad" type="MarginContainer" parent="VBox"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 18
+
+[node name="HeadVBox" type="VBoxContainer" parent="VBox/HeadPad"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TopRow" type="HBoxContainer" parent="VBox/HeadPad/HeadVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="BackCampaignBtn" type="Button" parent="VBox/HeadPad/HeadVBox/TopRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(200, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+text = "◀ CAMPAIGN"
+
+[node name="Title" type="Label" parent="VBox/HeadPad/HeadVBox/TopRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.42, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 28
+text = "TRIALS & CHALLENGES"
+horizontal_alignment = 1
+
+[node name="EndgameLinkBtn" type="Button" parent="VBox/HeadPad/HeadVBox/TopRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 19
+text = "✦ CITADEL ▶"
+
+[node name="TabRow" type="HBoxContainer" parent="VBox/HeadPad/HeadVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ResourceTabBtn" type="Button" parent="VBox/HeadPad/HeadVBox/TabRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 21
+text = "AWAKENING & RESOURCE TRIALS (6)"
+
+[node name="ChallengeTabBtn" type="Button" parent="VBox/HeadPad/HeadVBox/TabRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 21
+text = "BOSS RUSH CHALLENGES (4)"
+
+[node name="MaterialBarLabel" type="Label" parent="VBox/HeadPad/HeadVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.96, 0.84, 0.36, 1)
+theme_override_font_sizes/font_size = 18
+text = "STOCK:"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="Scroll" type="ScrollContainer" parent="VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Pad" type="MarginContainer" parent="VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 24
+
+[node name="TrialListBox" type="VBoxContainer" parent="VBox/Scroll/Pad"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 14

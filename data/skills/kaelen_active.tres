@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_fwt0o"]
+
+[resource]
+script = ExtResource("1_fwt0o")
+id = "kaelen_active"
+display_name = "Meridian Breaker"
+description = "Heavy twin-strike that shatters armor (DEF- for 2 turns)."
+kind = 1
+power_multiplier = 1.65
+hit_count = 2
+cooldown_turns = 3
+energy_gain = 32
+status_effect = 9
+status_chance = 0.9
+status_potency = 0.3
+vfx_color = Color(1, 0.86, 0.36, 1)

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_0gpu0"]
+
+[resource]
+script = ExtResource("1_0gpu0")
+id = "dlg_ch1_intro"
+chapter_label = "CHAPTER I — FRACTURED SKY CITADEL"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_kaelen_voss.png",
+"side": "left",
+"speaker": "Kaelen Voss",
+"text": "Commander! The outer Resonator spires are fracturing—Hollowborn echoes are pouring onto the Sky Citadel plaza!",
+"title": "Dawnblade Striker"
+}, {
+"portrait": "res://assets/art/portraits/hero_seraphina_lin.png",
+"side": "right",
+"speaker": "Seraphina Lin",
+"text": "The Dawn Meridian pulse is destabilizing. If the central monolith falls, our entire sky-continent drops into the Cloudsea.",
+"title": "Tideweaver Oracle"
+}, {
+"portrait": "res://assets/art/portraits/hero_talen_frostveil.png",
+"side": "left",
+"speaker": "Talen Frostveil",
+"text": "Formations locked. Channel the Meridian Orbs, Commander—our Dawnbreaker Vanguard will purge the plaza!",
+"title": "Glacier Lancer"
+}]

@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="HeroData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/hero_data.gd" id="1_sj0m8"]
+
+[resource]
+script = ExtResource("1_sj0m8")
+id = "vespera_nyx"
+display_name = "Vespera Nyx"
+title = "Eclipse Weaver"
+faction = "Astral Observatory"
+lore = "Former archivist of the Umbral Spire who turned forbidden eclipse geometry into a weapon to seal the Rift from within."
+recruitment_quote = "You summoned shadow to mend the stars... intriguing choice, Commander."
+element = 1
+role = 4
+portrait_path = "res://assets/art/portraits/hero_vespera_nyx.png"
+card_art_path = "res://assets/art/cards/card_vespera_nyx.png"
+accent_color = Color(0.74, 0.38, 0.98, 1)
+base_hp = 1160
+base_atk = 190
+base_def = 88
+base_spd = 114
+base_crit_rate = 0.15
+base_crit_dmg = 1.62
+hp_growth = 82.0
+atk_growth = 14.8
+spd_growth = 0.7
+basic_skill_id = "vespera_basic"
+active_skill_id = "vespera_active"
+ultimate_skill_id = "vespera_ult"
+passive_name = "Void Siphon"
+passive_description = "Sustains herself through life-draining eclipse sorcery while weakening enemy offenses."

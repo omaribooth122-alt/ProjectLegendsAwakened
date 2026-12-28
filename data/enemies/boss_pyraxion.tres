@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_4bgut"]
+
+[resource]
+script = ExtResource("1_4bgut")
+id = "boss_pyraxion"
+display_name = "Pyraxion"
+title = "Supernova Forge Sovereign"
+element = 2
+is_boss = true
+portrait_path = "res://assets/art/enemies/boss_pyraxion.png"
+tint_color = Color(1, 0.4, 0.18, 1)
+ai_profile = "boss_enrage"
+base_hp = 6500
+base_atk = 252
+base_def = 142
+base_spd = 126
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_pyro_breath"
+ultimate_skill_id = "boss_pyraxion_ult"
+enrage_hp_threshold = 0.55
+enrage_atk_bonus = 0.32

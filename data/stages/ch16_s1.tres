@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_lgvx4"]
+
+[resource]
+script = ExtResource("1_lgvx4")
+id = "ch16_s1"
+chapter = 16
+code = "16-1"
+display_name = "Solar Crucible Rim"
+synopsis = "March into the stellar foundry where Aethelgard's mythic blades were born."
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+stamina_cost = 18
+recommended_power = 26500
+enemy_level = 37
+difficulty_multiplier = 3.18
+turn_limit_3star = 23
+prerequisite_stage_id = "ch15_s4"
+pre_dialogue_id = "dlg_ch16_intro"
+waves = [["pyro_drake", "solar_zealot", "astral_behemoth"], ["pyro_drake", "void_reaper", "cinder_automaton"]]
+commander_exp = 480
+hero_exp = 2700
+reward_gold = 8200
+first_clear_gems = 460
+drop_exp_tomes = 22
+drop_relic_dust = 72
+drop_skill_scrolls = 13
+drop_essence_element = 2
+drop_essence_count = 10
+drop_mythic_fragments = 3
+drop_rift_tokens = 255
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

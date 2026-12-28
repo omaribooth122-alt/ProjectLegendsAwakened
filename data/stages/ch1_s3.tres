@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_kh4c6"]
+
+[resource]
+script = ExtResource("1_kh4c6")
+id = "ch1_s3"
+stage_number = 3
+code = "1-3"
+display_name = "Bridge of Whispers"
+synopsis = "Break through Verdant shades and corrupted sentinels defending the Spire gate."
+recommended_power = 2450
+enemy_level = 3
+turn_limit_3star = 15
+prerequisite_stage_id = "ch1_s2"
+waves = [["bramble_shade", "rift_stalker"], ["obsidian_knight", "umbral_acolyte"]]
+commander_exp = 36
+hero_exp = 165
+reward_gold = 680
+first_clear_gems = 180
+drop_exp_tomes = 3
+drop_relic_dust = 6
+drop_skill_scrolls = 2
+drop_essence_element = 0
+drop_essence_count = 2
+drop_rift_tokens = 22
+bonus_relic_pool = PackedStringArray("relic_moonwell_pendant", "relic_cinder_katana", "relic_sunken_vestment", "relic_gale_compass")

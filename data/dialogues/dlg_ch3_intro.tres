@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_s5r6i"]
+
+[resource]
+script = ExtResource("1_s5r6i")
+id = "dlg_ch3_intro"
+chapter_label = "CHAPTER III — ASHEN FORGE STRONGHOLD"
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_darius_cinderbrand.png",
+"side": "left",
+"speaker": "Darius Cinderbrand",
+"text": "Smell that sulfur? Rift corruption flooded our sky-smelters—the foundry's guardian automatons and Ember Drakes are running wild!",
+"title": "Furnace Vanguard"
+}, {
+"portrait": "res://assets/art/portraits/hero_mira_emberheart.png",
+"side": "right",
+"speaker": "Mira Emberheart",
+"text": "Hey! Dawnbreaker squad! My lab's cut off by the Furnace Colossus! Help me vent the pressure valves before the whole spire blows!",
+"title": "Spark Alchemist"
+}]

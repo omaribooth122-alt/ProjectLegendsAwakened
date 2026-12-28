@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="HeroData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/hero_data.gd" id="1_ccj7b"]
+
+[resource]
+script = ExtResource("1_ccj7b")
+id = "noxian_drift"
+display_name = "Noxian Drift"
+title = "Rift Scout"
+faction = "Astral Observatory"
+lore = "Silent shadow-courier who slips between fractured meridian bridges carrying reconnaissance intel ahead of Dawnbreaker strike teams."
+recruitment_quote = "Keep quiet and follow my signal—their armor's already exposed."
+element = 1
+role = 3
+rarity = 1
+base_stars = 2
+portrait_path = "res://assets/art/portraits/hero_noxian_drift.png"
+card_art_path = "res://assets/art/cards/card_noxian_drift.png"
+accent_color = Color(0.72, 0.42, 0.96, 1)
+base_hp = 1040
+base_atk = 158
+base_def = 78
+base_spd = 122
+base_crit_rate = 0.16
+base_crit_dmg = 1.56
+hp_growth = 72.0
+atk_growth = 12.2
+def_growth = 5.8
+spd_growth = 0.82
+basic_skill_id = "noxian_basic"
+active_skill_id = "noxian_active"
+ultimate_skill_id = "noxian_ult"
+passive_name = "Meridian Shadow"
+passive_description = "Blazing speed lets Noxian apply Armor Break before main Strikers act."

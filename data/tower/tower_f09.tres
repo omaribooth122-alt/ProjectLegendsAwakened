@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_r3uny"]
+
+[resource]
+script = ExtResource("1_r3uny")
+id = "tower_f09"
+is_tower = true
+tower_floor = 9
+mutator_id = "shielded_foes"
+chapter = 0
+stage_number = 9
+code = "F09"
+display_name = "Astral Spire Tier 9"
+synopsis = "Astral Tower Floor 9 (Iron Bastion Mutator) — Ascend for Astral Crowns & Mythic Relic Fragments!"
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+stamina_cost = 10
+recommended_power = 11360
+enemy_level = 19
+difficulty_multiplier = 1.716
+turn_limit_3star = 18
+prerequisite_stage_id = "tower_f08"
+waves = [["frost_sentinel", "void_reaper", "storm_harpy"], ["astral_behemoth", "solar_zealot"]]
+commander_exp = 170
+hero_exp = 915
+reward_gold = 3780
+first_clear_gems = 107
+drop_exp_tomes = 5
+drop_relic_dust = 21
+drop_skill_scrolls = 4
+drop_awakening_orbs = 1
+drop_essence_element = 3
+drop_essence_count = 5
+drop_astral_crowns = 1
+drop_mythic_fragments = 2
+drop_rift_tokens = 105
+bonus_relic_pool = PackedStringArray()

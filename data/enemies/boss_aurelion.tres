@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_dtnin"]
+
+[resource]
+script = ExtResource("1_dtnin")
+id = "boss_aurelion"
+display_name = "Aurelion"
+title = "Sunforge Archon"
+element = 0
+is_boss = true
+portrait_path = "res://assets/art/enemies/boss_aurelion.png"
+tint_color = Color(1, 0.84, 0.28, 1)
+ai_profile = "boss_enrage"
+base_hp = 3950
+base_atk = 190
+base_def = 118
+base_spd = 112
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_solar_smite"
+ultimate_skill_id = "boss_aurelion_ult"
+enrage_atk_bonus = 0.26

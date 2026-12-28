@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_7vafn"]
+
+[resource]
+script = ExtResource("1_7vafn")
+id = "boss_leviathor_ult"
+display_name = "Maelstrom Trench Devourer"
+description = "Crushing abyssal vortex ripping across all Vanguards."
+kind = 2
+element = 4
+target_scope = 1
+power_multiplier = 1.76
+hit_count = 3
+energy_cost = 100
+energy_gain = 0
+status_effect = 9
+status_chance = 0.85
+status_potency = 0.26
+vfx_color = Color(0.22, 0.76, 1, 1)
+cut_in_quote = "Be swallowed by the fathomless Meridian Trench!"

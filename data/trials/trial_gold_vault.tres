@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_24ity"]
+
+[resource]
+script = ExtResource("1_24ity")
+id = "trial_gold_vault"
+is_trial = true
+chapter = 0
+code = "T-1"
+display_name = "Meridian Gold Vault"
+synopsis = "Resource Trial: Defeat gilded automatons for a massive haul of Gold."
+stamina_cost = 10
+recommended_power = 2000
+enemy_level = 2
+difficulty_multiplier = 0.95
+turn_limit_3star = 14
+waves = [["cinder_automaton", "hollow_wisp"], ["cinder_automaton", "cinder_automaton"]]
+commander_exp = 30
+hero_exp = 100
+reward_gold = 2800
+first_clear_gems = 100
+drop_exp_tomes = 1
+drop_relic_dust = 2
+drop_skill_scrolls = 0
+drop_rift_tokens = 20
+bonus_relic_pool = PackedStringArray()

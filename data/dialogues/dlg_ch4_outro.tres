@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_3wixo"]
+
+[resource]
+script = ExtResource("1_3wixo")
+id = "dlg_ch4_outro"
+chapter_label = "CHAPTER IV CLEARED — STRIDER WINGS!"
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_lyra_sylphwind.png",
+"side": "right",
+"speaker": "Lyra Sylphwind",
+"text": "The canopy winds are singing again! My bow and jetstream tempo are yours, Commander—and my scouts just spotted an SOS beacon over Northreach!",
+"title": "Tempest Archer"
+}, {
+"portrait": "res://assets/art/portraits/hero_talen_frostveil.png",
+"side": "left",
+"speaker": "Talen Frostveil",
+"text": "Northreach Glacier Bastion... my home garrison is freezing under a Rift blizzard. We fly north immediately.",
+"title": "Glacier Lancer"
+}]

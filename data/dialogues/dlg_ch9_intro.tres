@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_yvy0i"]
+
+[resource]
+script = ExtResource("1_yvy0i")
+id = "dlg_ch9_intro"
+chapter_label = "CHAPTER IX — ABYSSAL MAELSTROM TRENCH"
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_seraphina_lin.png",
+"side": "left",
+"speaker": "Seraphina Lin",
+"text": "Beneath the Sunken Vault lies the deepest ley-line fissure in Aethelgard. An ancient Rift Serpent is drinking the Moonwell dry!",
+"title": "Tideweaver Oracle"
+}, {
+"portrait": "res://assets/art/portraits/hero_ryohei_kurogane.png",
+"side": "right",
+"speaker": "Ryohei Kurogane",
+"text": "Then we dive into the maelstrom and sever its coils before the Sovereign completes the Eclipse Convergence.",
+"title": "Cinder Ronin"
+}]

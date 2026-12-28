@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_srcbw"]
+
+[resource]
+script = ExtResource("1_srcbw")
+id = "ch4_s3"
+chapter = 4
+stage_number = 3
+code = "4-3"
+display_name = "Briar Archway"
+synopsis = "Cut through corrupted forest guardians surrounding the World-Tree roots."
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+stamina_cost = 11
+recommended_power = 7350
+enemy_level = 15
+difficulty_multiplier = 1.4
+turn_limit_3star = 18
+prerequisite_stage_id = "ch4_s2"
+waves = [["bramble_shade", "obsidian_knight"], ["storm_harpy", "bramble_shade", "umbral_acolyte"]]
+commander_exp = 106
+hero_exp = 560
+reward_gold = 1880
+first_clear_gems = 240
+drop_exp_tomes = 7
+drop_relic_dust = 17
+drop_skill_scrolls = 4
+drop_essence_element = 3
+drop_essence_count = 3
+drop_rift_tokens = 56
+bonus_relic_pool = PackedStringArray("relic_cinder_katana", "relic_sunken_vestment", "relic_gale_compass", "relic_helios_relic", "relic_aegis_radiant")

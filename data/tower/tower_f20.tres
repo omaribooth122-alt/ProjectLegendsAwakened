@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_6g2wp"]
+
+[resource]
+script = ExtResource("1_6g2wp")
+id = "tower_f20"
+is_tower = true
+tower_floor = 20
+mutator_id = "chain_overload"
+chapter = 0
+stage_number = 20
+code = "F20"
+display_name = "Apex Abyss: Nyxaria & Leviathor"
+synopsis = "Astral Tower Floor 20 (Meridian Convergence Mutator) — Ascend for Astral Crowns & Mythic Relic Fragments!"
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+bgm_id = "battle_boss"
+stamina_cost = 12
+recommended_power = 20380
+enemy_level = 30
+difficulty_multiplier = 2.3979999999999997
+turn_limit_3star = 22
+prerequisite_stage_id = "tower_f19"
+waves = [["void_reaper", "frost_sentinel"], ["boss_nyxaria", "boss_leviathor"]]
+commander_exp = 280
+hero_exp = 1520
+reward_gold = 6200
+first_clear_gems = 440
+drop_exp_tomes = 8
+drop_relic_dust = 32
+drop_skill_scrolls = 6
+drop_awakening_orbs = 2
+drop_essence_element = 1
+drop_essence_count = 7
+drop_meridian_cores = 1
+drop_astral_crowns = 2
+drop_mythic_fragments = 5
+drop_rift_tokens = 160
+bonus_relic_pool = PackedStringArray()

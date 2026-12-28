@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_j3xgb"]
+
+[resource]
+script = ExtResource("1_j3xgb")
+id = "ach_12_awaken_4"
+category = "achievement"
+title = "Starlight Ascender"
+description = "Perform 4 Star Awakenings on your Vanguards."
+trigger_type = 6
+target_count = 4
+achievement_tier = "gold"
+achievement_points = 50
+reward_gems = 480
+reward_gold = 4000
+reward_awakening_orbs = 3
+reward_meridian_cores = 1

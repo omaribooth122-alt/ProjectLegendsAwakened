@@ -1,0 +1,102 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/vfx/cinematic_director.gd" id="1_dir"]
+[ext_resource type="PackedScene" path="res://scenes/vfx/cinematic_stage_3d.tscn" id="2_stage3d"]
+
+[node name="CinematicDirector" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_dir")
+
+[node name="CinematicDim" type="ColorRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.02, 0.03, 0.09, 0)
+
+[node name="Stage3D" parent="." instance=ExtResource("2_stage3d")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="FxOverlay" type="ColorRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 1, 1, 0)
+
+[node name="CutInStrip" type="PanelContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 28.0
+offset_top = -390.0
+offset_right = -28.0
+offset_bottom = -130.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+
+[node name="CutInHBox" type="HBoxContainer" parent="CutInStrip"]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="CutInPortraits" type="HBoxContainer" parent="CutInStrip/CutInHBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="TextVBox" type="VBoxContainer" parent="CutInStrip/CutInHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="CutInTitle" type="Label" parent="CutInStrip/CutInHBox/TextVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "✦ MERIDIAN ASCENSION"
+autowrap_mode = 3
+
+[node name="CutInSubtitle" type="Label" parent="CutInStrip/CutInHBox/TextVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.45, 0.88, 1, 1)
+theme_override_font_sizes/font_size = 20
+text = "+20% ATK • +15% CRIT"
+autowrap_mode = 3
+
+[node name="CutInQuote" type="Label" parent="CutInStrip/CutInHBox/TextVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.94, 0.96, 1, 1)
+theme_override_font_sizes/font_size = 21
+text = "\"Dawn breaks across the shattered sky!\""
+autowrap_mode = 3

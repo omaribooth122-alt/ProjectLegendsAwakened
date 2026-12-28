@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="RelicData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/relic_data.gd" id="1_l3hju"]
+
+[resource]
+script = ExtResource("1_l3hju")
+id = "relic_mythic_crown_heart"
+display_name = "Crown of the Rift Heart"
+description = "Mythic meridian astrolabe amplifying speed, offense, and critical resonance."
+slot = 2
+rarity = 5
+icon_path = "res://assets/art/icons/relics/relic_charm_mythic.png"
+bonus_hp = 460
+bonus_atk = 82
+bonus_spd = 16
+bonus_crit_rate = 0.12
+bonus_crit_dmg = 0.24
+hp_per_level = 85
+atk_per_level = 14
+spd_per_level = 2
+crit_rate_per_level = 0.01
+crit_dmg_per_level = 0.025

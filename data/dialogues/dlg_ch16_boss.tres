@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_wq0cs"]
+
+[resource]
+script = ExtResource("1_wq0cs")
+id = "dlg_ch16_boss"
+chapter_label = "CHAPTER XVI CLIMAX — SUPERNOVA ANVIL"
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_pyraxion.png",
+"side": "right",
+"speaker": "Pyraxion",
+"text": "IMPERFECT BLADES ARE MELTED DOWN AND RECAST. STEP ONTO THE SUPERNOVA ANVIL!",
+"title": "Supernova Forge Sovereign"
+}, {
+"portrait": "res://assets/art/portraits/hero_ryohei_kurogane.png",
+"side": "left",
+"speaker": "Ryohei Kurogane",
+"text": "Scars are what make a blade unbreakable. Crimson Horizon versus Supernova—draw!",
+"title": "Cinder Ronin"
+}]

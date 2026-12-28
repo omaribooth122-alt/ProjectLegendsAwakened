@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_272f2"]
+
+[resource]
+script = ExtResource("1_272f2")
+id = "ch2_s3"
+chapter = 2
+stage_number = 3
+code = "2-3"
+display_name = "Tideglass Reliquary"
+synopsis = "Breach the twin obsidian sentinels guarding Nereia's inner sanctum."
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+stamina_cost = 9
+recommended_power = 4000
+enemy_level = 7
+difficulty_multiplier = 1.15
+turn_limit_3star = 16
+prerequisite_stage_id = "ch2_s2"
+waves = [["cinder_automaton", "tidebound_golem"], ["obsidian_knight", "frost_sentinel", "umbral_acolyte"]]
+commander_exp = 60
+hero_exp = 310
+reward_gold = 1120
+first_clear_gems = 200
+drop_exp_tomes = 4
+drop_relic_dust = 11
+drop_skill_scrolls = 3
+drop_essence_element = 4
+drop_essence_count = 2
+drop_rift_tokens = 34
+bonus_relic_pool = PackedStringArray("relic_moonwell_pendant", "relic_cinder_katana", "relic_sunken_vestment", "relic_gale_compass")

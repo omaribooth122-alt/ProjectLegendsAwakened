@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_g6k72"]
+
+[resource]
+script = ExtResource("1_g6k72")
+id = "dlg_ch9_boss"
+chapter_label = "CHAPTER IX CLIMAX — FATHOMLESS ABYSS"
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_leviathor.png",
+"side": "right",
+"speaker": "Leviathor",
+"text": "THE TRENCH OPENS! MILLENNIA OF DROWNED STARLIGHT SHALL CRUSH YOUR FRAGILE VESSELS!",
+"title": "Abyssal Rift Serpent"
+}, {
+"portrait": "res://assets/art/portraits/hero_seraphina_lin.png",
+"side": "left",
+"speaker": "Seraphina Lin",
+"text": "The Moonwell belongs to the living! Channel full Meridian Overdrive, Commander—calm the Maelstrom!",
+"title": "Tideweaver Oracle"
+}]

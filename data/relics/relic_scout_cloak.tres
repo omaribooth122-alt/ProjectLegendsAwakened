@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RelicData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/relic_data.gd" id="1_un737"]
+
+[resource]
+script = ExtResource("1_un737")
+id = "relic_scout_cloak"
+display_name = "Strider Cloak"
+description = "Lightweight wind-woven cloak favored by Cloudsea rangers."
+slot = 1
+rarity = 1
+icon_path = "res://assets/art/icons/relics/relic_armor_common.png"
+bonus_hp = 160
+bonus_def = 18
+bonus_spd = 4
+hp_per_level = 40
+def_per_level = 4

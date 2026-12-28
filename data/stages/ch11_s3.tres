@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_muwtt"]
+
+[resource]
+script = ExtResource("1_muwtt")
+id = "ch11_s3"
+chapter = 11
+stage_number = 3
+code = "11-3"
+display_name = "Threshold of Convergence"
+synopsis = "Breach the twin behemoth bastion guarding the inner Throne Gate."
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+bgm_id = "battle_boss"
+stamina_cost = 15
+recommended_power = 18000
+enemy_level = 30
+difficulty_multiplier = 2.36
+turn_limit_3star = 22
+prerequisite_stage_id = "ch11_s2"
+waves = [["astral_behemoth", "void_reaper", "umbral_acolyte"], ["astral_behemoth", "astral_behemoth"]]
+commander_exp = 275
+hero_exp = 1560
+reward_gold = 4950
+first_clear_gems = 380
+drop_exp_tomes = 15
+drop_relic_dust = 44
+drop_skill_scrolls = 8
+drop_awakening_orbs = 2
+drop_essence_element = 0
+drop_essence_count = 7
+drop_rift_tokens = 145
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

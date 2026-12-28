@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_iqria"]
+
+[resource]
+script = ExtResource("1_iqria")
+id = "boss_zephyrus"
+display_name = "Zephyrus"
+title = "Tempest Dreadnought"
+element = 3
+is_boss = true
+portrait_path = "res://assets/art/enemies/boss_zephyrus.png"
+tint_color = Color(0.32, 0.94, 0.72, 1)
+ai_profile = "boss_enrage"
+base_hp = 3700
+base_atk = 184
+base_def = 108
+base_spd = 118
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_gale_dive"
+ultimate_skill_id = "boss_zephyrus_ult"

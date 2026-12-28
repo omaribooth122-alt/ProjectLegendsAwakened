@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_6ci63"]
+
+[resource]
+script = ExtResource("1_6ci63")
+id = "q_mile_14_act6_end"
+category = "milestone"
+title = "Legends Eternal (The True End)"
+description = "Conquer all 20 Chapters and defeat Aethelon at the Origin Throne!"
+trigger_type = 8
+target_count = 20
+reward_gems = 2400
+reward_gold = 25000
+reward_meridian_cores = 5
+reward_tickets = 15

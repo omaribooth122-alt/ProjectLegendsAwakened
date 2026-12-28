@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_yiaue"]
+
+[resource]
+script = ExtResource("1_yiaue")
+id = "tower_f10"
+is_tower = true
+tower_floor = 10
+mutator_id = "chain_overload"
+chapter = 0
+stage_number = 10
+code = "F10"
+display_name = "Apex Spire: Sylvara & Borealis"
+synopsis = "Astral Tower Floor 10 (Meridian Convergence Mutator) — Ascend for Astral Crowns & Mythic Relic Fragments!"
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+bgm_id = "battle_boss"
+stamina_cost = 12
+recommended_power = 12180
+enemy_level = 20
+difficulty_multiplier = 1.778
+turn_limit_3star = 22
+prerequisite_stage_id = "tower_f09"
+waves = [["storm_harpy", "frost_sentinel"], ["boss_sylvara", "boss_borealis"]]
+commander_exp = 180
+hero_exp = 970
+reward_gold = 4000
+first_clear_gems = 340
+drop_exp_tomes = 6
+drop_relic_dust = 22
+drop_skill_scrolls = 4
+drop_awakening_orbs = 2
+drop_essence_element = 1
+drop_essence_count = 5
+drop_meridian_cores = 1
+drop_astral_crowns = 2
+drop_mythic_fragments = 5
+drop_rift_tokens = 110
+bonus_relic_pool = PackedStringArray()

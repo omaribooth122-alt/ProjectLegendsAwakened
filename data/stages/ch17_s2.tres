@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_eu020"]
+
+[resource]
+script = ExtResource("1_eu020")
+id = "ch17_s2"
+chapter = 17
+stage_number = 2
+code = "17-2"
+display_name = "Chronometer Nave"
+synopsis = "Smash temporal pendulums slowing your Vanguard's resonance cadence."
+backdrop_path = "res://assets/art/backgrounds/bg_frost_bastion.png"
+stamina_cost = 19
+recommended_power = 29300
+enemy_level = 39
+difficulty_multiplier = 3.48
+turn_limit_3star = 24
+prerequisite_stage_id = "ch17_s1"
+waves = [["frost_sentinel", "storm_harpy", "astral_behemoth"], ["astral_behemoth", "astral_behemoth", "frost_sentinel"]]
+commander_exp = 560
+hero_exp = 3180
+reward_gold = 9550
+first_clear_gems = 500
+drop_exp_tomes = 26
+drop_relic_dust = 84
+drop_skill_scrolls = 15
+drop_essence_element = 4
+drop_essence_count = 11
+drop_mythic_fragments = 4
+drop_rift_tokens = 295
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

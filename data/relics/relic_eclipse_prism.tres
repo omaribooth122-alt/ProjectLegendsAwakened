@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="RelicData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/relic_data.gd" id="1_wagwv"]
+
+[resource]
+script = ExtResource("1_wagwv")
+id = "relic_eclipse_prism"
+display_name = "Sovereign Eclipse Prism"
+description = "Legendary astral heart crystallized at the edge of the Umbral Rift."
+slot = 2
+rarity = 4
+icon_path = "res://assets/art/icons/relics/relic_charm_legendary.png"
+bonus_hp = 300
+bonus_atk = 54
+bonus_spd = 12
+bonus_crit_rate = 0.08
+bonus_crit_dmg = 0.16
+hp_per_level = 60
+atk_per_level = 10
+spd_per_level = 1
+crit_dmg_per_level = 0.02

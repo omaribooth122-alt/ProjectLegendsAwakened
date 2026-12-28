@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_ss16d"]
+
+[resource]
+script = ExtResource("1_ss16d")
+id = "tower_f16"
+is_tower = true
+tower_floor = 16
+mutator_id = "solar_surge"
+chapter = 0
+stage_number = 16
+code = "F16"
+display_name = "Astral Spire Tier 16"
+synopsis = "Astral Tower Floor 16 (Solar Flare Mutator) — Ascend for Astral Crowns & Mythic Relic Fragments!"
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+stamina_cost = 10
+recommended_power = 17100
+enemy_level = 26
+difficulty_multiplier = 2.15
+turn_limit_3star = 18
+prerequisite_stage_id = "tower_f15"
+waves = [["cinder_automaton", "rift_stalker"], ["obsidian_knight", "umbral_acolyte"]]
+commander_exp = 240
+hero_exp = 1300
+reward_gold = 5320
+first_clear_gems = 128
+drop_exp_tomes = 7
+drop_relic_dust = 28
+drop_skill_scrolls = 5
+drop_awakening_orbs = 1
+drop_essence_element = 0
+drop_essence_count = 6
+drop_astral_crowns = 1
+drop_mythic_fragments = 3
+drop_rift_tokens = 140
+bonus_relic_pool = PackedStringArray()

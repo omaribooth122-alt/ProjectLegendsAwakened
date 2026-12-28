@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_fe5wh"]
+
+[resource]
+script = ExtResource("1_fe5wh")
+id = "tower_f14"
+is_tower = true
+tower_floor = 14
+mutator_id = "shielded_foes"
+chapter = 0
+stage_number = 14
+code = "F14"
+display_name = "Astral Spire Tier 14"
+synopsis = "Astral Tower Floor 14 (Iron Bastion Mutator) — Ascend for Astral Crowns & Mythic Relic Fragments!"
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+stamina_cost = 10
+recommended_power = 15460
+enemy_level = 24
+difficulty_multiplier = 2.026
+turn_limit_3star = 18
+prerequisite_stage_id = "tower_f13"
+waves = [["frost_sentinel", "void_reaper", "storm_harpy"], ["astral_behemoth", "solar_zealot"]]
+commander_exp = 220
+hero_exp = 1190
+reward_gold = 4880
+first_clear_gems = 122
+drop_exp_tomes = 6
+drop_relic_dust = 26
+drop_skill_scrolls = 5
+drop_awakening_orbs = 1
+drop_essence_element = 3
+drop_essence_count = 6
+drop_astral_crowns = 1
+drop_mythic_fragments = 3
+drop_rift_tokens = 130
+bonus_relic_pool = PackedStringArray()

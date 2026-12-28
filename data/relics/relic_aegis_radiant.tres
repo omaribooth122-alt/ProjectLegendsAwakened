@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RelicData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/relic_data.gd" id="1_dcwx6"]
+
+[resource]
+script = ExtResource("1_dcwx6")
+id = "relic_aegis_radiant"
+display_name = "Aegis of the First Meridian"
+description = "Legendary golden-white armor that turns aside eclipse shockwaves."
+slot = 1
+rarity = 4
+icon_path = "res://assets/art/icons/relics/relic_armor_legendary.png"
+bonus_hp = 620
+bonus_def = 68
+bonus_spd = 4
+hp_per_level = 110
+def_per_level = 12

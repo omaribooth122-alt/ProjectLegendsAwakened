@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_u5u38"]
+
+[resource]
+script = ExtResource("1_u5u38")
+id = "pyro_drake"
+display_name = "Ember Drake"
+title = "Forge Wyrmling"
+element = 2
+portrait_path = "res://assets/art/enemies/enemy_pyro_drake.png"
+tint_color = Color(1, 0.38, 0.2, 1)
+base_hp = 1060
+base_atk = 148
+base_def = 74
+base_spd = 110
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_pyro_breath"

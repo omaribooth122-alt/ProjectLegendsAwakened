@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_qtrro"]
+
+[resource]
+script = ExtResource("1_qtrro")
+id = "dlg_ch14_boss"
+chapter_label = "CHAPTER XIV CLIMAX — REFLECTIVE SANCTUM"
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_thalassia.png",
+"side": "right",
+"speaker": "Thalassia",
+"text": "A thousand worlds rose and sank beneath these mirrors. Why struggle when stillness awaits beneath the Astral Tide?",
+"title": "Empress of the Astral Tides"
+}, {
+"portrait": "res://assets/art/portraits/hero_talen_frostveil.png",
+"side": "left",
+"speaker": "Talen Frostveil",
+"text": "Because the living don't trade their tomorrow for silent glass! Break her reflection, Commander!",
+"title": "Glacier Lancer"
+}]

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ShopItemData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/shop_item_data.gd" id="1_4d83v"]
+
+[resource]
+script = ExtResource("1_4d83v")
+id = "shop_10_echo_vespera"
+display_name = "Vespera Astral Shards (x40)"
+description = "Deterministic Starlight Echo exchange: Unlock or Awaken Vespera Nyx directly!"
+icon_path = "res://assets/art/portraits/hero_vespera_nyx.png"
+currency = "echoes"
+price = 35
+stock_limit = 3
+grant_type = "hero_shards"
+grant_id = "vespera_nyx"
+grant_amount = 40

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_v3pbl"]
+
+[resource]
+script = ExtResource("1_v3pbl")
+id = "dlg_ch10_intro"
+chapter_label = "CHAPTER X — CRIMSON CRUCIBLE OF CINDERS"
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_vespera_nyx.png",
+"side": "right",
+"speaker": "Vespera Nyx",
+"text": "At last you've reached Act IV's threshold. Beyond this volcanic crucible stands the Shattered Bridge to Malakor's throne—and his fiercest warlord.",
+"title": "Eclipse Weaver"
+}, {
+"portrait": "res://assets/art/portraits/hero_ryohei_kurogane.png",
+"side": "left",
+"speaker": "Ryohei Kurogane",
+"text": "Kagutsuchi-Zero... the rogue star-furnace construct that razed my clan's summit. Vespera, lend us your eclipse magic—we end him tonight!",
+"title": "Cinder Ronin"
+}]

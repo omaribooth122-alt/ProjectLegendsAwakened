@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_v0m8o"]
+
+[resource]
+script = ExtResource("1_v0m8o")
+id = "ch15_s1"
+chapter = 15
+code = "15-1"
+display_name = "Sky-Bough Bridges"
+synopsis = "Cross living emerald roots weaving together the upper Celestial Horizon."
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+stamina_cost = 17
+recommended_power = 24500
+enemy_level = 35
+difficulty_multiplier = 2.98
+turn_limit_3star = 23
+prerequisite_stage_id = "ch14_s4"
+pre_dialogue_id = "dlg_ch15_intro"
+waves = [["storm_harpy", "bramble_shade", "astral_behemoth"], ["storm_harpy", "void_reaper", "solar_zealot"]]
+commander_exp = 430
+hero_exp = 2400
+reward_gold = 7400
+first_clear_gems = 440
+drop_exp_tomes = 20
+drop_relic_dust = 64
+drop_skill_scrolls = 12
+drop_essence_element = 3
+drop_essence_count = 9
+drop_mythic_fragments = 3
+drop_rift_tokens = 228
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_pppvg"]
+
+[resource]
+script = ExtResource("1_pppvg")
+id = "dlg_ch11_intro"
+chapter_label = "CHAPTER XI — SHATTERED MERIDIAN BRIDGE"
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_kaelen_voss.png",
+"side": "left",
+"speaker": "Kaelen Voss",
+"text": "The entire Dawnbreaker Sky-Fleet is holding the perimeter behind us. Ahead lies the fractured span straight into Malakor's throne room.",
+"title": "Dawnblade Striker"
+}, {
+"portrait": "res://assets/art/portraits/hero_vespera_nyx.png",
+"side": "right",
+"speaker": "Vespera Nyx",
+"text": "Brace yourselves—Malakor resurrected the echoes of his strongest fallen Wardens to guard the bridgehead!",
+"title": "Eclipse Weaver"
+}]

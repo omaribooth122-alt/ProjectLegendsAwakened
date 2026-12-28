@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_g8xyn"]
+
+[resource]
+script = ExtResource("1_g8xyn")
+id = "talen_basic"
+display_name = "Glacier Thrust"
+description = "Piercing lance strike with a 45% chance to inflict Slow."
+element = 4
+energy_gain = 24
+status_effect = 6
+status_chance = 0.45
+status_potency = 0.22
+vfx_color = Color(0.38, 0.82, 1, 1)

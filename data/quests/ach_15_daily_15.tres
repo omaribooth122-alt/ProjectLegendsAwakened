@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_e8gfy"]
+
+[resource]
+script = ExtResource("1_e8gfy")
+id = "ach_15_daily_15"
+category = "achievement"
+title = "Dawnbreaker Discipline"
+description = "Claim 15 Daily Missions."
+trigger_type = 17
+target_count = 15
+achievement_tier = "gold"
+achievement_points = 50
+reward_gems = 480
+reward_gold = 4500
+reward_tickets = 3

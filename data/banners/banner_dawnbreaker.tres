@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="BannerData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/banner_data.gd" id="1_aumun"]
+
+[resource]
+script = ExtResource("1_aumun")
+id = "banner_dawnbreaker"
+display_name = "Dawnbreaker Ascension"
+subtitle = "RATE UP: Kaelen Voss & Seraphina Lin"
+description = "100% Gameplay-Earned Recruitment! Soft pity escalates from Pull 7 (+14%/pull), Hard Pity guarantees SSR by Pull 10, SR+ guaranteed every 5 pulls, and Featured 50/50 Guarantee protects your next SSR."
+accent_color = Color(1, 0.8, 0.28, 1)
+featured_sr_share = 0.7
+featured_ssr_ids = PackedStringArray("kaelen_voss", "seraphina_lin")
+featured_sr_ids = PackedStringArray("bram_ironbastion", "soraia_windcrest")
+pool_ssr_ids = PackedStringArray("kaelen_voss", "seraphina_lin", "ryohei_kurogane", "vespera_nyx")
+pool_sr_ids = PackedStringArray("lyra_sylphwind", "bram_ironbastion", "mira_emberheart", "soraia_windcrest")
+pool_r_ids = PackedStringArray("talen_frostveil", "darius_cinderbrand", "elowen_mossveil", "noxian_drift")

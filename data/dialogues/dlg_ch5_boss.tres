@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_rw6ly"]
+
+[resource]
+script = ExtResource("1_rw6ly")
+id = "dlg_ch5_boss"
+chapter_label = "CHAPTER V CLIMAX — AURORA CITADEL"
+backdrop_path = "res://assets/art/backgrounds/bg_frost_bastion.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_borealis.png",
+"side": "right",
+"speaker": "Borealis",
+"text": "Mortal embers flicker so briefly beneath the endless aurora. Freeze beside the ancient glaciers!",
+"title": "Permafrost Drake"
+}, {
+"portrait": "res://assets/art/portraits/hero_bram_ironbastion.png",
+"side": "left",
+"speaker": "Bram Ironbastion",
+"text": "Stand behind Unbroken Dawnwall, squad! Together we shatter the Permafrost Drake's crystal scales!",
+"title": "Aegis Warden"
+}]

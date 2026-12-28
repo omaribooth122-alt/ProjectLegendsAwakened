@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_jhn4r"]
+
+[resource]
+script = ExtResource("1_jhn4r")
+id = "ch9_s1"
+chapter = 9
+code = "9-1"
+display_name = "Sunken Rift Rim"
+synopsis = "Dive past the Vault floor into glowing deep-sea meridian currents."
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+stamina_cost = 13
+recommended_power = 15000
+enemy_level = 26
+difficulty_multiplier = 2.0
+turn_limit_3star = 20
+prerequisite_stage_id = "ch8_s4"
+pre_dialogue_id = "dlg_ch9_intro"
+waves = [["tidebound_golem", "frost_sentinel", "umbral_acolyte"], ["frost_sentinel", "void_reaper"]]
+commander_exp = 200
+hero_exp = 1120
+reward_gold = 3560
+first_clear_gems = 300
+drop_exp_tomes = 11
+drop_relic_dust = 30
+drop_skill_scrolls = 6
+drop_essence_element = 4
+drop_essence_count = 5
+drop_rift_tokens = 102
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

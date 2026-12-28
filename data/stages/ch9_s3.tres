@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_8jqqr"]
+
+[resource]
+script = ExtResource("1_8jqqr")
+id = "ch9_s3"
+chapter = 9
+stage_number = 3
+code = "9-3"
+display_name = "Whirlpool Altar"
+synopsis = "Break the tidal seal imprisoning the ancient Moonwell spring."
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+stamina_cost = 14
+recommended_power = 15600
+enemy_level = 27
+difficulty_multiplier = 2.08
+turn_limit_3star = 21
+prerequisite_stage_id = "ch9_s2"
+waves = [["frost_sentinel", "void_reaper", "tidebound_golem"], ["astral_behemoth", "frost_sentinel", "umbral_acolyte"]]
+commander_exp = 216
+hero_exp = 1220
+reward_gold = 3880
+first_clear_gems = 320
+drop_exp_tomes = 12
+drop_relic_dust = 34
+drop_skill_scrolls = 7
+drop_essence_element = 4
+drop_essence_count = 6
+drop_rift_tokens = 110
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

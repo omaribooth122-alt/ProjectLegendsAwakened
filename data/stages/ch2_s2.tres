@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_4bp3b"]
+
+[resource]
+script = ExtResource("1_4bp3b")
+id = "ch2_s2"
+chapter = 2
+stage_number = 2
+code = "2-2"
+display_name = "Coral Resonance Hall"
+synopsis = "Silence the corrupted cantors amplifying the abyssal tide."
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+stamina_cost = 9
+recommended_power = 3650
+enemy_level = 6
+difficulty_multiplier = 1.12
+turn_limit_3star = 16
+prerequisite_stage_id = "ch2_s1"
+waves = [["bramble_shade", "umbral_acolyte", "hollow_wisp"], ["tidebound_golem", "obsidian_knight"]]
+commander_exp = 52
+hero_exp = 260
+reward_gold = 960
+first_clear_gems = 180
+drop_exp_tomes = 4
+drop_relic_dust = 9
+drop_skill_scrolls = 2
+drop_essence_element = 4
+drop_essence_count = 2
+drop_rift_tokens = 30
+bonus_relic_pool = PackedStringArray("relic_moonwell_pendant", "relic_cinder_katana", "relic_sunken_vestment", "relic_gale_compass")

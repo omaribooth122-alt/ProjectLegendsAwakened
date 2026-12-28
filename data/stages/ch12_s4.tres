@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_vkune"]
+
+[resource]
+script = ExtResource("1_vkune")
+id = "ch12_s4"
+chapter = 12
+stage_number = 4
+code = "12-4"
+display_name = "Eclipse Sovereign's Throne"
+synopsis = "ACT IV BOSS: Vanquish Malakor, Sovereign of the Umbral Rift, to unlock Act V: The Celestial Horizon!"
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+bgm_id = "battle_boss"
+stamina_cost = 18
+recommended_power = 20200
+enemy_level = 30
+difficulty_multiplier = 2.58
+turn_limit_3star = 26
+prerequisite_stage_id = "ch12_s3"
+pre_dialogue_id = "dlg_ch12_boss"
+post_dialogue_id = "dlg_ch12_epilogue"
+waves = [["astral_behemoth", "void_reaper", "umbral_acolyte"], ["boss_malakor", "void_reaper"]]
+commander_exp = 450
+hero_exp = 2400
+reward_gold = 8000
+first_clear_gems = 1200
+drop_exp_tomes = 25
+drop_relic_dust = 70
+drop_skill_scrolls = 14
+drop_awakening_orbs = 6
+drop_essence_element = 1
+drop_essence_count = 10
+drop_meridian_cores = 3
+drop_rift_tokens = 250
+first_clear_tickets = 10
+first_clear_hero_id = "kaelen_voss"
+first_clear_hero_shards = 50
+guaranteed_first_relic_id = "relic_eclipse_prism"
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")
+bonus_relic_chance = 1.0

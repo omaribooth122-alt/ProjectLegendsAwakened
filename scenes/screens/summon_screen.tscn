@@ -1,0 +1,183 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/screens/summon_screen.gd" id="1_summon"]
+[ext_resource type="Shader" path="res://assets/shaders/cosmic_aura.gdshader" id="2_shader"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_summon"]
+shader = ExtResource("2_shader")
+shader_parameter/shimmer_strength = 0.22
+
+[node name="SummonScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_summon")
+
+[node name="AuraBg" type="ColorRect" parent="."]
+material = SubResource("ShaderMaterial_summon")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Scroll" type="ScrollContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_scroll_mode = 0
+
+[node name="Pad" type="MarginContainer" parent="Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 24
+
+[node name="VBox" type="VBoxContainer" parent="Scroll/Pad"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="CurrencyStrip" type="Label" parent="Scroll/Pad/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.26, 0.9, 0.62, 1)
+theme_override_font_sizes/font_size = 21
+text = "GAMEPLAY-EARNED POOL • Tickets: 5 • Gems: 1920 • Echoes: 0"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="BannerTabs" type="HBoxContainer" parent="Scroll/Pad/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="BannerCard" type="PanelContainer" parent="Scroll/Pad/VBox"]
+layout_mode = 2
+clip_contents = true
+
+[node name="BannerBg" type="TextureRect" parent="Scroll/Pad/VBox/BannerCard"]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0.30)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="BannerInner" type="VBoxContainer" parent="Scroll/Pad/VBox/BannerCard"]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="BannerTitle" type="Label" parent="Scroll/Pad/VBox/BannerCard/BannerInner"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.84, 0.34, 1)
+theme_override_font_sizes/font_size = 34
+text = "DAWNBREAKER ASCENSION"
+horizontal_alignment = 1
+
+[node name="BannerSubtitle" type="Label" parent="Scroll/Pad/VBox/BannerCard/BannerInner"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "RATE UP"
+horizontal_alignment = 1
+
+[node name="FeaturedRow" type="HBoxContainer" parent="Scroll/Pad/VBox/BannerCard/BannerInner"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 28
+alignment = 1
+
+[node name="BannerDesc" type="Label" parent="Scroll/Pad/VBox/BannerCard/BannerInner"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.86, 0.9, 0.98, 1)
+theme_override_font_sizes/font_size = 20
+text = "Transparent recruitment..."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="RatesBtn" type="Button" parent="Scroll/Pad/VBox/BannerCard/BannerInner"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+text = "ⓘ VIEW TRANSPARENT PROBABILITIES, PITY & FAIR-PLAY RULES"
+
+[node name="PityPanel" type="PanelContainer" parent="Scroll/Pad/VBox"]
+layout_mode = 2
+
+[node name="PityVBox" type="VBoxContainer" parent="Scroll/Pad/VBox/PityPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PityLabel" type="Label" parent="Scroll/Pad/VBox/PityPanel/PityVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.84, 0.34, 1)
+theme_override_font_sizes/font_size = 22
+text = "SSR PITY: 0 / 10"
+horizontal_alignment = 1
+
+[node name="PityBar" type="ProgressBar" parent="Scroll/Pad/VBox/PityPanel/PityVBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 22)
+layout_mode = 2
+show_percentage = false
+
+[node name="PitySubLabel" type="Label" parent="Scroll/Pad/VBox/PityPanel/PityVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.45, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 19
+text = "Soft Pity begins at Pull 7 • Hard Pity at Pull 10"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="PullRow" type="HBoxContainer" parent="Scroll/Pad/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="PullOneBtn" type="Button" parent="Scroll/Pad/VBox/PullRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 108)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 23
+text = "1x RECRUIT"
+
+[node name="PullTenBtn" type="Button" parent="Scroll/Pad/VBox/PullRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 108)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 23
+text = "10x RECRUIT"
+
+[node name="HistoryPanel" type="PanelContainer" parent="Scroll/Pad/VBox"]
+layout_mode = 2
+
+[node name="HistoryVBox" type="VBoxContainer" parent="Scroll/Pad/VBox/HistoryPanel"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="HistoryTitle" type="Label" parent="Scroll/Pad/VBox/HistoryPanel/HistoryVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.76, 0.82, 0.94, 1)
+theme_override_font_sizes/font_size = 22
+text = "RECENT RECRUITMENT LOG (PERSISTED)"
+
+[node name="HistoryBox" type="VBoxContainer" parent="Scroll/Pad/VBox/HistoryPanel/HistoryVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 4

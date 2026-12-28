@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_7wv0b"]
+
+[resource]
+script = ExtResource("1_7wv0b")
+id = "dlg_ch6_outro"
+chapter_label = "ACT II COMPLETE — SHADOW INTEL!"
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_noxian_drift.png",
+"side": "right",
+"speaker": "Noxian Drift",
+"text": "Flagship secured—and I pulled Eclipse battle schematics from its core. They're powering a solar superweapon at the Clockwork Spire of Solis. I'm riding with you, Commander.",
+"title": "Rift Scout"
+}, {
+"portrait": "res://assets/art/portraits/hero_seraphina_lin.png",
+"side": "left",
+"speaker": "Seraphina Lin",
+"text": "Six Shards reclaimed. Act III—the Eclipse War—starts at the Clockwork Spire!",
+"title": "Tideweaver Oracle"
+}]

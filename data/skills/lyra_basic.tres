@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_8fews"]
+
+[resource]
+script = ExtResource("1_8fews")
+id = "lyra_basic"
+display_name = "Gale Arrow"
+description = "Swift wind-charged arrow piercing a single foe."
+element = 3
+power_multiplier = 1.02
+energy_gain = 25
+vfx_color = Color(0.28, 0.9, 0.55, 1)

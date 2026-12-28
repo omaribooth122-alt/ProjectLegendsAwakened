@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_mb5x7"]
+
+[resource]
+script = ExtResource("1_mb5x7")
+id = "dlg_ch8_intro"
+chapter_label = "CHAPTER VIII — OBSIDIAN OBSERVATORY"
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_ryohei_kurogane.png",
+"side": "right",
+"speaker": "Ryohei Kurogane",
+"text": "Step aside if your blades are dull. The Eclipse Weaver Prime turned this observatory into a void forge—and I've been hunting her trail for months.",
+"title": "Cinder Ronin"
+}, {
+"portrait": "res://assets/art/portraits/hero_kaelen_voss.png",
+"side": "left",
+"speaker": "Kaelen Voss",
+"text": "Ryohei Kurogane of the Ashen Forge Clan! Fight alongside the Dawnbreakers—we need every legend to break Nyxaria's astrolabe!",
+"title": "Dawnblade Striker"
+}]

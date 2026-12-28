@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_fxias"]
+
+[resource]
+script = ExtResource("1_fxias")
+id = "ch19_s1"
+chapter = 19
+code = "19-1"
+display_name = "Constellation Stairway"
+synopsis = "Ascend the twelve luminous pillars leading to the Eternal Meridian."
+backdrop_path = "res://assets/art/backgrounds/bg_eternal_meridian.png"
+stamina_cost = 19
+recommended_power = 32500
+enemy_level = 41
+difficulty_multiplier = 3.88
+turn_limit_3star = 25
+prerequisite_stage_id = "ch18_s4"
+pre_dialogue_id = "dlg_ch19_intro"
+waves = [["solar_zealot", "astral_behemoth", "void_reaper"], ["astral_behemoth", "astral_behemoth", "solar_zealot"]]
+commander_exp = 660
+hero_exp = 3750
+reward_gold = 11400
+first_clear_gems = 560
+drop_exp_tomes = 31
+drop_relic_dust = 102
+drop_skill_scrolls = 17
+drop_essence_element = 0
+drop_essence_count = 13
+drop_mythic_fragments = 5
+drop_rift_tokens = 345
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

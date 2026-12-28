@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_rxypd"]
+
+[resource]
+script = ExtResource("1_rxypd")
+id = "ch11_s2"
+chapter = 11
+stage_number = 2
+code = "11-2"
+display_name = "Arch of Fallen Stars"
+synopsis = "Withstand synchronized elemental assaults from the Sovereign's royal legion."
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+stamina_cost = 15
+recommended_power = 17650
+enemy_level = 29
+difficulty_multiplier = 2.32
+turn_limit_3star = 22
+prerequisite_stage_id = "ch11_s1"
+waves = [["frost_sentinel", "pyro_drake", "storm_harpy"], ["astral_behemoth", "void_reaper", "solar_zealot"]]
+commander_exp = 260
+hero_exp = 1480
+reward_gold = 4700
+first_clear_gems = 340
+drop_exp_tomes = 14
+drop_relic_dust = 42
+drop_skill_scrolls = 8
+drop_essence_element = 0
+drop_essence_count = 7
+drop_rift_tokens = 138
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

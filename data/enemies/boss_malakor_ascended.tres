@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_d8eou"]
+
+[resource]
+script = ExtResource("1_d8eou")
+id = "boss_malakor_ascended"
+display_name = "Malakor Ascended"
+title = "Sovereign of the Shattered Meridian"
+is_boss = true
+portrait_path = "res://assets/art/enemies/boss_malakor_ascended.png"
+tint_color = Color(1, 0.34, 0.56, 1)
+ai_profile = "boss_enrage"
+base_hp = 6800
+base_atk = 255
+base_def = 148
+base_spd = 128
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_void_siphon"
+ultimate_skill_id = "boss_malakor_ascended_ult"
+enrage_hp_threshold = 0.55
+enrage_atk_bonus = 0.35

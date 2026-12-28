@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_6g0dr"]
+
+[resource]
+script = ExtResource("1_6g0dr")
+id = "boss_vyridian"
+display_name = "Vyridian"
+title = "Elder World-Root Colossus"
+element = 3
+is_boss = true
+portrait_path = "res://assets/art/enemies/boss_vyridian.png"
+tint_color = Color(0.28, 0.94, 0.58, 1)
+ai_profile = "boss_enrage"
+base_hp = 6200
+base_atk = 242
+base_def = 144
+base_spd = 118
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_thorn_whip"
+ultimate_skill_id = "boss_vyridian_ult"
+enrage_hp_threshold = 0.52
+enrage_atk_bonus = 0.32

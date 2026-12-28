@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_etqhx"]
+
+[resource]
+script = ExtResource("1_etqhx")
+id = "ach_19_raid_s_rank"
+category = "achievement"
+title = "Sovereign Raid Destroyer"
+description = "Deal 160,000+ total damage (Rank S) in any Sovereign Rift Raid."
+trigger_type = 19
+target_count = 160000
+achievement_tier = "gold"
+achievement_points = 75
+reward_gems = 640
+reward_gold = 8000
+reward_meridian_cores = 2
+reward_tickets = 4

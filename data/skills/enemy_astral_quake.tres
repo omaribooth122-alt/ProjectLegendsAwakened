@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_8qp46"]
+
+[resource]
+script = ExtResource("1_8qp46")
+id = "enemy_astral_quake"
+display_name = "Meridian Tremor"
+description = "Heavy seismic shockwave across the squad."
+kind = 1
+target_scope = 1
+power_multiplier = 1.12
+cooldown_turns = 3
+energy_gain = 32
+vfx_color = Color(1, 0.74, 0.32, 1)

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_n0egj"]
+
+[resource]
+script = ExtResource("1_n0egj")
+id = "enemy_tide_slam"
+display_name = "Abyssal Undertow"
+description = "Crushing wave hitting all Vanguards."
+kind = 1
+element = 4
+target_scope = 1
+power_multiplier = 0.95
+cooldown_turns = 3
+energy_gain = 30
+vfx_color = Color(0.28, 0.72, 0.98, 1)

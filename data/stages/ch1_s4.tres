@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_5m3jo"]
+
+[resource]
+script = ExtResource("1_5m3jo")
+id = "ch1_s4"
+stage_number = 4
+code = "1-4"
+display_name = "Throne of the Cracked Spire"
+synopsis = "BOSS: Defeat Valkor to restore the Citadel Monolith and unlock Elowen Mossveil!"
+bgm_id = "battle_boss"
+stamina_cost = 10
+recommended_power = 2900
+enemy_level = 4
+difficulty_multiplier = 1.05
+turn_limit_3star = 18
+prerequisite_stage_id = "ch1_s3"
+pre_dialogue_id = "dlg_ch1_boss"
+post_dialogue_id = "dlg_ch1_outro"
+waves = [["rift_stalker", "umbral_acolyte"], ["boss_valkor", "hollow_wisp"]]
+commander_exp = 55
+hero_exp = 240
+reward_gold = 980
+first_clear_gems = 320
+drop_exp_tomes = 4
+drop_relic_dust = 10
+drop_skill_scrolls = 2
+drop_awakening_orbs = 1
+drop_essence_element = 0
+drop_essence_count = 3
+drop_rift_tokens = 40
+first_clear_tickets = 2
+first_clear_hero_id = "elowen_mossveil"
+guaranteed_first_relic_id = "relic_cinder_katana"
+bonus_relic_pool = PackedStringArray("relic_moonwell_pendant", "relic_cinder_katana", "relic_sunken_vestment", "relic_gale_compass")

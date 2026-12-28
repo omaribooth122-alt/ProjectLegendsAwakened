@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_fddc5"]
+
+[resource]
+script = ExtResource("1_fddc5")
+id = "dlg_ch6_boss"
+chapter_label = "CHAPTER VI CLIMAX — TEMPEST FLAGSHIP"
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_zephyrus.png",
+"side": "right",
+"speaker": "Zephyrus",
+"text": "SKY-FLEET PROTOCOL OVERRIDDEN BY SOVEREIGN ECLIPSE. INITIATING CYCLONE ANNIHILATION.",
+"title": "Tempest Dreadnought"
+}, {
+"portrait": "res://assets/art/portraits/hero_noxian_drift.png",
+"side": "left",
+"speaker": "Noxian Drift",
+"text": "Armor plating marked! Hit it while its turbines recharge—let's reclaim our flagship!",
+"title": "Rift Scout"
+}]

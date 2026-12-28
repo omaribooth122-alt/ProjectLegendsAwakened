@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_krr5g"]
+
+[resource]
+script = ExtResource("1_krr5g")
+id = "boss_malakor_ult"
+display_name = "Sovereign Eclipse: Rift Collapse"
+description = "Tears open the Umbral Meridian across all Vanguards with Armor Break."
+kind = 2
+element = 1
+target_scope = 1
+power_multiplier = 1.86
+hit_count = 3
+energy_cost = 100
+energy_gain = 0
+status_effect = 9
+status_chance = 0.95
+status_potency = 0.28
+vfx_color = Color(0.86, 0.26, 0.98, 1)
+cut_in_quote = "Witness the silence beyond the stars!"

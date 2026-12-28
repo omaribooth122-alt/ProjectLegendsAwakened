@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_i6fva"]
+
+[resource]
+script = ExtResource("1_i6fva")
+id = "ch20_s3"
+chapter = 20
+stage_number = 3
+code = "20-3"
+display_name = "Threshold of Eternity"
+synopsis = "Defeat Seraphiel & Malakor Ascended guarding the final stairs to Aethelon's Origin Throne."
+backdrop_path = "res://assets/art/backgrounds/bg_eternal_meridian.png"
+bgm_id = "battle_boss"
+stamina_cost = 20
+recommended_power = 34000
+enemy_level = 42
+difficulty_multiplier = 4.15
+turn_limit_3star = 27
+prerequisite_stage_id = "ch20_s2"
+waves = [["astral_behemoth", "void_reaper", "solar_zealot"], ["boss_seraphiel", "boss_malakor_ascended"]]
+commander_exp = 820
+hero_exp = 4700
+reward_gold = 14200
+first_clear_gems = 800
+drop_exp_tomes = 40
+drop_relic_dust = 132
+drop_skill_scrolls = 22
+drop_awakening_orbs = 7
+drop_essence_element = 1
+drop_essence_count = 16
+drop_meridian_cores = 2
+drop_astral_crowns = 3
+drop_mythic_fragments = 10
+drop_rift_tokens = 440
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

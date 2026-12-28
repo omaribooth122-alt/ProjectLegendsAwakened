@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_ppkom"]
+
+[resource]
+script = ExtResource("1_ppkom")
+id = "dlg_ch11_boss"
+chapter_label = "CHAPTER XI CLIMAX — TWIN ECLIPSE WARDENS"
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_valkor.png",
+"side": "right",
+"speaker": "Valkor",
+"text": "We return forged in pure Eclipse! None shall cross the Shattered Bridge alive!",
+"title": "Echo of the Cracked Spire"
+}, {
+"portrait": "res://assets/art/portraits/hero_kaelen_voss.png",
+"side": "left",
+"speaker": "Kaelen Voss",
+"text": "Valkor and Nereia together?! Every lesson we learned across ten chapters leads here—break their convergence!",
+"title": "Dawnblade Striker"
+}]

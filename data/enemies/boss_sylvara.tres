@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_ansak"]
+
+[resource]
+script = ExtResource("1_ansak")
+id = "boss_sylvara"
+display_name = "Sylvara"
+title = "Blighted Dryad Matriarch"
+element = 3
+is_boss = true
+portrait_path = "res://assets/art/enemies/boss_sylvara.png"
+tint_color = Color(0.26, 0.92, 0.52, 1)
+ai_profile = "boss_enrage"
+base_hp = 3350
+base_atk = 176
+base_def = 102
+base_spd = 110
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_thorn_whip"
+ultimate_skill_id = "boss_sylvara_ult"
+enrage_atk_bonus = 0.24

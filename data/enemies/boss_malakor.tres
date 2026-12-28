@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_ecsf4"]
+
+[resource]
+script = ExtResource("1_ecsf4")
+id = "boss_malakor"
+display_name = "Malakor"
+title = "Sovereign of the Umbral Rift"
+is_boss = true
+portrait_path = "res://assets/art/enemies/boss_malakor.png"
+tint_color = Color(0.84, 0.3, 1, 1)
+ai_profile = "boss_enrage"
+base_hp = 5200
+base_atk = 222
+base_def = 130
+base_spd = 122
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_void_siphon"
+ultimate_skill_id = "boss_malakor_ult"
+enrage_atk_bonus = 0.3

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_jv5k6"]
+
+[resource]
+script = ExtResource("1_jv5k6")
+id = "obsidian_knight"
+display_name = "Obsidian Knight"
+title = "Eclipse Vanguard"
+element = 0
+portrait_path = "res://assets/art/enemies/enemy_obsidian_knight.png"
+tint_color = Color(0.95, 0.74, 0.32, 1)
+ai_profile = "tactician"
+base_hp = 1180
+base_atk = 142
+base_def = 88
+base_spd = 100
+basic_skill_id = "enemy_strike"
+active_skill_id = "boss_valkor_cleave"

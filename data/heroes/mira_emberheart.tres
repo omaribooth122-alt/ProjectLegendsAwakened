@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="HeroData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/hero_data.gd" id="1_m1b2a"]
+
+[resource]
+script = ExtResource("1_m1b2a")
+id = "mira_emberheart"
+display_name = "Mira Emberheart"
+title = "Spark Alchemist"
+faction = "Brasswork Guild"
+lore = "Brilliant sky-dock inventor who bottles condensed resonance sparks into tactical combat tonics."
+recruitment_quote = "Whoa, nice Resonance Spire! Hand me a wrench and watch this squad overclock!"
+element = 2
+role = 5
+rarity = 2
+base_stars = 2
+portrait_path = "res://assets/art/portraits/hero_mira_emberheart.png"
+card_art_path = "res://assets/art/cards/card_mira_emberheart.png"
+accent_color = Color(1, 0.58, 0.22, 1)
+base_hp = 1140
+base_atk = 156
+base_def = 92
+base_spd = 115
+base_crit_dmg = 1.52
+hp_growth = 80.0
+atk_growth = 12.0
+def_growth = 7.0
+spd_growth = 0.7
+basic_skill_id = "mira_basic"
+active_skill_id = "mira_active"
+ultimate_skill_id = "mira_ult"
+passive_name = "Resonance Catalyst"
+passive_description = "Supercharges squad Awakening Gauges for rapid back-to-back Ultimates."

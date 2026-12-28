@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_0ukqm"]
+
+[resource]
+script = ExtResource("1_0ukqm")
+id = "dlg_ch18_intro"
+chapter_label = "CHAPTER XVIII — ASTRAL VAULT OF MIRRORS"
+backdrop_path = "res://assets/art/backgrounds/bg_celestial_horizon.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_vespera_nyx.png",
+"side": "left",
+"speaker": "Vespera Nyx",
+"text": "Here sleeps the prototype of the Eclipse—Umbrathos, the shadow cast when Aethelon first lit the Meridian sun.",
+"title": "Eclipse Weaver"
+}, {
+"portrait": "res://assets/art/portraits/hero_noxian_drift.png",
+"side": "right",
+"speaker": "Noxian Drift",
+"text": "Shadow against shadow? My favorite odds. Stay sharp, Commander—every mirror in this vault hides an ambush!",
+"title": "Rift Scout"
+}]

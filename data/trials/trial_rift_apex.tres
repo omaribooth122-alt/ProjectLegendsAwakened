@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_nkvux"]
+
+[resource]
+script = ExtResource("1_nkvux")
+id = "trial_rift_apex"
+is_trial = true
+is_challenge = true
+daily_bonus_runs = 2
+chapter = 0
+stage_number = 10
+code = "C-4"
+display_name = "Sovereign Apex Infinity"
+synopsis = "Ultimate Repeatable Challenge: Face Leviathor & Sovereign Malakor for Guaranteed Legendary Relics, Meridian Cores & 180 Rift Tokens!"
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+bgm_id = "battle_boss"
+stamina_cost = 18
+recommended_power = 18500
+enemy_level = 29
+difficulty_multiplier = 2.25
+turn_limit_3star = 26
+waves = [["boss_leviathor", "astral_behemoth"], ["boss_malakor", "boss_nyxaria"]]
+commander_exp = 260
+hero_exp = 1350
+reward_gold = 5600
+first_clear_gems = 500
+drop_exp_tomes = 14
+drop_relic_dust = 44
+drop_skill_scrolls = 10
+drop_awakening_orbs = 6
+drop_essence_element = 1
+drop_essence_count = 10
+drop_meridian_cores = 2
+drop_rift_tokens = 180
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")
+bonus_relic_chance = 1.0

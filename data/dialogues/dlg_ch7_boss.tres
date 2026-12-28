@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_js5ry"]
+
+[resource]
+script = ExtResource("1_js5ry")
+id = "dlg_ch7_boss"
+chapter_label = "CHAPTER VII CLIMAX — SUNFORGE SANCTUM"
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_aurelion.png",
+"side": "right",
+"speaker": "Aurelion",
+"text": "Order demands perfection. The Sovereign promised an eternal sky free from decay—kneel before the Sunforge!",
+"title": "Sunforge Archon"
+}, {
+"portrait": "res://assets/art/portraits/hero_soraia_windcrest.png",
+"side": "left",
+"speaker": "Soraia Windcrest",
+"text": "A frozen cage isn't peace, Aurelion! Hear the Symphony of the Cloudsea—break his solar edict!",
+"title": "Cloudsea Tactician"
+}]

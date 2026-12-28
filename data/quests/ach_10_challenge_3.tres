@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_8x0pu"]
+
+[resource]
+script = ExtResource("1_8x0pu")
+id = "ach_10_challenge_3"
+category = "achievement"
+title = "Gauntlet Challenger"
+description = "Clear 3 Repeatable Boss Challenges."
+trigger_type = 15
+target_count = 3
+achievement_tier = "silver"
+achievement_points = 30
+reward_gems = 300
+reward_gold = 3000
+reward_awakening_orbs = 2

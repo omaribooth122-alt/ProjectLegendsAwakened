@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_dtw1w"]
+
+[resource]
+script = ExtResource("1_dtw1w")
+id = "dlg_ch1_outro"
+chapter_label = "CHAPTER I CLEARED — NEW ALLY!"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_elowen_mossveil.png",
+"side": "right",
+"speaker": "Elowen Mossveil",
+"text": "Thank the Meridian you arrived in time! My sanctuary herbs can mend your wounded—please let me join the Dawnbreaker Order!",
+"title": "Canopy Herbalist"
+}, {
+"portrait": "res://assets/art/portraits/hero_seraphina_lin.png",
+"side": "left",
+"speaker": "Seraphina Lin",
+"text": "Welcome aboard, Elowen! Look—the restored Citadel Monolith is pulsing downward beneath the Cloudsea toward the Sunken Astral Vault.",
+"title": "Tideweaver Oracle"
+}]

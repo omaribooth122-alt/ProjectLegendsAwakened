@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="RelicData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/relic_data.gd" id="1_y3jvt"]
+
+[resource]
+script = ExtResource("1_y3jvt")
+id = "relic_frost_spear"
+display_name = "Northreach Lance"
+description = "Frost-tempered halberd balanced for steady vanguard strikes."
+rarity = 1
+icon_path = "res://assets/art/icons/relics/relic_weapon_common.png"
+bonus_hp = 80
+bonus_atk = 24
+hp_per_level = 25
+atk_per_level = 6

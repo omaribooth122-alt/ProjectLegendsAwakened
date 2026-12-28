@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_b8yce"]
+
+[resource]
+script = ExtResource("1_b8yce")
+id = "bram_active"
+display_name = "Citadel Aegis"
+description = "Raises Taunt and shields Bram while inspiring self DEF+."
+kind = 1
+target_scope = 4
+power_multiplier = 0.0
+cooldown_turns = 3
+energy_gain = 34
+shield_multiplier = 1.65
+status_effect = 8
+status_potency = 0.3
+vfx_color = Color(1, 0.84, 0.38, 1)

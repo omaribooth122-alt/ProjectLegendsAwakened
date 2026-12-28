@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_he2hk"]
+
+[resource]
+script = ExtResource("1_he2hk")
+id = "trial_umbral_vault"
+is_trial = true
+chapter = 0
+stage_number = 6
+code = "T-6"
+display_name = "Umbral Eclipse Vault"
+synopsis = "Awakening Trial: Farm Umbra Awakening Essence, Skill Scrolls & Meridian Cores."
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+bgm_id = "battle_boss"
+stamina_cost = 14
+recommended_power = 8000
+enemy_level = 17
+difficulty_multiplier = 1.48
+turn_limit_3star = 20
+waves = [["void_reaper", "umbral_acolyte"], ["boss_nyxaria", "umbral_acolyte"]]
+commander_exp = 90
+hero_exp = 480
+reward_gold = 1750
+first_clear_gems = 220
+drop_exp_tomes = 5
+drop_relic_dust = 16
+drop_skill_scrolls = 8
+drop_awakening_orbs = 4
+drop_essence_element = 1
+drop_essence_count = 6
+drop_meridian_cores = 1
+drop_rift_tokens = 70
+bonus_relic_pool = PackedStringArray()

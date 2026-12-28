@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_ls2ro"]
+
+[resource]
+script = ExtResource("1_ls2ro")
+id = "boss_ignivar"
+display_name = "Ignivar"
+title = "Furnace Colossus"
+element = 2
+is_boss = true
+portrait_path = "res://assets/art/enemies/boss_ignivar.png"
+tint_color = Color(1, 0.38, 0.16, 1)
+ai_profile = "boss_enrage"
+base_hp = 3200
+base_atk = 174
+base_def = 106
+base_spd = 100
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_pyro_breath"
+ultimate_skill_id = "boss_ignivar_ult"
+enrage_atk_bonus = 0.24

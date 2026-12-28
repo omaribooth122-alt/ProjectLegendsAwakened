@@ -1,0 +1,190 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/modals/hero_detail_modal.gd" id="1_hd"]
+
+[node name="HeroDetailModal" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_hd")
+
+[node name="DimBg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.03, 0.08, 0.88)
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 48
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 48
+
+[node name="Frame" type="PanelContainer" parent="Margin"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Margin/Frame"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TopBar" type="HBoxContainer" parent="Margin/Frame/VBox"]
+layout_mode = 2
+
+[node name="ModalTitle" type="Label" parent="Margin/Frame/VBox/TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 0.84, 0.34, 1)
+theme_override_font_sizes/font_size = 30
+text = "VANGUARD WORKSHOP"
+
+[node name="CloseBtn" type="Button" parent="Margin/Frame/VBox/TopBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(130, 64)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "CLOSE ✕"
+
+[node name="Scroll" type="ScrollContainer" parent="Margin/Frame/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Content" type="VBoxContainer" parent="Margin/Frame/VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 16
+
+[node name="HeroHead" type="HBoxContainer" parent="Margin/Frame/VBox/Scroll/Content"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="PortraitRect" type="TextureRect" parent="Margin/Frame/VBox/Scroll/Content/HeroHead"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(220, 220)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="HeadInfo" type="VBoxContainer" parent="Margin/Frame/VBox/Scroll/Content/HeroHead"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="NameLabel" type="Label" parent="Margin/Frame/VBox/Scroll/Content/HeroHead/HeadInfo"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Kaelen Voss"
+autowrap_mode = 3
+
+[node name="SubtitleLabel" type="Label" parent="Margin/Frame/VBox/Scroll/Content/HeroHead/HeadInfo"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.45, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 21
+text = "Dawnblade Striker"
+autowrap_mode = 3
+
+[node name="StarsLabel" type="Label" parent="Margin/Frame/VBox/Scroll/Content/HeroHead/HeadInfo"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.82, 0.28, 1)
+theme_override_font_sizes/font_size = 24
+text = "★★★☆☆☆"
+
+[node name="SquadBtn" type="Button" parent="Margin/Frame/VBox/Scroll/Content/HeroHead/HeadInfo"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+text = "DEPLOY TO ACTIVE SQUAD"
+
+[node name="LoreLabel" type="Label" parent="Margin/Frame/VBox/Scroll/Content"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.78, 0.84, 0.94, 1)
+theme_override_font_sizes/font_size = 20
+text = "Lore..."
+autowrap_mode = 3
+
+[node name="StatsPanel" type="PanelContainer" parent="Margin/Frame/VBox/Scroll/Content"]
+layout_mode = 2
+
+[node name="StatsLabel" type="Label" parent="Margin/Frame/VBox/Scroll/Content/StatsPanel"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "HP / ATK / DEF / SPD"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="LvRow" type="HBoxContainer" parent="Margin/Frame/VBox/Scroll/Content"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="LvOneBtn" type="Button" parent="Margin/Frame/VBox/Scroll/Content/LvRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 82)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 21
+text = "LEVEL UP (+1)"
+
+[node name="LvFiveBtn" type="Button" parent="Margin/Frame/VBox/Scroll/Content/LvRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 82)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 21
+text = "LEVEL UP (+5)"
+
+[node name="AwakenInfoLabel" type="Label" parent="Margin/Frame/VBox/Scroll/Content"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.86, 0.68, 1, 1)
+theme_override_font_sizes/font_size = 21
+text = "Next Star:"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="AwakenBtn" type="Button" parent="Margin/Frame/VBox/Scroll/Content"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 74)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "AWAKEN ✦"
+
+[node name="RelicsHeader" type="Label" parent="Margin/Frame/VBox/Scroll/Content"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.84, 0.34, 1)
+theme_override_font_sizes/font_size = 26
+text = "ASTRAL RELICS"
+
+[node name="RelicsBox" type="VBoxContainer" parent="Margin/Frame/VBox/Scroll/Content"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="SkillsHeader" type="Label" parent="Margin/Frame/VBox/Scroll/Content"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 26
+text = "COMBAT SKILLS"
+
+[node name="SkillsBox" type="VBoxContainer" parent="Margin/Frame/VBox/Scroll/Content"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10

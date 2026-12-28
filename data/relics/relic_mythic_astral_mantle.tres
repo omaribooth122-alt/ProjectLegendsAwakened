@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="RelicData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/relic_data.gd" id="1_x6btc"]
+
+[resource]
+script = ExtResource("1_x6btc")
+id = "relic_mythic_astral_mantle"
+display_name = "Astral Sovereign Mantle"
+description = "Mythic starlight bulwark woven from Rift-purified celestial plates."
+slot = 1
+rarity = 5
+icon_path = "res://assets/art/icons/relics/relic_armor_mythic.png"
+bonus_hp = 920
+bonus_def = 104
+bonus_spd = 8
+hp_per_level = 150
+def_per_level = 16
+spd_per_level = 1

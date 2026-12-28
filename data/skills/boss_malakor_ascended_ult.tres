@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_2600i"]
+
+[resource]
+script = ExtResource("1_2600i")
+id = "boss_malakor_ascended_ult"
+display_name = "Shattered Meridian: Sovereign Cataclysm"
+description = "Unleashes Ascended Eclipse convergence across all Vanguards, shattering armor and siphoning vitality."
+kind = 2
+element = 1
+target_scope = 1
+power_multiplier = 2.05
+hit_count = 4
+energy_cost = 100
+energy_gain = 0
+life_steal_ratio = 0.18
+status_effect = 9
+status_duration = 3
+status_potency = 0.3
+vfx_color = Color(1, 0.34, 0.56, 1)
+cut_in_quote = "Ascend above the shattered sky—or dissolve into the Meridian!"

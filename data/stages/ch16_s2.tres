@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_iolle"]
+
+[resource]
+script = ExtResource("1_iolle")
+id = "ch16_s2"
+chapter = 16
+stage_number = 2
+code = "16-2"
+display_name = "Star-Iron Smelters"
+synopsis = "Break molten sentinels fueling Pyraxion's supernova reactors."
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+stamina_cost = 18
+recommended_power = 27000
+enemy_level = 37
+difficulty_multiplier = 3.24
+turn_limit_3star = 24
+prerequisite_stage_id = "ch16_s1"
+waves = [["pyro_drake", "pyro_drake", "astral_behemoth"], ["astral_behemoth", "solar_zealot", "pyro_drake"]]
+commander_exp = 500
+hero_exp = 2820
+reward_gold = 8550
+first_clear_gems = 460
+drop_exp_tomes = 23
+drop_relic_dust = 74
+drop_skill_scrolls = 13
+drop_essence_element = 2
+drop_essence_count = 10
+drop_mythic_fragments = 4
+drop_rift_tokens = 264
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

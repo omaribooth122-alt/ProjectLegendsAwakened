@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_ds1r6"]
+
+[resource]
+script = ExtResource("1_ds1r6")
+id = "ch8_s3"
+chapter = 8
+stage_number = 3
+code = "8-3"
+display_name = "Eclipse Orrery"
+synopsis = "Battle Nyxaria's inner coven amidst suspended planets."
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+stamina_cost = 14
+recommended_power = 14300
+enemy_level = 26
+difficulty_multiplier = 1.94
+turn_limit_3star = 20
+prerequisite_stage_id = "ch8_s2"
+waves = [["solar_zealot", "void_reaper", "umbral_acolyte"], ["astral_behemoth", "void_reaper", "umbral_acolyte"]]
+commander_exp = 194
+hero_exp = 1080
+reward_gold = 3480
+first_clear_gems = 300
+drop_exp_tomes = 11
+drop_relic_dust = 30
+drop_skill_scrolls = 6
+drop_essence_element = 1
+drop_essence_count = 5
+drop_rift_tokens = 98
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

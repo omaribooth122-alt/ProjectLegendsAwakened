@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_hsuto"]
+
+[resource]
+script = ExtResource("1_hsuto")
+id = "trial_azure_verdant_sanctum"
+is_trial = true
+chapter = 0
+stage_number = 5
+code = "T-5"
+display_name = "Azure & Verdant Sanctum"
+synopsis = "Awakening Trial: Farm Awakening Orbs and Azure/Verdant Awakening Essences."
+backdrop_path = "res://assets/art/backgrounds/bg_frost_bastion.png"
+bgm_id = "battle_boss"
+stamina_cost = 13
+recommended_power = 6400
+enemy_level = 13
+difficulty_multiplier = 1.36
+turn_limit_3star = 19
+waves = [["frost_sentinel", "storm_harpy"], ["boss_sylvara", "frost_sentinel"]]
+commander_exp = 75
+hero_exp = 400
+reward_gold = 1450
+first_clear_gems = 180
+drop_exp_tomes = 4
+drop_relic_dust = 12
+drop_skill_scrolls = 6
+drop_awakening_orbs = 3
+drop_essence_element = 4
+drop_essence_count = 5
+drop_rift_tokens = 58
+bonus_relic_pool = PackedStringArray()

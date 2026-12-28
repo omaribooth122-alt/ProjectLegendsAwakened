@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_lcj64"]
+
+[resource]
+script = ExtResource("1_lcj64")
+id = "astral_behemoth"
+display_name = "Meridian Behemoth"
+title = "Sovereign Construct"
+element = 0
+portrait_path = "res://assets/art/enemies/enemy_astral_behemoth.png"
+tint_color = Color(0.96, 0.68, 0.36, 1)
+ai_profile = "tactician"
+base_hp = 1540
+base_atk = 164
+base_def = 108
+base_spd = 94
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_astral_quake"

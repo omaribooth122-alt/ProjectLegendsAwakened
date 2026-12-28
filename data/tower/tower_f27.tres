@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_0vim5"]
+
+[resource]
+script = ExtResource("1_0vim5")
+id = "tower_f27"
+is_tower = true
+tower_floor = 27
+mutator_id = "rift_corruption"
+chapter = 0
+stage_number = 27
+code = "F27"
+display_name = "Astral Spire Tier 27"
+synopsis = "Astral Tower Floor 27 (Abyssal Pressure Mutator) — Ascend for Astral Crowns & Mythic Relic Fragments!"
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+stamina_cost = 10
+recommended_power = 26120
+enemy_level = 37
+difficulty_multiplier = 2.832
+turn_limit_3star = 18
+prerequisite_stage_id = "tower_f26"
+waves = [["tidebound_golem", "frost_sentinel"], ["bramble_shade", "storm_harpy", "umbral_acolyte"]]
+commander_exp = 350
+hero_exp = 1905
+reward_gold = 7740
+first_clear_gems = 161
+drop_exp_tomes = 9
+drop_relic_dust = 39
+drop_skill_scrolls = 7
+drop_awakening_orbs = 1
+drop_essence_element = 4
+drop_essence_count = 8
+drop_astral_crowns = 1
+drop_mythic_fragments = 4
+drop_rift_tokens = 195
+bonus_relic_pool = PackedStringArray()

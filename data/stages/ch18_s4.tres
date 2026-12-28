@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_8gggc"]
+
+[resource]
+script = ExtResource("1_8gggc")
+id = "ch18_s4"
+chapter = 18
+stage_number = 4
+code = "18-4"
+display_name = "First Eclipse Hall"
+synopsis = "BOSS: Vanquish Umbrathos, Phantom of the First Eclipse, for 3 Crowns & +40 Vespera Shards!"
+backdrop_path = "res://assets/art/backgrounds/bg_celestial_horizon.png"
+bgm_id = "battle_boss"
+stamina_cost = 20
+recommended_power = 32200
+enemy_level = 41
+difficulty_multiplier = 3.84
+turn_limit_3star = 26
+prerequisite_stage_id = "ch18_s3"
+pre_dialogue_id = "dlg_ch18_boss"
+post_dialogue_id = "dlg_ch18_outro"
+waves = [["void_reaper", "astral_behemoth", "solar_zealot"], ["boss_umbrathos", "void_reaper"]]
+commander_exp = 690
+hero_exp = 3900
+reward_gold = 12000
+first_clear_gems = 920
+drop_exp_tomes = 32
+drop_relic_dust = 106
+drop_skill_scrolls = 18
+drop_awakening_orbs = 7
+drop_essence_element = 1
+drop_essence_count = 14
+drop_meridian_cores = 3
+drop_astral_crowns = 3
+drop_mythic_fragments = 10
+drop_rift_tokens = 360
+first_clear_tickets = 7
+first_clear_hero_id = "vespera_nyx"
+first_clear_hero_shards = 40
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

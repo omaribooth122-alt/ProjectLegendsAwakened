@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_hjo76"]
+
+[resource]
+script = ExtResource("1_hjo76")
+id = "dlg_ch2_outro"
+chapter_label = "CHAPTER II CLEARED — FORGE ALLIANCE!"
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_darius_cinderbrand.png",
+"side": "right",
+"speaker": "Darius Cinderbrand",
+"text": "Ha! Caught me pinned behind a Tidebound patrol—I owe you one, Commander! The Ashen Forge Stronghold is under siege next. Take my shield-axe!",
+"title": "Furnace Vanguard"
+}, {
+"portrait": "res://assets/art/portraits/hero_kaelen_voss.png",
+"side": "left",
+"speaker": "Kaelen Voss",
+"text": "With Darius on the frontline, we march for the volcanic sky-docks of the Ashen Forge!",
+"title": "Dawnblade Striker"
+}]

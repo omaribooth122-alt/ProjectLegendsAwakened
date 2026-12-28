@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_rchs5"]
+
+[resource]
+script = ExtResource("1_rchs5")
+id = "ch14_s2"
+chapter = 14
+stage_number = 2
+code = "14-2"
+display_name = "Prism Basin"
+synopsis = "Break crystal siphon barriers channeling tidal pressure."
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+stamina_cost = 17
+recommended_power = 23000
+enemy_level = 33
+difficulty_multiplier = 2.84
+turn_limit_3star = 23
+prerequisite_stage_id = "ch14_s1"
+waves = [["frost_sentinel", "frost_sentinel", "storm_harpy"], ["astral_behemoth", "tidebound_golem", "frost_sentinel"]]
+commander_exp = 400
+hero_exp = 2240
+reward_gold = 6950
+first_clear_gems = 420
+drop_exp_tomes = 19
+drop_relic_dust = 60
+drop_skill_scrolls = 11
+drop_essence_element = 4
+drop_essence_count = 9
+drop_mythic_fragments = 3
+drop_rift_tokens = 212
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_hg4j7"]
+
+[resource]
+script = ExtResource("1_hg4j7")
+id = "boss_valkor_ult"
+display_name = "Cataclysm of the Cracked Spire"
+description = "Unleashes molten solar fissures across the entire squad."
+kind = 2
+target_scope = 1
+power_multiplier = 1.55
+hit_count = 2
+energy_cost = 100
+energy_gain = 0
+vfx_color = Color(1, 0.68, 0.2, 1)
+cut_in_quote = "None may trespass the fractured throne!"

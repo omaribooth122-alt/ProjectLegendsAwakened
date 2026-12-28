@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RelicData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/relic_data.gd" id="1_h10gq"]
+
+[resource]
+script = ExtResource("1_h10gq")
+id = "relic_sunken_vestment"
+display_name = "Vault Oracle Vestment"
+description = "Water-crystal mantle offering high vitality and resilience."
+slot = 1
+rarity = 3
+icon_path = "res://assets/art/icons/relics/relic_armor_epic.png"
+bonus_hp = 410
+bonus_def = 44
+bonus_spd = 3
+hp_per_level = 82
+def_per_level = 9

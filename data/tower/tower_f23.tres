@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_aqv4v"]
+
+[resource]
+script = ExtResource("1_aqv4v")
+id = "tower_f23"
+is_tower = true
+tower_floor = 23
+mutator_id = "fast_cd"
+chapter = 0
+stage_number = 23
+code = "F23"
+display_name = "Astral Spire Tier 23"
+synopsis = "Astral Tower Floor 23 (Chrono Surge Mutator) — Ascend for Astral Crowns & Mythic Relic Fragments!"
+backdrop_path = "res://assets/art/backgrounds/bg_frost_bastion.png"
+stamina_cost = 10
+recommended_power = 22840
+enemy_level = 33
+difficulty_multiplier = 2.5839999999999996
+turn_limit_3star = 18
+prerequisite_stage_id = "tower_f22"
+waves = [["pyro_drake", "solar_zealot"], ["astral_behemoth", "void_reaper"]]
+commander_exp = 310
+hero_exp = 1685
+reward_gold = 6860
+first_clear_gems = 149
+drop_exp_tomes = 8
+drop_relic_dust = 35
+drop_skill_scrolls = 6
+drop_awakening_orbs = 1
+drop_essence_element = 2
+drop_essence_count = 7
+drop_astral_crowns = 1
+drop_mythic_fragments = 4
+drop_rift_tokens = 175
+bonus_relic_pool = PackedStringArray()

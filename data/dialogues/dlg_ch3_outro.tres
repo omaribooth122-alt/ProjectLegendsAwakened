@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_y81se"]
+
+[resource]
+script = ExtResource("1_y81se")
+id = "dlg_ch3_outro"
+chapter_label = "ACT I COMPLETE — SPARK OF RESISTANCE"
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_mira_emberheart.png",
+"side": "right",
+"speaker": "Mira Emberheart",
+"text": "BOOM—pressure stabilized! Count me in permanently, Commander. My Overclock Elixirs will keep your Ultimates firing nonstop!",
+"title": "Spark Alchemist"
+}, {
+"portrait": "res://assets/art/portraits/hero_kaelen_voss.png",
+"side": "left",
+"speaker": "Kaelen Voss",
+"text": "Three Meridian Anchors restored, yet dark spores are drifting in from the Emerald Canopy Isles. Act II begins now.",
+"title": "Dawnblade Striker"
+}]

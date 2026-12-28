@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_oyal7"]
+
+[resource]
+script = ExtResource("1_oyal7")
+id = "dlg_ch7_intro"
+chapter_label = "CHAPTER VII — CLOCKWORK SPIRE OF SOLIS"
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_soraia_windcrest.png",
+"side": "right",
+"speaker": "Soraia Windcrest",
+"text": "All sky-ships holding formation! The Clockwork Spire is amplifying Eclipse beams toward Aethelgard's capital—we must disable its pendulum relays!",
+"title": "Cloudsea Tactician"
+}, {
+"portrait": "res://assets/art/portraits/hero_kaelen_voss.png",
+"side": "left",
+"speaker": "Kaelen Voss",
+"text": "Soraia! With your Cloudsea fleet anchoring our flanks, we'll carve straight to the Archon's chamber!",
+"title": "Dawnblade Striker"
+}]

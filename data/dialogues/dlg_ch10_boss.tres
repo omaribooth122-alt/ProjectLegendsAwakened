@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_81bbx"]
+
+[resource]
+script = ExtResource("1_81bbx")
+id = "dlg_ch10_boss"
+chapter_label = "CHAPTER X CLIMAX — ASHEN OVERLORD"
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_kagutsuchi.png",
+"side": "right",
+"speaker": "Kagutsuchi-Zero",
+"text": "Cinder Ronin... your blade still carries the old forge's spark. Let us test which flame deserves to survive the Eclipse!",
+"title": "Ashen Overlord"
+}, {
+"portrait": "res://assets/art/portraits/hero_vespera_nyx.png",
+"side": "left",
+"speaker": "Vespera Nyx",
+"text": "His heat shields crack under Armor Break. Strike in unison, Commander—shatter the Overlord!",
+"title": "Eclipse Weaver"
+}]

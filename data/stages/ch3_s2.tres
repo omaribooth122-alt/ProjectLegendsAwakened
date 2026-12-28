@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_qp4ca"]
+
+[resource]
+script = ExtResource("1_qp4ca")
+id = "ch3_s2"
+chapter = 3
+stage_number = 2
+code = "3-2"
+display_name = "Bellows Foundry"
+synopsis = "Vent the superheated meridian turbines guarded by Ember Drakes."
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+stamina_cost = 10
+recommended_power = 5200
+enemy_level = 10
+difficulty_multiplier = 1.24
+turn_limit_3star = 16
+prerequisite_stage_id = "ch3_s1"
+waves = [["pyro_drake", "pyro_drake"], ["cinder_automaton", "solar_zealot"]]
+commander_exp = 78
+hero_exp = 410
+reward_gold = 1400
+first_clear_gems = 200
+drop_exp_tomes = 5
+drop_relic_dust = 13
+drop_skill_scrolls = 3
+drop_essence_element = 2
+drop_essence_count = 3
+drop_rift_tokens = 42
+bonus_relic_pool = PackedStringArray("relic_cinder_katana", "relic_sunken_vestment", "relic_gale_compass", "relic_helios_relic", "relic_aegis_radiant")

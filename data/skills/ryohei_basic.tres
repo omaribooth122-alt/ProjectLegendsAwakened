@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_frw7l"]
+
+[resource]
+script = ExtResource("1_frw7l")
+id = "ryohei_basic"
+display_name = "Cinder Draw"
+description = "Fast iaido cut with +10% Crit Rate."
+element = 2
+power_multiplier = 1.08
+energy_gain = 24
+bonus_crit_chance = 0.1
+vfx_color = Color(0.98, 0.38, 0.22, 1)

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_808ih"]
+
+[resource]
+script = ExtResource("1_808ih")
+id = "dlg_ch20_intro"
+chapter_label = "FINAL CHAPTER XX — THE ETERNAL MERIDIAN"
+backdrop_path = "res://assets/art/backgrounds/bg_eternal_meridian.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_kaelen_voss.png",
+"side": "left",
+"speaker": "Kaelen Voss",
+"text": "This is the final chapter, Commander. Beyond this golden nebula stands the Origin Throne where Aethelgard was written into the stars.",
+"title": "Dawnblade Striker"
+}, {
+"portrait": "res://assets/art/portraits/hero_seraphina_lin.png",
+"side": "right",
+"speaker": "Seraphina Lin",
+"text": "Every sky-island below is watching our beacon shine. From 1-1 to 20-4—no one is left behind.",
+"title": "Tideweaver Oracle"
+}, {
+"portrait": "res://assets/art/portraits/hero_ryohei_kurogane.png",
+"side": "left",
+"speaker": "Ryohei Kurogane",
+"text": "Archons, Sovereigns, and the Architect himself—let's carve our names into eternity!",
+"title": "Cinder Ronin"
+}]

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_ho2ea"]
+
+[resource]
+script = ExtResource("1_ho2ea")
+id = "dlg_ch2_boss"
+chapter_label = "CHAPTER II CLIMAX — SIREN'S SANCTUM"
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_nereia.png",
+"side": "right",
+"speaker": "Nereia",
+"text": "So loud... the waking world always breaks what is serene. Sink beneath the sapphire tide and sleep forever.",
+"title": "Siren of the Sunken Vault"
+}, {
+"portrait": "res://assets/art/portraits/hero_seraphina_lin.png",
+"side": "left",
+"speaker": "Seraphina Lin",
+"text": "Her abyssal dirge drains our strength—I'll cleanse her curses with Moonwell Blessing while we shatter her Rift Orbs!",
+"title": "Tideweaver Oracle"
+}]

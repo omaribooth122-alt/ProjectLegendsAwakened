@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_ejvyc"]
+
+[resource]
+script = ExtResource("1_ejvyc")
+id = "tidebound_golem"
+display_name = "Tidebound Golem"
+title = "Vault Sentinel"
+element = 4
+portrait_path = "res://assets/art/enemies/enemy_tidebound_golem.png"
+tint_color = Color(0.28, 0.72, 0.98, 1)
+base_hp = 1120
+base_atk = 128
+base_def = 92
+base_spd = 86
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_tide_slam"

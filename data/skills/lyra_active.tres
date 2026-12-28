@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_61pys"]
+
+[resource]
+script = ExtResource("1_61pys")
+id = "lyra_active"
+display_name = "Tailwind Stride"
+description = "Accelerates the whole squad with SPD+ for 2 turns and restores 15 Energy."
+kind = 1
+element = 3
+target_scope = 3
+power_multiplier = 0.0
+cooldown_turns = 3
+energy_gain = 25
+ally_energy_grant = 15
+status_effect = 3
+status_potency = 0.28
+vfx_color = Color(0.32, 0.96, 0.64, 1)

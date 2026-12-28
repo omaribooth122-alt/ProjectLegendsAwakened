@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_fyqh4"]
+
+[resource]
+script = ExtResource("1_fyqh4")
+id = "tower_f03"
+is_tower = true
+tower_floor = 3
+mutator_id = "fast_cd"
+chapter = 0
+stage_number = 3
+code = "F03"
+display_name = "Astral Spire Tier 3"
+synopsis = "Astral Tower Floor 3 (Chrono Surge Mutator) — Ascend for Astral Crowns & Mythic Relic Fragments!"
+stamina_cost = 10
+recommended_power = 6440
+enemy_level = 13
+difficulty_multiplier = 1.3439999999999999
+turn_limit_3star = 18
+prerequisite_stage_id = "tower_f02"
+waves = [["pyro_drake", "solar_zealot"], ["astral_behemoth", "void_reaper"]]
+commander_exp = 110
+hero_exp = 585
+reward_gold = 2460
+first_clear_gems = 89
+drop_exp_tomes = 4
+drop_relic_dust = 15
+drop_skill_scrolls = 3
+drop_awakening_orbs = 1
+drop_essence_element = 2
+drop_essence_count = 4
+drop_astral_crowns = 1
+drop_mythic_fragments = 2
+drop_rift_tokens = 75
+bonus_relic_pool = PackedStringArray()

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_xm137"]
+
+[resource]
+script = ExtResource("1_xm137")
+id = "mira_active"
+display_name = "Overclock Elixir"
+description = "Empowers all allies with ATK+ for 2 turns and charges +25 Energy."
+kind = 1
+element = 2
+target_scope = 3
+power_multiplier = 0.0
+cooldown_turns = 3
+energy_gain = 24
+ally_energy_grant = 25
+status_effect = 1
+status_potency = 0.3
+vfx_color = Color(1, 0.68, 0.22, 1)

@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_65u3q"]
+
+[resource]
+script = ExtResource("1_65u3q")
+id = "ch13_s1"
+chapter = 13
+code = "13-1"
+display_name = "Stratosphere Star-Bridge"
+synopsis = "Ascend the golden meridian bridge above the Cloudsea into the Starlight Archipelago."
+backdrop_path = "res://assets/art/backgrounds/bg_celestial_horizon.png"
+stamina_cost = 16
+recommended_power = 20800
+enemy_level = 31
+difficulty_multiplier = 2.62
+turn_limit_3star = 22
+prerequisite_stage_id = "ch12_s4"
+pre_dialogue_id = "dlg_ch13_intro"
+waves = [["solar_zealot", "astral_behemoth", "storm_harpy"], ["solar_zealot", "astral_behemoth", "void_reaper"]]
+commander_exp = 340
+hero_exp = 1900
+reward_gold = 6000
+first_clear_gems = 400
+drop_exp_tomes = 16
+drop_relic_dust = 52
+drop_skill_scrolls = 10
+drop_essence_element = 0
+drop_essence_count = 8
+drop_mythic_fragments = 2
+drop_rift_tokens = 180
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

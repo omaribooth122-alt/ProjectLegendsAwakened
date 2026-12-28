@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_pg0wu"]
+
+[resource]
+script = ExtResource("1_pg0wu")
+id = "tower_f24"
+is_tower = true
+tower_floor = 24
+mutator_id = "shielded_foes"
+chapter = 0
+stage_number = 24
+code = "F24"
+display_name = "Astral Spire Tier 24"
+synopsis = "Astral Tower Floor 24 (Iron Bastion Mutator) — Ascend for Astral Crowns & Mythic Relic Fragments!"
+backdrop_path = "res://assets/art/backgrounds/bg_frost_bastion.png"
+stamina_cost = 10
+recommended_power = 23660
+enemy_level = 34
+difficulty_multiplier = 2.646
+turn_limit_3star = 18
+prerequisite_stage_id = "tower_f23"
+waves = [["frost_sentinel", "void_reaper", "storm_harpy"], ["astral_behemoth", "solar_zealot"]]
+commander_exp = 320
+hero_exp = 1740
+reward_gold = 7080
+first_clear_gems = 152
+drop_exp_tomes = 8
+drop_relic_dust = 36
+drop_skill_scrolls = 7
+drop_awakening_orbs = 1
+drop_essence_element = 3
+drop_essence_count = 8
+drop_astral_crowns = 1
+drop_mythic_fragments = 4
+drop_rift_tokens = 180
+bonus_relic_pool = PackedStringArray()

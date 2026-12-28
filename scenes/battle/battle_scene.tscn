@@ -1,0 +1,317 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/battle/battle_scene.gd" id="1_battle"]
+[ext_resource type="Script" path="res://scripts/ui/safe_area_container.gd" id="2_safe"]
+[ext_resource type="Script" path="res://scripts/battle/orb_board_view.gd" id="3_board"]
+[ext_resource type="Script" path="res://scripts/vfx/layered_backdrop.gd" id="4_backdrop"]
+[ext_resource type="PackedScene" path="res://scenes/vfx/cinematic_director.tscn" id="5_cinematic"]
+
+[node name="BattleScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_battle")
+
+[node name="LayeredBackdrop" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("4_backdrop")
+
+[node name="ArenaRoot" type="MarginContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_safe")
+extra_padding = Vector4(16, 14, 16, 16)
+
+[node name="VBox" type="VBoxContainer" parent="ArenaRoot"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TopBar" type="PanelContainer" parent="ArenaRoot/VBox"]
+layout_mode = 2
+
+[node name="TopVBox" type="VBoxContainer" parent="ArenaRoot/VBox/TopBar"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="TitleRow" type="HBoxContainer" parent="ArenaRoot/VBox/TopBar/TopVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="StageLabel" type="Label" parent="ArenaRoot/VBox/TopBar/TopVBox/TitleRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.98, 0.82, 0.34, 1)
+theme_override_font_sizes/font_size = 24
+text = "1-1 Outer Plaza Skirmish"
+clip_text = true
+
+[node name="WaveLabel" type="Label" parent="ArenaRoot/VBox/TopBar/TopVBox/TitleRow"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "WAVE 1 / 2"
+
+[node name="ControlsRow" type="HBoxContainer" parent="ArenaRoot/VBox/TopBar/TopVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TurnLabel" type="Label" parent="ArenaRoot/VBox/TopBar/TopVBox/ControlsRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.75, 0.8, 0.92, 1)
+theme_override_font_sizes/font_size = 20
+text = "TURN 0 (3★ ≤ 14)"
+
+[node name="HintBtn" type="Button" parent="ArenaRoot/VBox/TopBar/TopVBox/ControlsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(108, 54)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "HINT"
+
+[node name="AutoBtn" type="Button" parent="ArenaRoot/VBox/TopBar/TopVBox/ControlsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(150, 54)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "AUTO: OFF"
+
+[node name="SpeedBtn" type="Button" parent="ArenaRoot/VBox/TopBar/TopVBox/ControlsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(72, 54)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "1x"
+
+[node name="BattleAdminBtn" type="Button" parent="ArenaRoot/VBox/TopBar/TopVBox/ControlsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(72, 54)
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "ADM"
+
+[node name="PauseBtn" type="Button" parent="ArenaRoot/VBox/TopBar/TopVBox/ControlsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(66, 54)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "❚❚"
+
+[node name="BannerLabel" type="Label" parent="ArenaRoot/VBox"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.84, 0.3, 1)
+theme_override_colors/font_outline_color = Color(0.04, 0.04, 0.1, 1)
+theme_override_constants/outline_size = 7
+theme_override_font_sizes/font_size = 26
+text = "✦ CHAIN x2! ✦"
+horizontal_alignment = 1
+
+[node name="EnemyRow" type="HBoxContainer" parent="ArenaRoot/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 316)
+layout_mode = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="AllyRow" type="HBoxContainer" parent="ArenaRoot/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 272)
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="TeamLinkPanel" type="PanelContainer" parent="ArenaRoot/VBox"]
+layout_mode = 2
+
+[node name="LinkHBox" type="HBoxContainer" parent="ArenaRoot/VBox/TeamLinkPanel"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TeamLinkBar" type="ProgressBar" parent="ArenaRoot/VBox/TeamLinkPanel/LinkHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(280, 52)
+layout_mode = 2
+size_flags_vertical = 4
+show_percentage = false
+
+[node name="TeamOverdriveBtn" type="Button" parent="ArenaRoot/VBox/TeamLinkPanel/LinkHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 58)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+text = "MERIDIAN LINK: 25%"
+
+[node name="BoardStatusLabel" type="Label" parent="ArenaRoot/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.76, 0.84, 0.98, 1)
+theme_override_font_sizes/font_size = 18
+text = "SWIPE OR TAP 2 ORBS TO MATCH 3+ • 4=LINE • L/T=NOVA • 5=PRISM"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="OrbBoardView" type="PanelContainer" parent="ArenaRoot/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+script = ExtResource("3_board")
+
+[node name="CinematicDirector" parent="." instance=ExtResource("5_cinematic")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PauseOverlay" type="ColorRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.03, 0.08, 0.82)
+
+[node name="PausePanel" type="PanelContainer" parent="PauseOverlay"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -360.0
+offset_top = -220.0
+offset_right = 360.0
+offset_bottom = 220.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PauseVBox" type="VBoxContainer" parent="PauseOverlay/PausePanel"]
+layout_mode = 2
+theme_override_constants/separation = 22
+alignment = 1
+
+[node name="PauseTitle" type="Label" parent="PauseOverlay/PausePanel/PauseVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.8, 0.28, 1)
+theme_override_font_sizes/font_size = 40
+text = "BATTLE PAUSED"
+horizontal_alignment = 1
+
+[node name="ResumeBtn" type="Button" parent="PauseOverlay/PausePanel/PauseVBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 88)
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "RESUME BATTLE"
+
+[node name="RetreatBtn" type="Button" parent="PauseOverlay/PausePanel/PauseVBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 84)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "RETREAT TO MAP"
+
+[node name="ResultOverlay" type="ColorRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.03, 0.08, 0.88)
+
+[node name="ResultPanel" type="PanelContainer" parent="ResultOverlay"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -440.0
+offset_top = -480.0
+offset_right = 440.0
+offset_bottom = 480.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ResultVBox" type="VBoxContainer" parent="ResultOverlay/ResultPanel"]
+layout_mode = 2
+theme_override_constants/separation = 18
+alignment = 1
+
+[node name="ResultTitle" type="Label" parent="ResultOverlay/ResultPanel/ResultVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 54
+text = "VICTORY!"
+horizontal_alignment = 1
+
+[node name="ResultStars" type="Label" parent="ResultOverlay/ResultPanel/ResultVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.82, 0.24, 1)
+theme_override_font_sizes/font_size = 58
+text = "★★★"
+horizontal_alignment = 1
+
+[node name="ResultDetails" type="VBoxContainer" parent="ResultOverlay/ResultPanel/ResultVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+alignment = 1
+
+[node name="NextStageBtn" type="Button" parent="ResultOverlay/ResultPanel/ResultVBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 86)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "NEXT STAGE ▶"
+
+[node name="BtnRow" type="HBoxContainer" parent="ResultOverlay/ResultPanel/ResultVBox"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="ReplayBtn" type="Button" parent="ResultOverlay/ResultPanel/ResultVBox/BtnRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 82)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 26
+text = "REPLAY"
+
+[node name="ReturnBtn" type="Button" parent="ResultOverlay/ResultPanel/ResultVBox/BtnRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 82)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 26
+text = "RETURN TO MAP"

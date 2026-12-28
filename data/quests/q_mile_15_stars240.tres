@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_bxgyo"]
+
+[resource]
+script = ExtResource("1_bxgyo")
+id = "q_mile_15_stars240"
+category = "milestone"
+title = "Eternal Sovereign (240★)"
+description = "Earn all 240 Stars across all 20 Story Chapters!"
+trigger_type = 9
+target_count = 240
+reward_gems = 3000
+reward_gold = 30000
+reward_meridian_cores = 6
+reward_tickets = 20

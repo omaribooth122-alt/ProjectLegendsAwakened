@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_ouylf"]
+
+[resource]
+script = ExtResource("1_ouylf")
+id = "dlg_ch18_outro"
+chapter_label = "CHAPTER XVIII CLEARED — SHADOW MASTERED"
+backdrop_path = "res://assets/art/backgrounds/bg_celestial_horizon.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_vespera_nyx.png",
+"side": "right",
+"speaker": "Vespera Nyx",
+"text": "The First Eclipse has dissolved into pure starlight. Ahead rises the Spire of Twelve Constellations—the doorstep of the Eternal Meridian.",
+"title": "Eclipse Weaver"
+}]

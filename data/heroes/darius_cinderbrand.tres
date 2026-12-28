@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="HeroData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/hero_data.gd" id="1_5fhvv"]
+
+[resource]
+script = ExtResource("1_5fhvv")
+id = "darius_cinderbrand"
+display_name = "Darius Cinderbrand"
+title = "Furnace Vanguard"
+faction = "Ashen Forge Clan"
+lore = "Stalwart forge-city defender who swings a molten-edged shield-axe forged from fallen sky-iron."
+recruitment_quote = "Need a wall that hits back? Darius Cinderbrand's right here!"
+element = 2
+role = 1
+rarity = 1
+base_stars = 2
+portrait_path = "res://assets/art/portraits/hero_darius_cinderbrand.png"
+card_art_path = "res://assets/art/cards/card_darius_cinderbrand.png"
+accent_color = Color(0.96, 0.48, 0.22, 1)
+base_hp = 1420
+base_atk = 138
+base_def = 124
+base_spd = 95
+base_crit_rate = 0.09
+base_crit_dmg = 1.48
+hp_growth = 98.0
+atk_growth = 10.4
+def_growth = 9.4
+spd_growth = 0.5
+basic_skill_id = "darius_basic"
+active_skill_id = "darius_active"
+ultimate_skill_id = "darius_ult"
+passive_name = "Smoldering Guard"
+passive_description = "Draws enemy fire with Taunt while burning frontlines with volcanic shockwaves."

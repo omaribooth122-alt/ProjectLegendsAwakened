@@ -1,0 +1,623 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/modals/settings_modal.gd" id="1_set"]
+
+[node name="SettingsModal" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_set")
+
+[node name="DimBg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.03, 0.08, 0.88)
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 28
+theme_override_constants/margin_bottom = 64
+
+[node name="Frame" type="PanelContainer" parent="Margin"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="Margin/Frame"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TopRow" type="HBoxContainer" parent="Margin/Frame/VBox"]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="Margin/Frame/VBox/TopRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 0.84, 0.34, 1)
+theme_override_font_sizes/font_size = 30
+text = "SETTINGS & MOBILE SYSTEM"
+
+[node name="CloseBtn" type="Button" parent="Margin/Frame/VBox/TopRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(130, 58)
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+text = "CLOSE ✕"
+
+[node name="SectionTabRow" type="HBoxContainer" parent="Margin/Frame/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="TabGeneralBtn" type="Button" parent="Margin/Frame/VBox/SectionTabRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+text = "AUDIO & GFX"
+
+[node name="TabAccessBtn" type="Button" parent="Margin/Frame/VBox/SectionTabRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+text = "TOUCH & ACCESS"
+
+[node name="TabSaveBtn" type="Button" parent="Margin/Frame/VBox/SectionTabRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+text = "CLOUD & DIAG"
+
+[node name="Scroll" type="ScrollContainer" parent="Margin/Frame/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="List" type="VBoxContainer" parent="Margin/Frame/VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 14
+
+[node name="GeneralSection" type="VBoxContainer" parent="Margin/Frame/VBox/Scroll/List"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="ProfileHeader" type="Label" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "COMMANDER PROFILE"
+
+[node name="RenameRow" type="HBoxContainer" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="NameEdit" type="LineEdit" parent="Margin/Frame/VBox/Scroll/List/GeneralSection/RenameRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+size_flags_horizontal = 3
+max_length = 18
+
+[node name="RenameBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/GeneralSection/RenameRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(160, 64)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "RENAME"
+
+[node name="AudioHeader" type="Label" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "4-BUS AUDIO MIXER"
+
+[node name="MasterLabel" type="Label" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+layout_mode = 2
+text = "Master Volume"
+
+[node name="MasterSlider" type="HSlider" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 0.85
+
+[node name="MusicLabel" type="Label" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+layout_mode = 2
+text = "Music Volume"
+
+[node name="MusicSlider" type="HSlider" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 0.7
+
+[node name="SfxLabel" type="Label" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+layout_mode = 2
+text = "Combat SFX Volume"
+
+[node name="SfxSlider" type="HSlider" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 0.85
+
+[node name="UiAudioLabel" type="Label" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+layout_mode = 2
+text = "UI Tap & Menu Volume"
+
+[node name="UiAudioSlider" type="HSlider" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 42)
+layout_mode = 2
+max_value = 1.0
+step = 0.05
+value = 0.85
+
+[node name="MuteCheck" type="CheckButton" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Mute All Audio (Auto-Mutes in Background)"
+
+[node name="GfxHeader" type="Label" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "MOBILE GRAPHICS & PERFORMANCE"
+
+[node name="DeviceProfileLabel" type="Label" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.72, 0.82, 0.96, 1)
+theme_override_font_sizes/font_size = 18
+text = "DEVICE:"
+autowrap_mode = 3
+
+[node name="QualityLabel" type="Label" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.84, 0.34, 1)
+theme_override_font_sizes/font_size = 20
+text = "3D VFX & Shader Quality"
+
+[node name="QualityRow" type="HBoxContainer" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="QualityLowBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/GeneralSection/QualityRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+text = "LOW"
+
+[node name="QualityMedBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/GeneralSection/QualityRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+text = "MEDIUM"
+
+[node name="QualityHighBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/GeneralSection/QualityRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+text = "HIGH"
+
+[node name="QualityDescLabel" type="Label" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.72, 0.8, 0.94, 1)
+theme_override_font_sizes/font_size = 18
+text = "MEDIUM (Balanced Mobile)"
+autowrap_mode = 3
+
+[node name="FpsLabel" type="Label" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.84, 0.34, 1)
+theme_override_font_sizes/font_size = 20
+text = "Target Frame Rate Cap"
+
+[node name="FpsRow" type="HBoxContainer" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Fps30Btn" type="Button" parent="Margin/Frame/VBox/Scroll/List/GeneralSection/FpsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "30 FPS"
+
+[node name="Fps60Btn" type="Button" parent="Margin/Frame/VBox/Scroll/List/GeneralSection/FpsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "60 FPS"
+
+[node name="Fps120Btn" type="Button" parent="Margin/Frame/VBox/Scroll/List/GeneralSection/FpsRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "120 FPS"
+
+[node name="ScaleLabel" type="Label" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.84, 0.34, 1)
+theme_override_font_sizes/font_size = 20
+text = "Dynamic 3D Resolution Scale"
+
+[node name="ScaleRow" type="HBoxContainer" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Scale75Btn" type="Button" parent="Margin/Frame/VBox/Scroll/List/GeneralSection/ScaleRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "75%"
+
+[node name="Scale85Btn" type="Button" parent="Margin/Frame/VBox/Scroll/List/GeneralSection/ScaleRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "85%"
+
+[node name="Scale100Btn" type="Button" parent="Margin/Frame/VBox/Scroll/List/GeneralSection/ScaleRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "100%"
+
+[node name="BatterySaverCheck" type="CheckButton" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+text = "Battery Saver Mode (30 FPS, Low 3D VFX, No Haptics)"
+
+[node name="PerfHudCheck" type="CheckButton" parent="Margin/Frame/VBox/Scroll/List/GeneralSection"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+text = "Show Live Performance Profiler HUD (FPS / RAM / DC)"
+
+[node name="AccessSection" type="VBoxContainer" parent="Margin/Frame/VBox/Scroll/List"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TouchHeader" type="Label" parent="Margin/Frame/VBox/Scroll/List/AccessSection"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "TOUCH CONTROLS & HAPTICS"
+
+[node name="HapticsCheck" type="CheckButton" parent="Margin/Frame/VBox/Scroll/List/AccessSection"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+text = "Handheld Haptic Vibration (Swaps, Impacts, Ultimates)"
+
+[node name="SensLabel" type="Label" parent="Margin/Frame/VBox/Scroll/List/AccessSection"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.84, 0.34, 1)
+theme_override_font_sizes/font_size = 20
+text = "Orb Swipe Sensitivity"
+
+[node name="SensRow" type="HBoxContainer" parent="Margin/Frame/VBox/Scroll/List/AccessSection"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="SensSlowBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/AccessSection/SensRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "PRECISE"
+
+[node name="SensNormBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/AccessSection/SensRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "STANDARD"
+
+[node name="SensFastBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/AccessSection/SensRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "FAST"
+
+[node name="AccessHeader" type="Label" parent="Margin/Frame/VBox/Scroll/List/AccessSection"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "ACCESSIBILITY & COMFORT"
+
+[node name="CbLabel" type="Label" parent="Margin/Frame/VBox/Scroll/List/AccessSection"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.84, 0.34, 1)
+theme_override_font_sizes/font_size = 20
+text = "Colorblind Daltonization Filter"
+
+[node name="CbRow" type="HBoxContainer" parent="Margin/Frame/VBox/Scroll/List/AccessSection"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="CbOffBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/AccessSection/CbRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 17
+text = "OFF"
+
+[node name="CbDeutBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/AccessSection/CbRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 17
+text = "DEUTER."
+
+[node name="CbProtBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/AccessSection/CbRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 17
+text = "PROTAN."
+
+[node name="CbTritBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/AccessSection/CbRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 17
+text = "TRITAN."
+
+[node name="CbSymbolsCheck" type="CheckButton" parent="Margin/Frame/VBox/Scroll/List/AccessSection"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+text = "Show Orb Element Letter Symbols (S/U/P/V/A/+)"
+
+[node name="TextScaleLabel" type="Label" parent="Margin/Frame/VBox/Scroll/List/AccessSection"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.84, 0.34, 1)
+theme_override_font_sizes/font_size = 20
+text = "UI Text Size Scale"
+
+[node name="TextScaleRow" type="HBoxContainer" parent="Margin/Frame/VBox/Scroll/List/AccessSection"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Text100Btn" type="Button" parent="Margin/Frame/VBox/Scroll/List/AccessSection/TextScaleRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "100%"
+
+[node name="Text115Btn" type="Button" parent="Margin/Frame/VBox/Scroll/List/AccessSection/TextScaleRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "115% LARGE"
+
+[node name="Text125Btn" type="Button" parent="Margin/Frame/VBox/Scroll/List/AccessSection/TextScaleRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 54)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "125% XL"
+
+[node name="ReducedMotionCheck" type="CheckButton" parent="Margin/Frame/VBox/Scroll/List/AccessSection"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+text = "Reduced Motion (No Shake, Speedlines, or Flashes)"
+
+[node name="HighContrastCheck" type="CheckButton" parent="Margin/Frame/VBox/Scroll/List/AccessSection"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+text = "High-Contrast Display Boost"
+
+[node name="ShakeCheck" type="CheckButton" parent="Margin/Frame/VBox/Scroll/List/AccessSection"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+text = "Screen Shake on Criticals & Ultimates"
+
+[node name="CutInCheck" type="CheckButton" parent="Margin/Frame/VBox/Scroll/List/AccessSection"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 21
+text = "Awakening Ultimate & 3D Transformation Cinematics"
+
+[node name="SaveSection" type="VBoxContainer" parent="Margin/Frame/VBox/Scroll/List"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="SaveHeader" type="Label" parent="Margin/Frame/VBox/Scroll/List/SaveSection"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "OFFLINE SAVE & CLOUD SYNC ARCHITECTURE"
+
+[node name="SaveStatusLabel" type="Label" parent="Margin/Frame/VBox/Scroll/List/SaveSection"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.24, 0.86, 0.56, 1)
+theme_override_font_sizes/font_size = 19
+text = "SAVE INTEGRITY: SHA-256 VERIFIED"
+autowrap_mode = 3
+
+[node name="CloudStatusLabel" type="Label" parent="Margin/Frame/VBox/Scroll/List/SaveSection"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.84, 0.34, 1)
+theme_override_font_sizes/font_size = 19
+text = "CLOUD VAULT: Offline Ready"
+autowrap_mode = 3
+
+[node name="SaveNowBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/SaveSection"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "SAVE OFFLINE NOW (ATOMIC + BACKUP)"
+
+[node name="CloudRow" type="HBoxContainer" parent="Margin/Frame/VBox/Scroll/List/SaveSection"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="CloudUploadBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/SaveSection/CloudRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "CLOUD UPLOAD"
+
+[node name="CloudMergeBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/SaveSection/CloudRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "SMART MERGE"
+
+[node name="CloudRestoreBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/SaveSection/CloudRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "RESTORE CLOUD"
+
+[node name="TransferEdit" type="LineEdit" parent="Margin/Frame/VBox/Scroll/List/SaveSection"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 64)
+layout_mode = 2
+placeholder_text = "Paste or Export Base64 Save Transfer Code..."
+
+[node name="TransferRow" type="HBoxContainer" parent="Margin/Frame/VBox/Scroll/List/SaveSection"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ExportCodeBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/SaveSection/TransferRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+text = "EXPORT CODE"
+
+[node name="ImportCodeBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/SaveSection/TransferRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 62)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+text = "IMPORT CODE"
+
+[node name="DiagHeader" type="Label" parent="Margin/Frame/VBox/Scroll/List/SaveSection"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.86, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "MEMORY & CRASH DIAGNOSTICS"
+
+[node name="MemStatusLabel" type="Label" parent="Margin/Frame/VBox/Scroll/List/SaveSection"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.76, 0.84, 0.96, 1)
+theme_override_font_sizes/font_size = 18
+text = "RAM:"
+autowrap_mode = 3
+
+[node name="DiagRow" type="HBoxContainer" parent="Margin/Frame/VBox/Scroll/List/SaveSection"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TrimMemBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/SaveSection/DiagRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "TRIM CACHES"
+
+[node name="ExportDiagBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/SaveSection/DiagRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 19
+text = "SAVE DIAGNOSTICS"
+
+[node name="ResetBtn" type="Button" parent="Margin/Frame/VBox/Scroll/List/SaveSection"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 66)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "RESET SAVE DATA (NEW GAME)"

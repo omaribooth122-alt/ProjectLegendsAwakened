@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_xdvs8"]
+
+[resource]
+script = ExtResource("1_xdvs8")
+id = "bram_basic"
+display_name = "Bastion Bash"
+description = "Heavy shield slam against one enemy."
+power_multiplier = 0.98
+energy_gain = 25
+vfx_color = Color(0.96, 0.82, 0.44, 1)

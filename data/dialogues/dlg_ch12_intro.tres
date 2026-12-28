@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_a1pe8"]
+
+[resource]
+script = ExtResource("1_a1pe8")
+id = "dlg_ch12_intro"
+chapter_label = "CHAPTER XII — THRONE OF THE SOVEREIGN ECLIPSE"
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_kaelen_voss.png",
+"side": "left",
+"speaker": "Kaelen Voss",
+"text": "This is it, Commander. The very core of the Umbral Rift—all twelve Meridian ley-lines converge right above that obsidian throne.",
+"title": "Dawnblade Striker"
+}, {
+"portrait": "res://assets/art/portraits/hero_seraphina_lin.png",
+"side": "right",
+"speaker": "Seraphina Lin",
+"text": "Every sky-island, every guild, every Vanguard is channeling their resonance to us. We will not falter!",
+"title": "Tideweaver Oracle"
+}]

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_p86xl"]
+
+[resource]
+script = ExtResource("1_p86xl")
+id = "q_daily_02_trial"
+title = "Meridian Drills"
+description = "Complete 1 Resource or Awakening Trial."
+trigger_type = 1
+reward_gems = 80
+reward_gold = 800
+reward_relic_dust = 8

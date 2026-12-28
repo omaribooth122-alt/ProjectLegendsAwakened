@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_xx3tl"]
+
+[resource]
+script = ExtResource("1_xx3tl")
+id = "rift_stalker"
+display_name = "Rift Stalker"
+title = "Umbral Hound"
+portrait_path = "res://assets/art/enemies/enemy_rift_stalker.png"
+tint_color = Color(0.84, 0.34, 0.72, 1)
+base_hp = 760
+base_atk = 126
+base_def = 56
+base_spd = 108
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_flame_bolt"

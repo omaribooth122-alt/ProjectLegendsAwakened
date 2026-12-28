@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_u681y"]
+
+[resource]
+script = ExtResource("1_u681y")
+id = "dlg_ch5_intro"
+chapter_label = "CHAPTER V — NORTHREACH GLACIER BASTION"
+backdrop_path = "res://assets/art/backgrounds/bg_frost_bastion.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_talen_frostveil.png",
+"side": "left",
+"speaker": "Talen Frostveil",
+"text": "The Northern Watch spires have gone silent. Only one man could hold that frozen causeway against an entire glacier siege...",
+"title": "Glacier Lancer"
+}, {
+"portrait": "res://assets/art/portraits/hero_bram_ironbastion.png",
+"side": "right",
+"speaker": "Bram Ironbastion",
+"text": "Ha! Took you long enough, Talen! My tower shield's cracked in three places, but the Bastion gate still stands!",
+"title": "Aegis Warden"
+}]

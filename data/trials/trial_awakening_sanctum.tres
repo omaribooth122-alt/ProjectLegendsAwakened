@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_g2h4d"]
+
+[resource]
+script = ExtResource("1_g2h4d")
+id = "trial_awakening_sanctum"
+is_trial = true
+chapter = 0
+stage_number = 4
+code = "T-4"
+display_name = "Solar & Pyro Awakening Crucible"
+synopsis = "Awakening Trial: Farm Awakening Orbs, Skill Scrolls, and Solar Awakening Essence."
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+bgm_id = "battle_boss"
+stamina_cost = 13
+recommended_power = 5200
+enemy_level = 10
+difficulty_multiplier = 1.28
+turn_limit_3star = 18
+waves = [["solar_zealot", "pyro_drake"], ["boss_valkor", "pyro_drake"]]
+commander_exp = 65
+hero_exp = 340
+reward_gold = 1250
+first_clear_gems = 160
+drop_exp_tomes = 3
+drop_relic_dust = 10
+drop_skill_scrolls = 6
+drop_awakening_orbs = 3
+drop_essence_element = 0
+drop_essence_count = 5
+drop_rift_tokens = 50
+bonus_relic_pool = PackedStringArray()

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_2150j"]
+
+[resource]
+script = ExtResource("1_2150j")
+id = "dlg_ch18_boss"
+chapter_label = "CHAPTER XVIII CLIMAX — FIRST ECLIPSE HALL"
+backdrop_path = "res://assets/art/backgrounds/bg_celestial_horizon.png"
+lines = [{
+"portrait": "res://assets/art/enemies/boss_umbrathos.png",
+"side": "right",
+"speaker": "Umbrathos",
+"text": "Malakor was a mere flicker of my void. Gaze into the First Mirror and know absolute silence!",
+"title": "Phantom of the First Eclipse"
+}, {
+"portrait": "res://assets/art/portraits/hero_vespera_nyx.png",
+"side": "left",
+"speaker": "Vespera Nyx",
+"text": "I mastered your darkness to protect the light, Umbrathos. Commander—shatter the First Eclipse forever!",
+"title": "Eclipse Weaver"
+}]

@@ -1,0 +1,1200 @@
+﻿{
+    "project":  "PROJECT: LEGENDS AWAKENED",
+    "pipeline_version":  "2.0.0",
+    "generated_utc":  "2026-12-28T06:10:37.3020243Z",
+    "asset_count":  149,
+    "assets":  [
+                   {
+                       "path":  "res://assets/art/app_icons/icon.png",
+                       "ext":  ".png",
+                       "bytes":  619168,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "0571368D3B41A41FE5CA23174DF794D223BBB3556D351563E6E8A185A4302A1D"
+                   },
+                   {
+                       "path":  "res://assets/art/app_icons/android/ic_launcher_192.png",
+                       "ext":  ".png",
+                       "bytes":  94613,
+                       "width":  192,
+                       "height":  192,
+                       "sha256":  "0F036EC9E651226C6D5EDCB275ED1996CD7ACB9E9B6873B117ED01B172FB63AF"
+                   },
+                   {
+                       "path":  "res://assets/art/app_icons/android/ic_launcher_background_432.png",
+                       "ext":  ".png",
+                       "bytes":  25414,
+                       "width":  432,
+                       "height":  432,
+                       "sha256":  "C6FE41B55DFB0989B00C52302F6CB87A2C1790E7FE7B18FCB4587101CCB8C0FE"
+                   },
+                   {
+                       "path":  "res://assets/art/app_icons/android/ic_launcher_foreground_432.png",
+                       "ext":  ".png",
+                       "bytes":  158291,
+                       "width":  432,
+                       "height":  432,
+                       "sha256":  "EE03EBE60E5D9B857256AD4305AEB8947D6C3BC0C3B38D742BFCE7336F535762"
+                   },
+                   {
+                       "path":  "res://assets/art/app_icons/ios/icon_1024.png",
+                       "ext":  ".png",
+                       "bytes":  2085619,
+                       "width":  1024,
+                       "height":  1024,
+                       "sha256":  "8D7B8B132187B9DF37D23008D959C38789928049471AEB9F83E76F7E78DEF7B8"
+                   },
+                   {
+                       "path":  "res://assets/art/app_icons/ios/icon_120.png",
+                       "ext":  ".png",
+                       "bytes":  39490,
+                       "width":  120,
+                       "height":  120,
+                       "sha256":  "5F953679592353E54712451A54FC3A7819C534B5799A3F4B5EB7EC1FD02CCF87"
+                   },
+                   {
+                       "path":  "res://assets/art/app_icons/ios/icon_152.png",
+                       "ext":  ".png",
+                       "bytes":  61203,
+                       "width":  152,
+                       "height":  152,
+                       "sha256":  "77398384B482842C28D6C514D59929BFFD14C431D20B75E89B0A6AEABDB2878C"
+                   },
+                   {
+                       "path":  "res://assets/art/app_icons/ios/icon_167.png",
+                       "ext":  ".png",
+                       "bytes":  72927,
+                       "width":  167,
+                       "height":  167,
+                       "sha256":  "8B8BF1038C7626B68373130A6EBCCCFE17933D87281A5323B5A82DA2CB92F895"
+                   },
+                   {
+                       "path":  "res://assets/art/app_icons/ios/icon_180.png",
+                       "ext":  ".png",
+                       "bytes":  83471,
+                       "width":  180,
+                       "height":  180,
+                       "sha256":  "F6AAD1E401954302272C4DE4096DC48052C06BA12498842487E26B97A6A8C1F5"
+                   },
+                   {
+                       "path":  "res://assets/art/app_icons/ios/icon_76.png",
+                       "ext":  ".png",
+                       "bytes":  17037,
+                       "width":  76,
+                       "height":  76,
+                       "sha256":  "83367CC7BEC9A8D41CD00AD6312BA060254322BDFD1912F2A779E6C425AC8FCC"
+                   },
+                   {
+                       "path":  "res://assets/art/backgrounds/bg_ashen_forge.png",
+                       "ext":  ".png",
+                       "bytes":  3611082,
+                       "width":  1080,
+                       "height":  1920,
+                       "sha256":  "B7FF905336D340007FC50F11AEC8DCDCCC14F557260ADC427BA19A263D38D8C6"
+                   },
+                   {
+                       "path":  "res://assets/art/backgrounds/bg_celestial_horizon.png",
+                       "ext":  ".png",
+                       "bytes":  3851551,
+                       "width":  1080,
+                       "height":  1920,
+                       "sha256":  "47ABED3731C5753E18B7B6AA8B1A9CCBD45FEACA418BAB78782881EA953625BF"
+                   },
+                   {
+                       "path":  "res://assets/art/backgrounds/bg_eternal_meridian.png",
+                       "ext":  ".png",
+                       "bytes":  3289414,
+                       "width":  1080,
+                       "height":  1920,
+                       "sha256":  "7F48758D293F9EC3AB6E77241C26EA4147E40210127C99EEFDF17BCB0CFD5909"
+                   },
+                   {
+                       "path":  "res://assets/art/backgrounds/bg_frost_bastion.png",
+                       "ext":  ".png",
+                       "bytes":  3762891,
+                       "width":  1080,
+                       "height":  1920,
+                       "sha256":  "BD6BB679C3408D2F8C0BB51DD97F16F687AA960D16C7C29892F1880CD7873037"
+                   },
+                   {
+                       "path":  "res://assets/art/backgrounds/bg_sky_citadel.png",
+                       "ext":  ".png",
+                       "bytes":  4932512,
+                       "width":  1080,
+                       "height":  1920,
+                       "sha256":  "5C91EC0C9DE921D5226F6D97AE9CD1EC2AE76891064248C1ED02D2B0EAA61008"
+                   },
+                   {
+                       "path":  "res://assets/art/backgrounds/bg_sunken_vault.png",
+                       "ext":  ".png",
+                       "bytes":  5448183,
+                       "width":  1080,
+                       "height":  1920,
+                       "sha256":  "3E5BD603E0AAF4E604A00DB4B52EC65F85154C24C6BAFC8E8341C789EFE4FBD5"
+                   },
+                   {
+                       "path":  "res://assets/art/backgrounds/bg_umbral_rift.png",
+                       "ext":  ".png",
+                       "bytes":  4905474,
+                       "width":  1080,
+                       "height":  1920,
+                       "sha256":  "245116EACF5BD30532E18B4A5058D4A9657D293E094422D8ED2E560DC11F4986"
+                   },
+                   {
+                       "path":  "res://assets/art/backgrounds/bg_verdant_canopy.png",
+                       "ext":  ".png",
+                       "bytes":  4083854,
+                       "width":  1080,
+                       "height":  1920,
+                       "sha256":  "15252F21BA5F952369E9AEC6F0B613398C625AA7501654CF6E4B15FBC963901B"
+                   },
+                   {
+                       "path":  "res://assets/art/cards/card_bram_ironbastion.png",
+                       "ext":  ".png",
+                       "bytes":  1657860,
+                       "width":  768,
+                       "height":  1080,
+                       "sha256":  "9780CC46CAA4D5256EF6D28FF3A6AE366283D930F170F2EC97F25D95D1420F43"
+                   },
+                   {
+                       "path":  "res://assets/art/cards/card_darius_cinderbrand.png",
+                       "ext":  ".png",
+                       "bytes":  1802224,
+                       "width":  768,
+                       "height":  1080,
+                       "sha256":  "2A8436C1B08005ECDC74C514A3AC545A28D6D85E77D5B68AAAF989A0B53A6C29"
+                   },
+                   {
+                       "path":  "res://assets/art/cards/card_elowen_mossveil.png",
+                       "ext":  ".png",
+                       "bytes":  2167357,
+                       "width":  768,
+                       "height":  1080,
+                       "sha256":  "A8B143153BE70D8DA1D0E8107260D3C619551AD47AED08B568C187F2EA0E4F5C"
+                   },
+                   {
+                       "path":  "res://assets/art/cards/card_kaelen_voss.png",
+                       "ext":  ".png",
+                       "bytes":  1731965,
+                       "width":  768,
+                       "height":  1080,
+                       "sha256":  "493C1A7AF7DE689B27525911CD55E85C3F22146B16F754A9256D08CC7DA038D0"
+                   },
+                   {
+                       "path":  "res://assets/art/cards/card_lyra_sylphwind.png",
+                       "ext":  ".png",
+                       "bytes":  1845227,
+                       "width":  768,
+                       "height":  1080,
+                       "sha256":  "102DE08BCB754A38CA617AB1E8B7F8751B1E731F7F2CD5B3CDBF01AE22A08DF6"
+                   },
+                   {
+                       "path":  "res://assets/art/cards/card_mira_emberheart.png",
+                       "ext":  ".png",
+                       "bytes":  1763657,
+                       "width":  768,
+                       "height":  1080,
+                       "sha256":  "081E4AEE479A19BD9FE3A4A5D91A0D888F1D0BFAE8D9BEDCDDAD7CB3E319B36A"
+                   },
+                   {
+                       "path":  "res://assets/art/cards/card_noxian_drift.png",
+                       "ext":  ".png",
+                       "bytes":  1628565,
+                       "width":  768,
+                       "height":  1080,
+                       "sha256":  "D22F37171835F14C508C13E783CF39BA43C16EFDB7E67DEBB520E662CE02E4B1"
+                   },
+                   {
+                       "path":  "res://assets/art/cards/card_ryohei_kurogane.png",
+                       "ext":  ".png",
+                       "bytes":  1545280,
+                       "width":  768,
+                       "height":  1080,
+                       "sha256":  "62825F8563235855DEFF036FF0B2761F6612BDF7A7FFBD17EB6ECF92CDC921DE"
+                   },
+                   {
+                       "path":  "res://assets/art/cards/card_seraphina_lin.png",
+                       "ext":  ".png",
+                       "bytes":  1903018,
+                       "width":  768,
+                       "height":  1080,
+                       "sha256":  "0D2DAA549A6411862A88DF5CABAEE30BBAA1DD8A0CB2B5C8A19B67DFC54D294E"
+                   },
+                   {
+                       "path":  "res://assets/art/cards/card_soraia_windcrest.png",
+                       "ext":  ".png",
+                       "bytes":  2046766,
+                       "width":  768,
+                       "height":  1080,
+                       "sha256":  "F3D8BBBC7BA64839E2E5519675F2060A39A35B4AF0D098C8980A221915A53420"
+                   },
+                   {
+                       "path":  "res://assets/art/cards/card_talen_frostveil.png",
+                       "ext":  ".png",
+                       "bytes":  1702304,
+                       "width":  768,
+                       "height":  1080,
+                       "sha256":  "732FE4BABF01E4A91EDEB0CE7D383341BC444CCC68BF6D8E9D249FFE6EA63C42"
+                   },
+                   {
+                       "path":  "res://assets/art/cards/card_vespera_nyx.png",
+                       "ext":  ".png",
+                       "bytes":  1643108,
+                       "width":  768,
+                       "height":  1080,
+                       "sha256":  "292D6DA6841F4F0B37A9ACB604A58E374F11801DD803959DCB67E0B015409C7F"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_aethelon.png",
+                       "ext":  ".png",
+                       "bytes":  59096,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "5C6D7500ACB321DA1E8C635FC9A177DCD97F75B32501370A82E7AD233EBE6360"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_aurelion.png",
+                       "ext":  ".png",
+                       "bytes":  58561,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "EA1FE013EB44294B456FEA448E7A1D856DC201DA7DF552FB041CF7560F5C2A32"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_borealis.png",
+                       "ext":  ".png",
+                       "bytes":  773386,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "831E79C9711AD1CAE689E8BDFB6BC48AA0848D21773F29100DB864F1DD744A7A"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_chronovar.png",
+                       "ext":  ".png",
+                       "bytes":  60855,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "D935E1F21E6A177E9899F9400E3AC0C36EE6AF1BF35AEA0815C14E82C7092221"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_ignivar.png",
+                       "ext":  ".png",
+                       "bytes":  704327,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "917B057E3ED825495C9644A408CD6673F72D6068AEAFBDD256A1F3B41A26558B"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_kagutsuchi.png",
+                       "ext":  ".png",
+                       "bytes":  57958,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "7CCB708157FF8A92F97DE9CCF1A1FDF85DCCEA1001ADE438E18EE3454E845455"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_leviathor.png",
+                       "ext":  ".png",
+                       "bytes":  61649,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "E5C2BF0AAB38E6B2B801F7B4DCAEB03265B813141AEC2B932C149D90F42832CF"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_malakor.png",
+                       "ext":  ".png",
+                       "bytes":  712617,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "AF31F46C78EA017C5432D80146D754D2CAC8227E653B736C6DE2117A9C422326"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_malakor_ascended.png",
+                       "ext":  ".png",
+                       "bytes":  59256,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "05206425F6D88918B55E14719A95A33F90B5D8E8D51493614DFDF04EFF105471"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_nereia.png",
+                       "ext":  ".png",
+                       "bytes":  670668,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "91FA775415ACCE65BCAB6B20C54DB01C9653FF2A7E61223D01E5DA40CD737574"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_nyxaria.png",
+                       "ext":  ".png",
+                       "bytes":  57935,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "D963ADE1AAD9B55CF6F11846E139298F6A6BEC1FF8CE44833AFCA9FE2A0CB5BA"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_pyraxion.png",
+                       "ext":  ".png",
+                       "bytes":  60694,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "02D7F4AB6C2F0A327329AFEE39BC86BEB200AEF979C7C92C24B8A027E6DA8D8A"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_seraphiel.png",
+                       "ext":  ".png",
+                       "bytes":  60819,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "790FEE5D66FA4768890D70613E4D5D61C80E584AB287EE4EA19BA00712C6F3DA"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_solon.png",
+                       "ext":  ".png",
+                       "bytes":  59456,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "EF4D092BCA50CAF80D0A33745E3C256DCDA7C62121EEDC41E53A79740889D59B"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_sylvara.png",
+                       "ext":  ".png",
+                       "bytes":  59121,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "E3C97EF6F931133042DC44A5D2BD4A52FF53904FB75655C87F565AD8FDDEEA61"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_thalassia.png",
+                       "ext":  ".png",
+                       "bytes":  64115,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "45A9C23C3E6792289A054EAE247FEB4E94A62FA57406B7888DBB4DF48C3951D0"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_umbrathos.png",
+                       "ext":  ".png",
+                       "bytes":  58826,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "0887796BC2300193C7DBE6794EF1A5BDB1722DDAFF888BCE9008C80186D1B28A"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_valkor.png",
+                       "ext":  ".png",
+                       "bytes":  749680,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "DB2AFD1F2AA24FDAB07EF991A32056CCBE2580AC93E96D25B571258309B8664C"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_vyridian.png",
+                       "ext":  ".png",
+                       "bytes":  63476,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "C31A3C1BF9D4BAA6B101A26BD2E12CD6F3A950B5034271958C116DF1C1C02E5F"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/boss_zephyrus.png",
+                       "ext":  ".png",
+                       "bytes":  59247,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "7F6AC87595CFC8FE4FDB80E7A9D424881C3426ECECB0A48EBFF0BB009A41E02F"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/enemy_astral_behemoth.png",
+                       "ext":  ".png",
+                       "bytes":  34245,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "9A23FADDD02C620644D546F5EEE008C930C3A86B5990AAE29155CFED7F3EC5DE"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/enemy_bramble_shade.png",
+                       "ext":  ".png",
+                       "bytes":  28857,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "ED31F398C22A98AA63238AB618420C67DBFE9B0084B0BFB3DA9104A86F6AE9E2"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/enemy_cinder_automaton.png",
+                       "ext":  ".png",
+                       "bytes":  33252,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "E38B0BA0B8FE3B9D4DF3B23F725943D81D57F801BC2613B60F6868E081377E85"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/enemy_frost_sentinel.png",
+                       "ext":  ".png",
+                       "bytes":  35563,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "E3A4FBE4F87D8172D55CA74EEBAAC8979C5DC2533447803C4591A84E4A2A311F"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/enemy_hollow_wisp.png",
+                       "ext":  ".png",
+                       "bytes":  35022,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "5BBEE1F073BE17F70BB98715D1FBE4C0342C3A77F137C996B859EB5A1CCC3408"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/enemy_obsidian_knight.png",
+                       "ext":  ".png",
+                       "bytes":  33231,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "CBD2EC47E17AC5F71087D05129AD15224F44AB395EFC0B3FB1AD81AFA1809D87"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/enemy_pyro_drake.png",
+                       "ext":  ".png",
+                       "bytes":  28764,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "DCBB9C377A305DF3A6FAE9C3CF4EAAC45163FB5AC2AC22DDBBC8C1D393686630"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/enemy_rift_stalker.png",
+                       "ext":  ".png",
+                       "bytes":  29230,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "F43413AD3B9E35806773585195073E42F81E63E24E7CB6791EEF0B43D3E87C5C"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/enemy_solar_zealot.png",
+                       "ext":  ".png",
+                       "bytes":  35666,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "630EC25BA4373502B39966A44AA26A429F85DFD98E5AF3F4919526AB0EBD2CBA"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/enemy_storm_harpy.png",
+                       "ext":  ".png",
+                       "bytes":  29786,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "79E6FC71C7D87005D1A83CF57EB68A5C7A0E5287724C0D180A65235A5F2143DA"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/enemy_tidebound_golem.png",
+                       "ext":  ".png",
+                       "bytes":  34594,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "A1CAC7845720EB7589DE3AF7CDEBD0528971C61A068216D34DACC26D464A0859"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/enemy_umbral_acolyte.png",
+                       "ext":  ".png",
+                       "bytes":  35258,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "B2E608CA1C9B28BBE36BB42B082B865FB40ECADBDA44AF48076A65C6C41B6219"
+                   },
+                   {
+                       "path":  "res://assets/art/enemies/enemy_void_reaper.png",
+                       "ext":  ".png",
+                       "bytes":  29662,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "9C7F96E3BCEA1045D094DE91FD72908A540B8FC03FB82860DE30DC6877026205"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/currencies/cur_astral_crown.png",
+                       "ext":  ".png",
+                       "bytes":  3698,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "20FBAA9FD00966F506A5C2FA56383775A46039BFCDC39C135D57C5D2AEDC979E"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/currencies/cur_dust.png",
+                       "ext":  ".png",
+                       "bytes":  3730,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "1613ACE3E677E7E1CCA726C9660BC07DD1062D89ABFC6F08DB79C9D61CD9A8D3"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/currencies/cur_echo.png",
+                       "ext":  ".png",
+                       "bytes":  3531,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "C96F3C66F856523B5EE8487D2F24880022181AC6E3DC6553F122542B63FB1768"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/currencies/cur_essence_azure.png",
+                       "ext":  ".png",
+                       "bytes":  3400,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "517BB45B751DDEAE86313A238502ADBCEECED7ECB78C82A1E4BB40BB637FDAAC"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/currencies/cur_essence_pyro.png",
+                       "ext":  ".png",
+                       "bytes":  3525,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "38DA4F8EE64C00498406D55EC7911BB4E9A6F9BC530B337C80CF16FC34CD3B71"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/currencies/cur_essence_solar.png",
+                       "ext":  ".png",
+                       "bytes":  3503,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "6A571B744892900DB570B20032B258D4725052F0EED9AA7AC22BBBCA38F39E04"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/currencies/cur_essence_umbra.png",
+                       "ext":  ".png",
+                       "bytes":  3425,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "4A5476256FC94F9B9D7ED303D3807117DBF947B1468A7C18E296369FFD9B9515"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/currencies/cur_essence_verdant.png",
+                       "ext":  ".png",
+                       "bytes":  3492,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "FD645830524C07B3C6241E8B88B60C9040425F1F2871183214DB9D0AA4D61868"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/currencies/cur_gems.png",
+                       "ext":  ".png",
+                       "bytes":  3364,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "C1110CDCC6A9E6430D60F586E0EEE9F73F6C890A5362D2DCC39D8CCEA1EBD7BB"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/currencies/cur_gold.png",
+                       "ext":  ".png",
+                       "bytes":  3856,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "E4A0EFF29E9307620E21D727CA92ADCA151515D5A66AC09AD99C494A6B6C6F5A"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/currencies/cur_meridian_core.png",
+                       "ext":  ".png",
+                       "bytes":  3672,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "B93C731E54EC8432C9EC9B3EF7F4E55A3D9BCD1FAE41692EF8D17F3A9913C167"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/currencies/cur_mythic_fragment.png",
+                       "ext":  ".png",
+                       "bytes":  3510,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "6655D0A8DEB755E8FA52D7A87CBEC988FBC9C68A19DB766D83FB8AC9E6B5EFDD"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/currencies/cur_orb.png",
+                       "ext":  ".png",
+                       "bytes":  3874,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "27E0CE3B8DA9491D6DEFB78BE1289754475729C3A860CF7CD6FFC8F817A91E61"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/currencies/cur_rift.png",
+                       "ext":  ".png",
+                       "bytes":  3394,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "1520FE0AA3D02E4C46FC9E83105FE05DE8B3C420421248E308EFE077515EB7C3"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/currencies/cur_scroll.png",
+                       "ext":  ".png",
+                       "bytes":  1996,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "F32324E9EAC8E6ABCF27EFB12BC89D36A44AFF817CBA0B2A2A4806707C9D7556"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/currencies/cur_stamina.png",
+                       "ext":  ".png",
+                       "bytes":  3058,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "067039BE07FEB7E6602CC2511CE4D3E4E9A4148044A493C0D036943F8AA81A34"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/currencies/cur_ticket.png",
+                       "ext":  ".png",
+                       "bytes":  1979,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "C12B6C13F9F9F09FE534CF2F06006967F18D13DC75B2DBEC3D58697FBC57792A"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/currencies/cur_tome.png",
+                       "ext":  ".png",
+                       "bytes":  2000,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "C80BB6734CE6EECAB570C7284D3587E68260F034E9492A62CFB1918BAE2AE0DE"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/elements/el_azure.png",
+                       "ext":  ".png",
+                       "bytes":  3558,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "F54739B7FFBE1629AAF03914365A247B061A6AC1B30C870CE4BA1F1916F83D71"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/elements/el_pyro.png",
+                       "ext":  ".png",
+                       "bytes":  3822,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "F4B066EE67D6F84D7935284E5B7D7E77367713AFC93F7AEA691681C93F039D35"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/elements/el_solar.png",
+                       "ext":  ".png",
+                       "bytes":  3916,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "BCC847571D3C8C7F63B90D251EB9D8EE81D9E147205E6CF4D5F7929813039849"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/elements/el_umbra.png",
+                       "ext":  ".png",
+                       "bytes":  4159,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "15A8F078146CDD5A6BB319E85C95E8AC7017E86017299B1C62B26BCCE7627FA4"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/elements/el_verdant.png",
+                       "ext":  ".png",
+                       "bytes":  3661,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "C35E85AEB02FD5CF48D492B60C131BC8B9F74B96AD7C6FD62836C9AB552D33F1"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/relics/relic_armor_common.png",
+                       "ext":  ".png",
+                       "bytes":  7927,
+                       "width":  192,
+                       "height":  192,
+                       "sha256":  "ABDEA3A5D0B1B032C676722E27B66763B68AFBF6FC53E9EC6B40F5560A7D29AD"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/relics/relic_armor_epic.png",
+                       "ext":  ".png",
+                       "bytes":  7907,
+                       "width":  192,
+                       "height":  192,
+                       "sha256":  "5FA784824CCC2DD418D74DD98907CD01638EF73878D87F07328C7F402AB42763"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/relics/relic_armor_legendary.png",
+                       "ext":  ".png",
+                       "bytes":  8043,
+                       "width":  192,
+                       "height":  192,
+                       "sha256":  "9CA219639DA6EEE8F72F66E12459CAEA7020203D88B11AEA8031C51DDFADAFF3"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/relics/relic_armor_mythic.png",
+                       "ext":  ".png",
+                       "bytes":  7864,
+                       "width":  192,
+                       "height":  192,
+                       "sha256":  "4BA0005B85226BB83E8AE5866B73FADD3864E73A7ACA5A958A214BB95B4899A5"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/relics/relic_armor_rare.png",
+                       "ext":  ".png",
+                       "bytes":  7994,
+                       "width":  192,
+                       "height":  192,
+                       "sha256":  "945A9C9319308786B3B2EA7305A153BEAB30271381B3EE4377251EAC2D66856D"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/relics/relic_charm_common.png",
+                       "ext":  ".png",
+                       "bytes":  8286,
+                       "width":  192,
+                       "height":  192,
+                       "sha256":  "7045A58B243952D644BE0A0EA4AEBE9D9374502E90E399A719C318B57137C3B5"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/relics/relic_charm_epic.png",
+                       "ext":  ".png",
+                       "bytes":  8322,
+                       "width":  192,
+                       "height":  192,
+                       "sha256":  "18906C28B02FAB00087186230160C82CFF472EB19255203842E189F0DE189EB5"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/relics/relic_charm_legendary.png",
+                       "ext":  ".png",
+                       "bytes":  8601,
+                       "width":  192,
+                       "height":  192,
+                       "sha256":  "1B9681901EDD5844B754E173F8385912D58B14A63A8492D52ED386BBBC87EBDD"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/relics/relic_charm_mythic.png",
+                       "ext":  ".png",
+                       "bytes":  8299,
+                       "width":  192,
+                       "height":  192,
+                       "sha256":  "D2F9D2FFB3A0A7DC025A2AE4974A3A33D44328FF98EAF5572F412F5AA1F454C2"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/relics/relic_charm_rare.png",
+                       "ext":  ".png",
+                       "bytes":  8458,
+                       "width":  192,
+                       "height":  192,
+                       "sha256":  "D680591BF092214F734045F7E5885F202BC146C852D21BFEC866DA1BC02F24F8"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/relics/relic_weapon_common.png",
+                       "ext":  ".png",
+                       "bytes":  6988,
+                       "width":  192,
+                       "height":  192,
+                       "sha256":  "AB3531B179DA9620535022722AB27E43754525A75434BA43718AB497E333630C"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/relics/relic_weapon_epic.png",
+                       "ext":  ".png",
+                       "bytes":  7239,
+                       "width":  192,
+                       "height":  192,
+                       "sha256":  "D6F8A38412057E38A058F27AF0E769B029EC20E082F903F19E6C5384B73C6055"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/relics/relic_weapon_legendary.png",
+                       "ext":  ".png",
+                       "bytes":  7398,
+                       "width":  192,
+                       "height":  192,
+                       "sha256":  "3C232E797B9BED1C8CC9461DEFACD94F07EB20564272E578DB63DEE38F78AB28"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/relics/relic_weapon_mythic.png",
+                       "ext":  ".png",
+                       "bytes":  7125,
+                       "width":  192,
+                       "height":  192,
+                       "sha256":  "9ECCD68CE94255F8920773D167F2B6D065D373579362E2DEDFD0262FF78216C0"
+                   },
+                   {
+                       "path":  "res://assets/art/icons/relics/relic_weapon_rare.png",
+                       "ext":  ".png",
+                       "bytes":  7287,
+                       "width":  192,
+                       "height":  192,
+                       "sha256":  "B0410D0F0D7D1B2DF950C6426ECD7E6BFF1BC69FC22636773419AD64B8C6E5AA"
+                   },
+                   {
+                       "path":  "res://assets/art/orbs/orb_aether.png",
+                       "ext":  ".png",
+                       "bytes":  12006,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "DA3B2CB068ABDB83A2B30230EBBB0A8917A40F8ED648DD45072C60CA8F7E284D"
+                   },
+                   {
+                       "path":  "res://assets/art/orbs/orb_azure.png",
+                       "ext":  ".png",
+                       "bytes":  12152,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "F6F5FDFECF2D1ABC28EBF323E26ACEBF9BBC3FF59FE9653A9E09E182CA962B3F"
+                   },
+                   {
+                       "path":  "res://assets/art/orbs/orb_hazard_rift.png",
+                       "ext":  ".png",
+                       "bytes":  2373,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "D9E9540C494FE49E63CEADF9DE4D2A6124F6ACBCAE32539BA232067B2DDB136B"
+                   },
+                   {
+                       "path":  "res://assets/art/orbs/orb_pyro.png",
+                       "ext":  ".png",
+                       "bytes":  11620,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "419927A722FCF50639A8082FC5A734D2E67389AFF7D2CFE61F127F7D5F7807DB"
+                   },
+                   {
+                       "path":  "res://assets/art/orbs/orb_solar.png",
+                       "ext":  ".png",
+                       "bytes":  12710,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "A3C9DA5CA699D5D984952F5B5EE1D2D94496335E088EBF29938EF8DF9CE2F7C6"
+                   },
+                   {
+                       "path":  "res://assets/art/orbs/orb_special_col.png",
+                       "ext":  ".png",
+                       "bytes":  3069,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "2D425DC1F97739D36067BF08353C5C5BF958044403888158859FD598FD90435E"
+                   },
+                   {
+                       "path":  "res://assets/art/orbs/orb_special_nova.png",
+                       "ext":  ".png",
+                       "bytes":  3720,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "2DE05271E251332693A6488CAB9E29D629A093C98079CD6B2DF2AA78596DFA71"
+                   },
+                   {
+                       "path":  "res://assets/art/orbs/orb_special_prism.png",
+                       "ext":  ".png",
+                       "bytes":  5457,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "A0DD6FDFDF8D6F06DB831E27958E0AF40CD93D8D61532F2F9660E05F6D5C0965"
+                   },
+                   {
+                       "path":  "res://assets/art/orbs/orb_special_row.png",
+                       "ext":  ".png",
+                       "bytes":  3035,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "E2660C2D8788C191359DA095881BCCAE783FB341015EB948225CAE71AE4B3DA6"
+                   },
+                   {
+                       "path":  "res://assets/art/orbs/orb_umbra.png",
+                       "ext":  ".png",
+                       "bytes":  11428,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "E5627593C418938CC72AD8C8EFCE3399084D9E31C6AB7E5739C606F0B8E54F8F"
+                   },
+                   {
+                       "path":  "res://assets/art/orbs/orb_verdant.png",
+                       "ext":  ".png",
+                       "bytes":  12141,
+                       "width":  128,
+                       "height":  128,
+                       "sha256":  "1310567F1EB7DBBE12E4CAFA5FA27F60DB390C8D517FD895E4CCD98EADEA6C8C"
+                   },
+                   {
+                       "path":  "res://assets/art/portraits/hero_bram_ironbastion.png",
+                       "ext":  ".png",
+                       "bytes":  629394,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "FE1090AB2368E14071B56CB600C4ED8D7C33FB5CB501B67F396712DBD778458A"
+                   },
+                   {
+                       "path":  "res://assets/art/portraits/hero_darius_cinderbrand.png",
+                       "ext":  ".png",
+                       "bytes":  686443,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "A19CBD64C5AB80A2A756A8D9EE1769B50CD699A807122C15CC5E2DAE85BF91A7"
+                   },
+                   {
+                       "path":  "res://assets/art/portraits/hero_elowen_mossveil.png",
+                       "ext":  ".png",
+                       "bytes":  801958,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "04787871512695B8D0403BFA92A84394180FB17879476756CB73375A59C8A9B5"
+                   },
+                   {
+                       "path":  "res://assets/art/portraits/hero_kaelen_voss.png",
+                       "ext":  ".png",
+                       "bytes":  646868,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "27A726D0B6809044E5CD4E0F457D2D41CCDD871A7C59A596335634D263E66871"
+                   },
+                   {
+                       "path":  "res://assets/art/portraits/hero_lyra_sylphwind.png",
+                       "ext":  ".png",
+                       "bytes":  691168,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "B4224B60A1D575204CD16668EBA26DC06D407314E71992CAEA4DF5297AC4DD86"
+                   },
+                   {
+                       "path":  "res://assets/art/portraits/hero_mira_emberheart.png",
+                       "ext":  ".png",
+                       "bytes":  634391,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "285F821D3B4DB9F505FA9128E4C9DC1179638DFE13E38326585522CA9C50BE8C"
+                   },
+                   {
+                       "path":  "res://assets/art/portraits/hero_noxian_drift.png",
+                       "ext":  ".png",
+                       "bytes":  642470,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "FD19F06C21ACC650B25680F992C8FF0223020C786131467BF43B59DD5F24E3B7"
+                   },
+                   {
+                       "path":  "res://assets/art/portraits/hero_ryohei_kurogane.png",
+                       "ext":  ".png",
+                       "bytes":  587866,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "57610A13C7A9464AC5A24E62EBF65A2D501DBBAC43C9342B69894918FF4740EF"
+                   },
+                   {
+                       "path":  "res://assets/art/portraits/hero_seraphina_lin.png",
+                       "ext":  ".png",
+                       "bytes":  657842,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "14B6E4B3914792358DB5E9295C989E326C39782DA511ADED713FE6B6DFDAA10D"
+                   },
+                   {
+                       "path":  "res://assets/art/portraits/hero_soraia_windcrest.png",
+                       "ext":  ".png",
+                       "bytes":  765876,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "B4A211AAEB54EE82170CA672064B769FA2D02E7702583CB481C079ECE00E9803"
+                   },
+                   {
+                       "path":  "res://assets/art/portraits/hero_talen_frostveil.png",
+                       "ext":  ".png",
+                       "bytes":  650669,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "B977778419F8FEE9F1BA5E528BA1DDD305E4027C4E85633C6CAA035C3EB03F31"
+                   },
+                   {
+                       "path":  "res://assets/art/portraits/hero_vespera_nyx.png",
+                       "ext":  ".png",
+                       "bytes":  628535,
+                       "width":  512,
+                       "height":  512,
+                       "sha256":  "60D613B53DFA5635B92A5AD88FE3EB382F00F02EB69FB0D4F64E83D36F934EF2"
+                   },
+                   {
+                       "path":  "res://assets/audio/bgm/bgm_battle_vanguard.wav",
+                       "ext":  ".wav",
+                       "bytes":  1058444,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "7AA7BBF3EB63CA1837A06943CF30771F3EB278CA635BD4E6523E9C057952C359"
+                   },
+                   {
+                       "path":  "res://assets/audio/bgm/bgm_boss_eclipse.wav",
+                       "ext":  ".wav",
+                       "bytes":  1058444,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "4938DBEB99D924EF8553729EA404F9A499557B09422896FB20B424F1E82FAF5C"
+                   },
+                   {
+                       "path":  "res://assets/audio/bgm/bgm_hub_meridian.wav",
+                       "ext":  ".wav",
+                       "bytes":  1411244,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "E6C2E10E29D3621A3AF9A903E8329F055BC4B2FD590FAABE42215362D50D26D8"
+                   },
+                   {
+                       "path":  "res://assets/audio/sfx/sfx_crit.wav",
+                       "ext":  ".wav",
+                       "bytes":  30032,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "4E599D7DDE4B28626A8ED2FAC34FCA68A78D5CCC3B4E64387296CB47C2F0F895"
+                   },
+                   {
+                       "path":  "res://assets/audio/sfx/sfx_defeat.wav",
+                       "ext":  ".wav",
+                       "bytes":  83834,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "90FE3D877710FEAC96770248BCBE0A78A0D139FDDA8CBEA5DCFC0014582E4379"
+                   },
+                   {
+                       "path":  "res://assets/audio/sfx/sfx_heal.wav",
+                       "ext":  ".wav",
+                       "bytes":  48554,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "7F605956ECE02064A0CF2341E44D3AE641BD939BDDBD05C59C8773738873F822"
+                   },
+                   {
+                       "path":  "res://assets/audio/sfx/sfx_level_up.wav",
+                       "ext":  ".wav",
+                       "bytes":  54728,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "B4D76C91962DB616CD16FEC9AFAE71F81C1E411AB5170BC5F8E51974AAEE88C7"
+                   },
+                   {
+                       "path":  "res://assets/audio/sfx/sfx_magic.wav",
+                       "ext":  ".wav",
+                       "bytes":  37088,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "2018ADEBE496BBBAA4FBE4CABEA14E76B364C1B34B310BB13A6472AE7E5D3938"
+                   },
+                   {
+                       "path":  "res://assets/audio/sfx/sfx_slash.wav",
+                       "ext":  ".wav",
+                       "bytes":  19448,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "A603606F5D78F5150767340CE7E1C528E6BC354E3E3AF7AF929ACE317A5DF262"
+                   },
+                   {
+                       "path":  "res://assets/audio/sfx/sfx_summon_ssr.wav",
+                       "ext":  ".wav",
+                       "bytes":  101472,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "F23842F8BF4D59DBFF01B75785FA09208D6362A353F051ACE954ABCD9F19168C"
+                   },
+                   {
+                       "path":  "res://assets/audio/sfx/sfx_ui_back.wav",
+                       "ext":  ".wav",
+                       "bytes":  9746,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "B188E1A7DC725881BE057575630E39484A5F9CC31B3C82E44C4618E1F87846C3"
+                   },
+                   {
+                       "path":  "res://assets/audio/sfx/sfx_ui_confirm.wav",
+                       "ext":  ".wav",
+                       "bytes":  21212,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "A8E4482AAB01B22D49E81D9B431B5DE5C3FDD23F050C3A8DF4AAF8E7948E5ED6"
+                   },
+                   {
+                       "path":  "res://assets/audio/sfx/sfx_ui_error.wav",
+                       "ext":  ".wav",
+                       "bytes":  15920,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "D6888340201BFAF424B13FEF17D0E0BE8E55B2E21C2933B36793484D0E4837BB"
+                   },
+                   {
+                       "path":  "res://assets/audio/sfx/sfx_ui_tap.wav",
+                       "ext":  ".wav",
+                       "bytes":  7100,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "6714670EF41BA03E1B16D7854DD9BF47C322593F5DF561CDBEA9F38B9268F934"
+                   },
+                   {
+                       "path":  "res://assets/audio/sfx/sfx_ultimate.wav",
+                       "ext":  ".wav",
+                       "bytes":  75014,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "3E3791F78F1394EFBD30BEC237CC4DA28A62C5FE515BD64FD9982825A850EA46"
+                   },
+                   {
+                       "path":  "res://assets/audio/sfx/sfx_victory.wav",
+                       "ext":  ".wav",
+                       "bytes":  110294,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "404196A3B584DEE71527ACDDEB3EE1E89B162815B103603CD0FAB8B96DF19C9E"
+                   },
+                   {
+                       "path":  "res://assets/shaders/colorblind_filter.gdshader",
+                       "ext":  ".gdshader",
+                       "bytes":  2602,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "73C4011CA4A88840C728FB3BEFBF009F19A6988B59875B6BE263535E4CBBDD87"
+                   },
+                   {
+                       "path":  "res://assets/shaders/cosmic_aura.gdshader",
+                       "ext":  ".gdshader",
+                       "bytes":  1444,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "5687253ED38DD166B3DFC52AABD2703170F0B2FB232D4135245E0C271A716BAF"
+                   },
+                   {
+                       "path":  "res://assets/shaders/energy_vortex_3d.gdshader",
+                       "ext":  ".gdshader",
+                       "bytes":  1443,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "CE91B98359C222394B8F3284DA54D24E01000DDC7B3880C20B0C444F0B608F11"
+                   },
+                   {
+                       "path":  "res://assets/shaders/hit_flash.gdshader",
+                       "ext":  ".gdshader",
+                       "bytes":  808,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "E3BA082D9158F1A8263631C53AD326663873F86D34D36DE762F0FB62858BE6DD"
+                   },
+                   {
+                       "path":  "res://assets/shaders/holo_sheen.gdshader",
+                       "ext":  ".gdshader",
+                       "bytes":  600,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "7995EDC028F2451EF3C5EA3AC25305DC5E2A159AA4EB7B63F1861936184A2504"
+                   },
+                   {
+                       "path":  "res://assets/shaders/layered_backdrop_2d.gdshader",
+                       "ext":  ".gdshader",
+                       "bytes":  1390,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "BA274C055492C346C38E5811AC7865201A9494ED90FB0ECAEFBF472DF7A4DE65"
+                   },
+                   {
+                       "path":  "res://assets/shaders/lightning_bolt_3d.gdshader",
+                       "ext":  ".gdshader",
+                       "bytes":  1462,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "86F3BA6BD315F874CEF2B18790267817BEC16F3BC9C2A24A1DB25664DBDC6EE7"
+                   },
+                   {
+                       "path":  "res://assets/shaders/shockwave_2d.gdshader",
+                       "ext":  ".gdshader",
+                       "bytes":  1937,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "92209D6501929E38383FAC21BE81DD69859B502B67F9964691C0FF82E33F9E0B"
+                   },
+                   {
+                       "path":  "res://assets/themes/legends_theme.tres",
+                       "ext":  ".tres",
+                       "bytes":  7683,
+                       "width":  0,
+                       "height":  0,
+                       "sha256":  "F584D25F527ACDF2BFB4C8C2724819C61ABAB3136367EDFB23FF017F4EF4D9DD"
+                   }
+               ]
+}

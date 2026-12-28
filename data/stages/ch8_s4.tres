@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_h6j02"]
+
+[resource]
+script = ExtResource("1_h6j02")
+id = "ch8_s4"
+chapter = 8
+stage_number = 4
+code = "8-4"
+display_name = "Dome of Broken Stars"
+synopsis = "BOSS: Defeat Nyxaria, Eclipse Weaver Prime, and unlock Ryohei Kurogane (SSR)!"
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+bgm_id = "battle_boss"
+stamina_cost = 15
+recommended_power = 14750
+enemy_level = 26
+difficulty_multiplier = 1.98
+turn_limit_3star = 22
+prerequisite_stage_id = "ch8_s3"
+pre_dialogue_id = "dlg_ch8_boss"
+post_dialogue_id = "dlg_ch8_outro"
+waves = [["void_reaper", "umbral_acolyte"], ["boss_nyxaria", "void_reaper"]]
+commander_exp = 220
+hero_exp = 1180
+reward_gold = 3950
+first_clear_gems = 520
+drop_exp_tomes = 12
+drop_relic_dust = 34
+drop_skill_scrolls = 6
+drop_awakening_orbs = 4
+drop_essence_element = 1
+drop_essence_count = 6
+drop_meridian_cores = 1
+drop_rift_tokens = 110
+first_clear_tickets = 3
+first_clear_hero_id = "ryohei_kurogane"
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

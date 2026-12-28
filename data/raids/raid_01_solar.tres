@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_4hqab"]
+
+[resource]
+script = ExtResource("1_4hqab")
+id = "raid_01_solar"
+is_raid = true
+mutator_id = "solar_surge"
+chapter = 0
+code = "RAID-I"
+display_name = "Sunforge Archon Raid: Aurelion"
+synopsis = "10-Turn Score-Attack Raid: Unleash Solar Flare cascades against an amplified Aurelion to climb C → SSS damage tiers!"
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+bgm_id = "battle_boss"
+stamina_cost = 14
+recommended_power = 12000
+enemy_level = 28
+difficulty_multiplier = 12.5
+waves = [["boss_aurelion"]]
+commander_exp = 160
+hero_exp = 850
+reward_gold = 3200
+drop_relic_dust = 25
+drop_essence_element = 0
+drop_essence_count = 6
+drop_astral_crowns = 1
+drop_mythic_fragments = 4
+drop_rift_tokens = 90
+bonus_relic_pool = PackedStringArray()

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_fyjfa"]
+
+[resource]
+script = ExtResource("1_fyjfa")
+id = "q_mile_05_forge"
+category = "milestone"
+title = "Master Artificer"
+description = "Enhance Astral Relics 5 times."
+trigger_type = 5
+target_count = 5
+reward_gems = 200
+reward_gold = 1500
+reward_relic_dust = 20

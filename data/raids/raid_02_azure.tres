@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_b2qoe"]
+
+[resource]
+script = ExtResource("1_b2qoe")
+id = "raid_02_azure"
+is_raid = true
+mutator_id = "fast_cd"
+chapter = 0
+stage_number = 2
+code = "RAID-II"
+display_name = "Maelstrom Sovereign Raid: Leviathor"
+synopsis = "10-Turn Score-Attack Raid: Chrono Surge accelerates Awakening Energy (+15%) for nonstop Ultimates against Leviathor!"
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+bgm_id = "battle_boss"
+stamina_cost = 14
+recommended_power = 14500
+enemy_level = 30
+difficulty_multiplier = 13.5
+waves = [["boss_leviathor"]]
+commander_exp = 180
+hero_exp = 950
+reward_gold = 3600
+drop_relic_dust = 28
+drop_essence_element = 4
+drop_essence_count = 6
+drop_astral_crowns = 1
+drop_mythic_fragments = 5
+drop_rift_tokens = 105
+bonus_relic_pool = PackedStringArray()

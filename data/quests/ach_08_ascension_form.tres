@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_4il5p"]
+
+[resource]
+script = ExtResource("1_4il5p")
+id = "ach_08_ascension_form"
+category = "achievement"
+title = "Meridian Ascendant"
+description = "Trigger Meridian Ascension Transformation 3 times in battle."
+trigger_type = 13
+target_count = 3
+achievement_tier = "bronze"
+achievement_points = 20
+reward_gems = 200
+reward_gold = 1500
+reward_awakening_orbs = 2

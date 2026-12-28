@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_mvfxx"]
+
+[resource]
+script = ExtResource("1_mvfxx")
+id = "boss_nyxaria_ult"
+display_name = "Astrolabe Singularity"
+description = "Collapses starlight across all Vanguards, siphoning vitality."
+kind = 2
+element = 1
+target_scope = 1
+power_multiplier = 1.74
+energy_cost = 100
+energy_gain = 0
+life_steal_ratio = 0.25
+status_effect = 10
+status_chance = 0.9
+status_potency = 0.26
+vfx_color = Color(0.78, 0.34, 1, 1)
+cut_in_quote = "Every constellation ends inside my eclipse!"

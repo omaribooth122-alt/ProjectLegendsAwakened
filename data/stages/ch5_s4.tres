@@ -1,0 +1,38 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_i50yh"]
+
+[resource]
+script = ExtResource("1_i50yh")
+id = "ch5_s4"
+chapter = 5
+stage_number = 4
+code = "5-4"
+display_name = "Aurora Citadel Peak"
+synopsis = "BOSS: Vanquish Borealis, Permafrost Drake, and unlock Bram Ironbastion (SR)!"
+backdrop_path = "res://assets/art/backgrounds/bg_frost_bastion.png"
+bgm_id = "battle_boss"
+stamina_cost = 13
+recommended_power = 9600
+enemy_level = 19
+difficulty_multiplier = 1.56
+turn_limit_3star = 21
+prerequisite_stage_id = "ch5_s3"
+pre_dialogue_id = "dlg_ch5_boss"
+post_dialogue_id = "dlg_ch5_outro"
+waves = [["frost_sentinel", "tidebound_golem"], ["boss_borealis", "frost_sentinel"]]
+commander_exp = 150
+hero_exp = 780
+reward_gold = 2650
+first_clear_gems = 440
+drop_exp_tomes = 9
+drop_relic_dust = 24
+drop_skill_scrolls = 5
+drop_awakening_orbs = 3
+drop_essence_element = 4
+drop_essence_count = 5
+drop_rift_tokens = 80
+first_clear_tickets = 2
+first_clear_hero_id = "bram_ironbastion"
+guaranteed_first_relic_id = "relic_aegis_radiant"
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

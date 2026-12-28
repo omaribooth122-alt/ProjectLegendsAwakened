@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_5vdpp"]
+
+[resource]
+script = ExtResource("1_5vdpp")
+id = "tower_f06"
+is_tower = true
+tower_floor = 6
+mutator_id = "solar_surge"
+chapter = 0
+stage_number = 6
+code = "F06"
+display_name = "Astral Spire Tier 6"
+synopsis = "Astral Tower Floor 6 (Solar Flare Mutator) — Ascend for Astral Crowns & Mythic Relic Fragments!"
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+stamina_cost = 10
+recommended_power = 8900
+enemy_level = 16
+difficulty_multiplier = 1.53
+turn_limit_3star = 18
+prerequisite_stage_id = "tower_f05"
+waves = [["cinder_automaton", "rift_stalker"], ["obsidian_knight", "umbral_acolyte"]]
+commander_exp = 140
+hero_exp = 750
+reward_gold = 3120
+first_clear_gems = 98
+drop_exp_tomes = 5
+drop_relic_dust = 18
+drop_skill_scrolls = 4
+drop_awakening_orbs = 1
+drop_essence_element = 0
+drop_essence_count = 5
+drop_astral_crowns = 1
+drop_mythic_fragments = 2
+drop_rift_tokens = 90
+bonus_relic_pool = PackedStringArray()

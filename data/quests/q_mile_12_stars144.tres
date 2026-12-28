@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_2e4ok"]
+
+[resource]
+script = ExtResource("1_2e4ok")
+id = "q_mile_12_stars144"
+category = "milestone"
+title = "Perfect Legend (144★)"
+description = "Earn 144 Stars across the Story Campaign."
+trigger_type = 9
+target_count = 144
+reward_gems = 1600
+reward_gold = 15000
+reward_meridian_cores = 4
+reward_tickets = 10

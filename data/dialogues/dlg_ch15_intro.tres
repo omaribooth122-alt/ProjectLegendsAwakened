@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="DialogueSequenceData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/dialogue_sequence_data.gd" id="1_q2gvm"]
+
+[resource]
+script = ExtResource("1_q2gvm")
+id = "dlg_ch15_intro"
+chapter_label = "CHAPTER XV — WORLD-ROOT SANCTUM"
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+lines = [{
+"portrait": "res://assets/art/portraits/hero_elowen_mossveil.png",
+"side": "left",
+"speaker": "Elowen Mossveil",
+"text": "Look at those luminous roots spanning between entire floating islands... this is the First Seed that grew Aethelgard's biosphere!",
+"title": "Canopy Herbalist"
+}, {
+"portrait": "res://assets/art/portraits/hero_soraia_windcrest.png",
+"side": "right",
+"speaker": "Soraia Windcrest",
+"text": "And its ancient guardian is preparing to uproot every continent below unless we sever the Reset command!",
+"title": "Cloudsea Tactician"
+}]

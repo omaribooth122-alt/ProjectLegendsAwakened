@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_oi0lh"]
+
+[resource]
+script = ExtResource("1_oi0lh")
+id = "ach_18_tower_30"
+category = "achievement"
+title = "Apex of the Astral Tower"
+description = "Conquer all 30 Floors and defeat Malakor Ascended!"
+trigger_type = 18
+target_count = 30
+achievement_tier = "legend"
+achievement_points = 120
+reward_gems = 1200
+reward_gold = 15000
+reward_meridian_cores = 4
+reward_tickets = 8

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_knvvb"]
+
+[resource]
+script = ExtResource("1_knvvb")
+id = "boss_leviathor"
+display_name = "Leviathor"
+title = "Abyssal Rift Serpent"
+element = 4
+is_boss = true
+portrait_path = "res://assets/art/enemies/boss_leviathor.png"
+tint_color = Color(0.24, 0.76, 1, 1)
+ai_profile = "boss_enrage"
+base_hp = 4350
+base_atk = 202
+base_def = 120
+base_spd = 114
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_tide_slam"
+ultimate_skill_id = "boss_leviathor_ult"
+enrage_atk_bonus = 0.27

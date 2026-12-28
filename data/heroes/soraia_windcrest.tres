@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="HeroData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/hero_data.gd" id="1_j6oav"]
+
+[resource]
+script = ExtResource("1_j6oav")
+id = "soraia_windcrest"
+display_name = "Soraia Windcrest"
+title = "Cloudsea Tactician"
+faction = "Cloudsea Striders"
+lore = "Chief aerial navigator of the Dawnbreaker Sky-Fleet who weaves crystalline wind-chimes to guide airships through Rift tempests."
+recruitment_quote = "The meridian currents align in your favor. Let us chart a victory together."
+element = 3
+role = 2
+rarity = 2
+base_stars = 2
+portrait_path = "res://assets/art/portraits/hero_soraia_windcrest.png"
+card_art_path = "res://assets/art/cards/card_soraia_windcrest.png"
+accent_color = Color(0.36, 0.92, 0.74, 1)
+base_hp = 1240
+base_atk = 144
+base_def = 102
+base_spd = 116
+base_crit_rate = 0.1
+base_crit_dmg = 1.48
+hp_growth = 88.0
+atk_growth = 11.2
+def_growth = 7.8
+spd_growth = 0.72
+basic_skill_id = "soraia_basic"
+active_skill_id = "soraia_active"
+ultimate_skill_id = "soraia_ult"
+passive_name = "Harmonic Tailwind"
+passive_description = "Combines squad healing with DEF+ and SPD+ tempo buffs."

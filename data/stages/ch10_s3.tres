@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_8c71c"]
+
+[resource]
+script = ExtResource("1_8c71c")
+id = "ch10_s3"
+chapter = 10
+stage_number = 3
+code = "10-3"
+display_name = "Cinder Shogun's Gate"
+synopsis = "Duel the elite forge guard outside Kagutsuchi-Zero's arena."
+backdrop_path = "res://assets/art/backgrounds/bg_ashen_forge.png"
+stamina_cost = 15
+recommended_power = 16700
+enemy_level = 29
+difficulty_multiplier = 2.22
+turn_limit_3star = 21
+prerequisite_stage_id = "ch10_s2"
+waves = [["solar_zealot", "pyro_drake", "astral_behemoth"], ["void_reaper", "astral_behemoth", "pyro_drake"]]
+commander_exp = 242
+hero_exp = 1380
+reward_gold = 4360
+first_clear_gems = 340
+drop_exp_tomes = 13
+drop_relic_dust = 38
+drop_skill_scrolls = 7
+drop_essence_element = 2
+drop_essence_count = 6
+drop_rift_tokens = 126
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

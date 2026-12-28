@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_m2a07"]
+
+[resource]
+script = ExtResource("1_m2a07")
+id = "ch4_s4"
+chapter = 4
+stage_number = 4
+code = "4-4"
+display_name = "Elder Canopy Sanctum"
+synopsis = "BOSS: Cleanse Sylvara, Blighted Dryad Matriarch, and unlock Lyra Sylphwind (SR)!"
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+bgm_id = "battle_boss"
+stamina_cost = 12
+recommended_power = 7850
+enemy_level = 16
+difficulty_multiplier = 1.44
+turn_limit_3star = 20
+prerequisite_stage_id = "ch4_s3"
+pre_dialogue_id = "dlg_ch4_boss"
+post_dialogue_id = "dlg_ch4_outro"
+waves = [["bramble_shade", "storm_harpy"], ["boss_sylvara", "umbral_acolyte"]]
+commander_exp = 125
+hero_exp = 650
+reward_gold = 2250
+first_clear_gems = 420
+drop_exp_tomes = 8
+drop_relic_dust = 20
+drop_skill_scrolls = 4
+drop_awakening_orbs = 2
+drop_essence_element = 3
+drop_essence_count = 5
+drop_rift_tokens = 72
+first_clear_tickets = 2
+first_clear_hero_id = "lyra_sylphwind"
+bonus_relic_pool = PackedStringArray("relic_cinder_katana", "relic_sunken_vestment", "relic_gale_compass", "relic_helios_relic", "relic_aegis_radiant")

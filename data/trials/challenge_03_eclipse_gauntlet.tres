@@ -1,0 +1,37 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_mjr00"]
+
+[resource]
+script = ExtResource("1_mjr00")
+id = "challenge_03_eclipse_gauntlet"
+is_trial = true
+is_challenge = true
+daily_bonus_runs = 2
+chapter = 0
+stage_number = 9
+code = "C-3"
+display_name = "Eclipse Citadel Gauntlet"
+synopsis = "Repeatable Challenge (2x Daily Bonus): Conquer Aurelion, Nyxaria & Kagutsuchi-Zero for Legendary Relics!"
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+bgm_id = "battle_boss"
+stamina_cost = 16
+recommended_power = 14500
+enemy_level = 25
+difficulty_multiplier = 1.95
+turn_limit_3star = 24
+waves = [["boss_aurelion", "solar_zealot"], ["boss_nyxaria", "boss_kagutsuchi"]]
+commander_exp = 190
+hero_exp = 980
+reward_gold = 4200
+first_clear_gems = 360
+drop_exp_tomes = 10
+drop_relic_dust = 34
+drop_skill_scrolls = 8
+drop_awakening_orbs = 5
+drop_essence_element = 0
+drop_essence_count = 8
+drop_meridian_cores = 2
+drop_rift_tokens = 145
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")
+bonus_relic_chance = 1.0

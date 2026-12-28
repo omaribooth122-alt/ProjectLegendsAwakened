@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_o7hvw"]
+
+[resource]
+script = ExtResource("1_o7hvw")
+id = "ch17_s4"
+chapter = 17
+stage_number = 4
+code = "17-4"
+display_name = "Epoch Dial Summit"
+synopsis = "BOSS: Shatter Chronovar, Warden of Stolen Hours, for 3 Astral Crowns & +40 Bram Shards!"
+backdrop_path = "res://assets/art/backgrounds/bg_frost_bastion.png"
+bgm_id = "battle_boss"
+stamina_cost = 20
+recommended_power = 30400
+enemy_level = 40
+difficulty_multiplier = 3.6
+turn_limit_3star = 26
+prerequisite_stage_id = "ch17_s3"
+pre_dialogue_id = "dlg_ch17_boss"
+post_dialogue_id = "dlg_ch17_outro"
+waves = [["frost_sentinel", "astral_behemoth", "solar_zealot"], ["boss_chronovar", "astral_behemoth"]]
+commander_exp = 630
+hero_exp = 3550
+reward_gold = 10800
+first_clear_gems = 880
+drop_exp_tomes = 29
+drop_relic_dust = 94
+drop_skill_scrolls = 16
+drop_awakening_orbs = 6
+drop_essence_element = 4
+drop_essence_count = 12
+drop_meridian_cores = 3
+drop_astral_crowns = 3
+drop_mythic_fragments = 9
+drop_rift_tokens = 330
+first_clear_tickets = 6
+first_clear_hero_id = "bram_ironbastion"
+first_clear_hero_shards = 40
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

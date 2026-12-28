@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_fp60d"]
+
+[resource]
+script = ExtResource("1_fp60d")
+id = "ch11_s1"
+chapter = 11
+code = "11-1"
+display_name = "Fractured Basalt Span"
+synopsis = "Charge across the suspended obsidian bridge into the heart of the Eclipse."
+backdrop_path = "res://assets/art/backgrounds/bg_umbral_rift.png"
+stamina_cost = 15
+recommended_power = 17350
+enemy_level = 29
+difficulty_multiplier = 2.28
+turn_limit_3star = 21
+prerequisite_stage_id = "ch10_s4"
+pre_dialogue_id = "dlg_ch11_intro"
+waves = [["obsidian_knight", "void_reaper", "storm_harpy"], ["astral_behemoth", "solar_zealot", "umbral_acolyte"]]
+commander_exp = 250
+hero_exp = 1420
+reward_gold = 4520
+first_clear_gems = 340
+drop_exp_tomes = 13
+drop_relic_dust = 40
+drop_skill_scrolls = 8
+drop_essence_element = 0
+drop_essence_count = 6
+drop_rift_tokens = 132
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_agc5f"]
+
+[resource]
+script = ExtResource("1_agc5f")
+id = "darius_active"
+display_name = "Slag Bulwark"
+description = "Forges a molten barrier around Darius and raises Taunt for 2 turns."
+kind = 1
+element = 2
+target_scope = 4
+power_multiplier = 0.0
+cooldown_turns = 3
+energy_gain = 32
+shield_multiplier = 1.45
+status_effect = 8
+vfx_color = Color(1, 0.58, 0.2, 1)

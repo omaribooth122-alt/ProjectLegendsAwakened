@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_lsunl"]
+
+[resource]
+script = ExtResource("1_lsunl")
+id = "umbral_acolyte"
+display_name = "Umbral Acolyte"
+title = "Rift Cantor"
+portrait_path = "res://assets/art/enemies/enemy_umbral_acolyte.png"
+tint_color = Color(0.7, 0.38, 0.98, 1)
+ai_profile = "support"
+base_hp = 780
+base_atk = 118
+base_spd = 104
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_dark_mend"

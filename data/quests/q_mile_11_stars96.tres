@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_6flks"]
+
+[resource]
+script = ExtResource("1_6flks")
+id = "q_mile_11_stars96"
+category = "milestone"
+title = "Meridian Tactician"
+description = "Earn 96 total Story Campaign Stars."
+trigger_type = 9
+target_count = 96
+reward_gems = 640
+reward_gold = 5500
+reward_awakening_orbs = 4
+reward_meridian_cores = 1

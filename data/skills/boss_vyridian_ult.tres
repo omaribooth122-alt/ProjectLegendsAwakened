@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_va5yo"]
+
+[resource]
+script = ExtResource("1_va5yo")
+id = "boss_vyridian_ult"
+display_name = "World-Root Genesis Pulse"
+description = "Shakes the celestial canopy with primordial roots, weakening Vanguard ATK."
+kind = 2
+element = 3
+target_scope = 1
+power_multiplier = 1.92
+hit_count = 3
+energy_cost = 100
+energy_gain = 0
+life_steal_ratio = 0.22
+status_effect = 10
+status_chance = 0.95
+status_potency = 0.28
+vfx_color = Color(0.28, 0.96, 0.58, 1)
+cut_in_quote = "All sky-continents return to the Elder Root!"

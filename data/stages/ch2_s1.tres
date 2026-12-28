@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_2pj24"]
+
+[resource]
+script = ExtResource("1_2pj24")
+id = "ch2_s1"
+chapter = 2
+code = "2-1"
+display_name = "Submerged Aqueducts"
+synopsis = "Descend beneath the Cloudsea into flooded sapphire ruins patrolled by Tidebound Golems."
+backdrop_path = "res://assets/art/backgrounds/bg_sunken_vault.png"
+recommended_power = 3300
+enemy_level = 5
+difficulty_multiplier = 1.08
+turn_limit_3star = 15
+prerequisite_stage_id = "ch1_s4"
+pre_dialogue_id = "dlg_ch2_intro"
+waves = [["tidebound_golem", "bramble_shade"], ["tidebound_golem", "umbral_acolyte"]]
+commander_exp = 45
+hero_exp = 220
+reward_gold = 860
+first_clear_gems = 180
+drop_exp_tomes = 3
+drop_relic_dust = 8
+drop_skill_scrolls = 2
+drop_essence_element = 4
+drop_essence_count = 2
+drop_rift_tokens = 26
+bonus_relic_pool = PackedStringArray("relic_moonwell_pendant", "relic_cinder_katana", "relic_sunken_vestment", "relic_gale_compass")

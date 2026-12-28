@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="EnemyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/enemy_data.gd" id="1_tbkj5"]
+
+[resource]
+script = ExtResource("1_tbkj5")
+id = "boss_umbrathos"
+display_name = "Umbrathos"
+title = "Phantom of the First Eclipse"
+is_boss = true
+portrait_path = "res://assets/art/enemies/boss_umbrathos.png"
+tint_color = Color(0.8, 0.32, 1, 1)
+ai_profile = "boss_enrage"
+base_hp = 7150
+base_atk = 266
+base_def = 150
+base_spd = 130
+basic_skill_id = "enemy_strike"
+active_skill_id = "enemy_void_siphon"
+ultimate_skill_id = "boss_umbrathos_ult"
+enrage_hp_threshold = 0.55
+enrage_atk_bonus = 0.35

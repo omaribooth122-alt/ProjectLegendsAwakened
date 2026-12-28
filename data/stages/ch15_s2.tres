@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_ierl7"]
+
+[resource]
+script = ExtResource("1_ierl7")
+id = "ch15_s2"
+chapter = 15
+stage_number = 2
+code = "15-2"
+display_name = "Dewlight Atrium"
+synopsis = "Purify ancient sap-spires pulsing with Reset commands."
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+stamina_cost = 17
+recommended_power = 25000
+enemy_level = 35
+difficulty_multiplier = 3.02
+turn_limit_3star = 23
+prerequisite_stage_id = "ch15_s1"
+waves = [["storm_harpy", "storm_harpy", "frost_sentinel"], ["astral_behemoth", "bramble_shade", "umbral_acolyte"]]
+commander_exp = 445
+hero_exp = 2500
+reward_gold = 7700
+first_clear_gems = 440
+drop_exp_tomes = 21
+drop_relic_dust = 66
+drop_skill_scrolls = 12
+drop_essence_element = 3
+drop_essence_count = 10
+drop_mythic_fragments = 3
+drop_rift_tokens = 236
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")

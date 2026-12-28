@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_jmtm8"]
+
+[resource]
+script = ExtResource("1_jmtm8")
+id = "elowen_basic"
+display_name = "Bramble Dart"
+description = "Launches a glowing botanical dart at one foe."
+element = 3
+power_multiplier = 0.94
+energy_gain = 26
+vfx_color = Color(0.32, 0.88, 0.46, 1)

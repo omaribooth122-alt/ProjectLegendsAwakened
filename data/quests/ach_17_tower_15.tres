@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="QuestData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/quest_data.gd" id="1_g8exw"]
+
+[resource]
+script = ExtResource("1_g8exw")
+id = "ach_17_tower_15"
+category = "achievement"
+title = "Spire Ascendant"
+description = "Conquer Floor 15 of the Astral Tower of Ascension."
+trigger_type = 18
+target_count = 15
+achievement_tier = "gold"
+achievement_points = 60
+reward_gems = 480
+reward_gold = 6000
+reward_meridian_cores = 2
+reward_tickets = 3

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_7yow4"]
+
+[resource]
+script = ExtResource("1_7yow4")
+id = "trial_exp_spire"
+is_trial = true
+chapter = 0
+stage_number = 2
+code = "T-2"
+display_name = "Astral EXP Spire"
+synopsis = "Resource Trial: Harvest dense stacks of EXP Tomes to level up your Vanguards."
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+stamina_cost = 10
+recommended_power = 2600
+enemy_level = 4
+difficulty_multiplier = 1.05
+turn_limit_3star = 14
+waves = [["bramble_shade", "rift_stalker"], ["bramble_shade", "umbral_acolyte"]]
+commander_exp = 35
+hero_exp = 240
+reward_gold = 650
+first_clear_gems = 100
+drop_exp_tomes = 9
+drop_relic_dust = 2
+drop_rift_tokens = 25
+bonus_relic_pool = PackedStringArray()

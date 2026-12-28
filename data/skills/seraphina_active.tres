@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="SkillData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/skill_data.gd" id="1_52pep"]
+
+[resource]
+script = ExtResource("1_52pep")
+id = "seraphina_active"
+display_name = "Moonwell Blessing"
+description = "Restores squad HP and cleanses harmful debuffs."
+kind = 1
+element = 4
+target_scope = 3
+power_multiplier = 0.0
+cooldown_turns = 3
+energy_gain = 30
+heal_multiplier = 1.45
+cleanse_debuffs = true
+vfx_color = Color(0.32, 0.92, 0.86, 1)

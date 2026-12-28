@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="StageData" format=3]
+
+[ext_resource type="Script" path="res://scripts/resources/stage_data.gd" id="1_hjoch"]
+
+[resource]
+script = ExtResource("1_hjoch")
+id = "ch6_s3"
+chapter = 6
+stage_number = 3
+code = "6-3"
+display_name = "Gale Turbine Spire"
+synopsis = "Disable the flagship's storm-shield projectors."
+backdrop_path = "res://assets/art/backgrounds/bg_verdant_canopy.png"
+stamina_cost = 12
+recommended_power = 10900
+enemy_level = 21
+difficulty_multiplier = 1.66
+turn_limit_3star = 19
+prerequisite_stage_id = "ch6_s2"
+waves = [["astral_behemoth", "storm_harpy"], ["storm_harpy", "void_reaper", "umbral_acolyte"]]
+commander_exp = 148
+hero_exp = 810
+reward_gold = 2600
+first_clear_gems = 260
+drop_exp_tomes = 9
+drop_relic_dust = 23
+drop_skill_scrolls = 5
+drop_essence_element = 3
+drop_essence_count = 4
+drop_rift_tokens = 76
+bonus_relic_pool = PackedStringArray("relic_helios_relic", "relic_aegis_radiant", "relic_eclipse_prism")
