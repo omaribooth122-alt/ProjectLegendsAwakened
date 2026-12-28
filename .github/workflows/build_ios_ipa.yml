@@ -76,6 +76,10 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p build/output/ios
+          # Godot's iOS exporter requires a non-empty app_store_team_id even when export_project_only=true
+          TEAM_VAL="${{ inputs.signing_mode == 'signed' && secrets.IOS_TEAM_ID || '0000000000' }}"
+          sed -i '' "s/application\/app_store_team_id=\"\"/application\/app_store_team_id=\"${TEAM_VAL}\"/g" export_presets.cfg
+
           if [[ "${{ inputs.signing_mode || 'unsigned' }}" == "signed" ]]; then
             "$GODOT_BIN" --headless --path . --export-release "iOS Debug (Xcode)" "build/output/ios/ProjectLegendsAwakened.xcodeproj"
           else
@@ -98,6 +102,7 @@ jobs:
             -configuration Release \
             -sdk iphoneos \
             -derivedDataPath "$RUNNER_TEMP/DerivedData" \
+            DEVELOPMENT_TEAM="" \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
