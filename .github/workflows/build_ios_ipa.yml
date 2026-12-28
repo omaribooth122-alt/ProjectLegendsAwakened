@@ -16,11 +16,20 @@ on:
         required: false
         default: false
         type: boolean
+      runner:
+        description: "GitHub macOS runner (macos-15-intel avoids ARM64 capacity queues)"
+        required: false
+        default: "macos-15-intel"
+        type: choice
+        options:
+          - macos-15-intel
+          - macos-14
+          - macos-15
 
 jobs:
   build_ios_ipa:
     name: Build iOS IPA (${{ inputs.signing_mode || 'unsigned' }})
-    runs-on: macos-15
+    runs-on: ${{ inputs.runner || 'macos-15-intel' }}
     timeout-minutes: 45
 
     env:
@@ -38,10 +47,15 @@ jobs:
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/godot"
           BASE_URL="https://github.com/godotengine/godot-builds/releases/download/${GODOT_TAG}"
-          MAC_URL="${BASE_URL}/Godot_v${GODOT_TAG}_macos.arm64.zip"
+          HOST_ARCH=$(uname -m)
+          if [[ "$HOST_ARCH" == "arm64" ]]; then
+            MAC_URL="${BASE_URL}/Godot_v${GODOT_TAG}_macos.arm64.zip"
+          else
+            MAC_URL="${BASE_URL}/Godot_v${GODOT_TAG}_macos.x86_64.zip"
+          fi
           TPL_URL="${BASE_URL}/Godot_v${GODOT_TAG}_export_templates.tpz"
 
-          echo "Downloading Godot macOS ARM64 binary: $MAC_URL"
+          echo "Downloading Godot macOS (${HOST_ARCH}) binary: $MAC_URL"
           curl -fL --retry 3 "$MAC_URL" -o "$RUNNER_TEMP/godot/godot_mac.zip"
           unzip -q "$RUNNER_TEMP/godot/godot_mac.zip" -d "$RUNNER_TEMP/godot"
 
