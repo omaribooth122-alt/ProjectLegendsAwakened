@@ -17,19 +17,19 @@ on:
         default: false
         type: boolean
       runner:
-        description: "GitHub macOS runner (macos-15-intel avoids ARM64 capacity queues)"
+        description: "GitHub macOS runner (macos-26-intel includes Xcode 26 / iOS 26 SDK for Godot 4.8)"
         required: false
-        default: "macos-15-intel"
+        default: "macos-26-intel"
         type: choice
         options:
+          - macos-26-intel
+          - macos-26
           - macos-15-intel
-          - macos-14
-          - macos-15
 
 jobs:
   build_ios_ipa:
     name: Build iOS IPA (${{ inputs.signing_mode || 'unsigned' }})
-    runs-on: ${{ inputs.runner || 'macos-15-intel' }}
+    runs-on: ${{ inputs.runner || 'macos-26-intel' }}
     timeout-minutes: 45
 
     env:
@@ -40,6 +40,22 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Select latest Xcode 26+ SDK (required by Godot 4.8 Metal 4)
+        shell: bash
+        run: |
+          set -euo pipefail
+          ls -d /Applications/Xcode*.app || true
+          BEST_XCODE=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -n 1 || true)
+          if [[ -z "$BEST_XCODE" ]]; then
+            BEST_XCODE=$(ls -d /Applications/Xcode*.app 2>/dev/null | sort -V | tail -n 1 || true)
+          fi
+          if [[ -n "$BEST_XCODE" ]]; then
+            echo "Selecting Xcode: $BEST_XCODE"
+            sudo xcode-select -s "${BEST_XCODE}/Contents/Developer"
+          fi
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
 
       - name: Download Godot 4.8 macOS Editor & iOS Export Templates
         shell: bash
